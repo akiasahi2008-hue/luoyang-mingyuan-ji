@@ -1,0 +1,2391 @@
+{
+  "title": "洛陽名園記 人物・園名・地名・用語一覧",
+  "source": "Wikisource『洛陽名園記 (四庫全書本)』revid 14234065（文淵閣四庫全書 0587冊・底本未確定）／原文/行対応表.json（L001〜L416）",
+  "total": 223,
+  "counts": {
+    "園名": 27,
+    "人物": 36,
+    "地名・坊名": 32,
+    "施設・亭臺": 56,
+    "花木": 27,
+    "制度・用語": 45
+  },
+  "items": [
+    {
+      "category": "園名",
+      "name": "富鄭公園",
+      "reading": "ふていこうえん",
+      "description": "富弼（鄭国公）の新園。洛陽園池の多くが隋唐の旧跡を因るなか、最も新たに開かれた園で景物最勝とされる。探春亭・四景堂・通津橋・流亭・紫筠堂・䕃樾亭・賞幽臺・重波軒・四洞（土筠・水筠・石筠・榭筠）・五亭・梅臺・天光臺・臥雲堂などを含む。坊名の記載はなくGIS未配置（要確認）。",
+      "refs": [
+        "L070",
+        "L071",
+        "L072"
+      ],
+      "refs_compact": "L070–L072"
+    },
+    {
+      "category": "園名",
+      "name": "董氏西園",
+      "reading": "とうしせいえん",
+      "description": "董氏の西園。亭臺花木を行列区処とせず、歳増月葺によって成った。堂三・石芙蓉・池など。元祐中に留守が宴集した。坊名の記載なし。",
+      "refs": [
+        "L110",
+        "L111",
+        "L113",
+        "L128"
+      ],
+      "refs_compact": "L110–L111，L113，L128"
+    },
+    {
+      "category": "園名",
+      "name": "董氏東園",
+      "reading": "とうしとうえん",
+      "description": "董氏の東園。董氏は財をもって洛陽に雄たりしたが、元豐中に官没となり二園とも荒廃。それでも規模は称賛に値するとされる。栝・流盃亭・寸碧亭・含碧堂・醒酒池などを含む。",
+      "refs": [
+        "L129",
+        "L130",
+        "L132",
+        "L134"
+      ],
+      "refs_compact": "L129–L130，L132，L134"
+    },
+    {
+      "category": "園名",
+      "name": "環谿",
+      "reading": "かんけい",
+      "description": "王開府の宅園。華亭・涼榭・多景楼・風月臺・錦㕔・秀野臺などを含み、池が環のように巡る。宏大壮麗で洛中に並ぶものなしとされる。坊名の記載なし。",
+      "refs": [
+        "L146",
+        "L147",
+        "L160"
+      ],
+      "refs_compact": "L146–L147，L160"
+    },
+    {
+      "category": "園名",
+      "name": "劉氏園",
+      "reading": "りゅうしえん",
+      "description": "劉給事の園。涼堂・臺・廊廡などを含み、洛人は「劉氏小景」と称した。今は二つに分けられ他園と争えないとされる。",
+      "refs": [
+        "L161",
+        "L162",
+        "L169",
+        "L170"
+      ],
+      "refs_compact": "L161–L162，L169–L170"
+    },
+    {
+      "category": "園名",
+      "name": "叢春園",
+      "reading": "そうしゅんえん",
+      "description": "もと尹氏の園を門下侍郎安公が購入。叢春亭・先春亭があり、北に洛水を望む。坊名の記載なし。",
+      "refs": [
+        "L171",
+        "L172",
+        "L174"
+      ],
+      "refs_compact": "L171–L172，L174"
+    },
+    {
+      "category": "園名",
+      "name": "天王院花園子",
+      "reading": "てんのういんかえんし",
+      "description": "天王院の花園。他の池亭はなく牡丹数十万本のみ。花時には市が立ち管弦が奏され、士女が遊ぶ。坊名の記載はなく、天王院も河南志の坊注・既存北宋寺観に同名がない（GIS側注記・要確認）。",
+      "refs": [
+        "L184",
+        "L186",
+        "L187",
+        "L188"
+      ],
+      "refs_compact": "L184，L186–L188"
+    },
+    {
+      "category": "園名",
+      "name": "歸仁園",
+      "reading": "きじんえん",
+      "description": "坊名「歸仁」を園名とする。一坊を尽くす広さで、唐の牛僧孺園。七里檜はその旧木。今は中書侍郎の所有（說郛・聞見後錄は「中書李侍郎」）。牡丹・芍薬・竹・桃李などを含む。GISは歸仁坊に模式配置（本文の坊名に拠る）。",
+      "refs": [
+        "L194",
+        "L195",
+        "L200",
+        "L201"
+      ],
+      "refs_compact": "L194–L195，L200–L201"
+    },
+    {
+      "category": "園名",
+      "name": "苖帥園",
+      "reading": "びょうすいえん",
+      "description": "節度使苖侯が開宝宰相王溥の園を得て造った園（聞見後錄は「苗帥園」）。七葉二樹・竹・松・池・水軒・橋亭など。水東は直龍図閣趙氏の所有。坊名の記載はないが、GISは會節坊の王溥宅・王史館園に比定（要確認）。",
+      "refs": [
+        "L203",
+        "L206",
+        "L225",
+        "L230"
+      ],
+      "refs_compact": "L203，L206，L225，L230"
+    },
+    {
+      "category": "園名",
+      "name": "趙韓王園",
+      "reading": "ちょうかんおうえん",
+      "description": "趙韓王（趙普）の宅園。国初に将作に詔して営治させ、経画制作は禁省にほぼ等しい。韓王の没後、子孫は京師に住み、園池は鍵をかけるのが常となった。坊名の記載はないが、GISは從善坊の趙普宅に比定（要確認）。",
+      "refs": [
+        "L231",
+        "L232",
+        "L236"
+      ],
+      "refs_compact": "L231–L232，L236"
+    },
+    {
+      "category": "園名",
+      "name": "李氏仁豐園",
+      "reading": "りしじんぽうえん",
+      "description": "甘露院の東にある李氏の園。人力が整い洛中の花木を尽くす。四并・迎翠・濯纓・観徳・超然の五亭（說郛・聞見後錄は「觀清」に作る）。GISは睦仁坊の甘露院東李氏園に比定（要確認）。",
+      "refs": [
+        "L240",
+        "L248",
+        "L250"
+      ],
+      "refs_compact": "L240，L248，L250"
+    },
+    {
+      "category": "園名",
+      "name": "松島",
+      "reading": "しょうとう",
+      "description": "数百年の松のある園。唐は袁象先園、本朝は李文定公（李迪）に属し、今は呉氏の園で三世を伝える。東南隅の双松が奇。道院・池・亭榭などを含む。GISは睦仁坊の李迪園に比定（要確認）。",
+      "refs": [
+        "L251",
+        "L254",
+        "L256",
+        "L258"
+      ],
+      "refs_compact": "L251，L254，L256，L258"
+    },
+    {
+      "category": "園名",
+      "name": "東園",
+      "reading": "とうえん",
+      "description": "文潞公（文彦博）の東園。もと薬圃で「地薄東城」（東城に接する）。水が広く、淵映・瀍水（說郛は漂水、聞見後錄は縹水）・湘膚・薬圃の二堂二堂を含む。坊名の記載なし（聞見後錄は見出しを「東田」に作る）。",
+      "refs": [
+        "L267",
+        "L268",
+        "L270"
+      ],
+      "refs_compact": "L267–L268，L270"
+    },
+    {
+      "category": "園名",
+      "name": "紫金臺張氏園",
+      "reading": "しきんだいちょうしえん",
+      "description": "東園から城に沿って北にある張氏園。亭四。『河図』の玄扈臺・郭璞の洛汭伝承を引く。坊名の記載なし。",
+      "refs": [
+        "L274",
+        "L275",
+        "L278"
+      ],
+      "refs_compact": "L274–L275，L278"
+    },
+    {
+      "category": "園名",
+      "name": "水北胡氏園",
+      "reading": "すいほくこしえん",
+      "description": "水北にある胡氏の二園。邙山の麓・瀍水のほとりにあり、岸を穿って二つの土室を造り、水に臨む。玩月臺・学古庵など。坊名の記載なし。",
+      "refs": [
+        "L281",
+        "L282",
+        "L283",
+        "L284"
+      ],
+      "refs_compact": "L281–L284"
+    },
+    {
+      "category": "園名",
+      "name": "大字寺園",
+      "reading": "だいじじえん",
+      "description": "唐の白楽天（白居易）の旧園。楽天の「吾が第は履道坊にあり」の語を引き、今は張氏がその半ばを得て会隠園とする。水竹は洛陽で第一。",
+      "refs": [
+        "L300",
+        "L301",
+        "L305"
+      ],
+      "refs_compact": "L300–L301，L305"
+    },
+    {
+      "category": "園名",
+      "name": "會隠園",
+      "reading": "かいいんえん",
+      "description": "大字寺園（白居易旧園）の半ばを張氏が得て名づけた園。水竹は洛陽で第一とされる。",
+      "refs": [
+        "L305"
+      ],
+      "refs_compact": "L305"
+    },
+    {
+      "category": "園名",
+      "name": "獨樂園",
+      "reading": "どくらくえん",
+      "description": "司馬温公（司馬光）が迂叟と号し、その園を独楽園と呼んだ。卑小で他園と列しないが、読書堂・澆花亭・弄水種竹軒・見山臺・釣魚庵・採薬圃などを含む。坊名の記載なし。",
+      "refs": [
+        "L312",
+        "L313",
+        "L314"
+      ],
+      "refs_compact": "L312–L314"
+    },
+    {
+      "category": "園名",
+      "name": "湖園",
+      "reading": "こうえん",
+      "description": "唐の裴晉公（裴度）の宅園。園中に湖があり、百花洲・四并堂・桂堂・迎暉亭・梅臺・知止庵・環翠亭・翠樾軒などを含む。「兼六」の句で知られる。坊名の記載はないが、GISは集賢坊の湖園に比定（要確認）。",
+      "refs": [
+        "L323",
+        "L327",
+        "L329"
+      ],
+      "refs_compact": "L323，L327，L329"
+    },
+    {
+      "category": "園名",
+      "name": "吕文穆園",
+      "reading": "りょぼくえん",
+      "description": "呂蒙正（文穆公）の園。伊水の上流にあり、木茂り竹盛ん。亭三・橋・池がある。洛陽の他の名物として大隠荘の梅・楊侍郎園の流杯・師子園の師子を挙げ、嘉猷・会節・恭安・渓園など隋唐の官園にも触れる。GISは集賢坊の呂蒙正園に比定（要確認）。",
+      "refs": [
+        "L346",
+        "L351",
+        "L357"
+      ],
+      "refs_compact": "L346，L351，L357"
+    },
+    {
+      "category": "園名",
+      "name": "大隠莊",
+      "reading": "だいいんそう",
+      "description": "洛陽の園池で「一物とくに称すべきもの」の筆頭に挙げられる。梅で知られる。",
+      "refs": [
+        "L358"
+      ],
+      "refs_compact": "L358"
+    },
+    {
+      "category": "園名",
+      "name": "楊侍郎園",
+      "reading": "ようじろうえん",
+      "description": "流杯（曲水の流杯）で知られる園。",
+      "refs": [
+        "L359"
+      ],
+      "refs_compact": "L359"
+    },
+    {
+      "category": "園名",
+      "name": "師子園",
+      "reading": "ししえん",
+      "description": "師子（石ではない獅子）で知られる園。",
+      "refs": [
+        "L360"
+      ],
+      "refs_compact": "L360"
+    },
+    {
+      "category": "園名",
+      "name": "嘉猷",
+      "reading": "かゆう",
+      "description": "隋唐の官園の一つとして名が挙げられる（說郛は「嘉猷會節」と並べる）。",
+      "refs": [
+        "L366"
+      ],
+      "refs_compact": "L366"
+    },
+    {
+      "category": "園名",
+      "name": "恭安",
+      "reading": "きょうあん",
+      "description": "隋唐の官園の一つとして名が挙げられる。",
+      "refs": [
+        "L366"
+      ],
+      "refs_compact": "L366"
+    },
+    {
+      "category": "園名",
+      "name": "會節",
+      "reading": "かいせつ",
+      "description": "隋唐の官園の一つとして名が挙げられる。",
+      "refs": [
+        "L366"
+      ],
+      "refs_compact": "L366"
+    },
+    {
+      "category": "園名",
+      "name": "溪園",
+      "reading": "けいえん",
+      "description": "隋唐の官園の一つとして名が挙げられる（說郛は「皆隋唐公主園」に作る）。",
+      "refs": [
+        "L366"
+      ],
+      "refs_compact": "L366"
+    },
+    {
+      "category": "人物",
+      "name": "李格非",
+      "reading": "りかくひ",
+      "description": "北宋の文人。字は文叔、済南の人。『洛陽名園記』の著者。元祐末に国子博士、紹聖初に礼部郎・提点京東刑獄、のち党籍により罷免。李清照の父。東坡（蘇軾）の門を出たと邵博が記す。",
+      "refs": [
+        "L002",
+        "L022",
+        "L031",
+        "L037",
+        "L393",
+        "L394"
+      ],
+      "refs_compact": "L002，L022，L031，L037，L393–L394"
+    },
+    {
+      "category": "人物",
+      "name": "呂蒙正",
+      "reading": "りょもうせい",
+      "description": "北宋の宰相。諡は文穆。本文では「吕文穆」と呼び、吕文穆園の主。",
+      "refs": [
+        "L003",
+        "L346",
+        "L351"
+      ],
+      "refs_compact": "L003，L346，L351"
+    },
+    {
+      "category": "人物",
+      "name": "富弼",
+      "reading": "ふひつ",
+      "description": "北宋の名臣。鄭国公に封じられ、本文では「富鄭公」「鄭公」と呼ぶ。富鄭公園の主。「還政事歸第」ののち園で燕息することほぼ二十年。",
+      "refs": [
+        "L003",
+        "L070",
+        "L105"
+      ],
+      "refs_compact": "L003，L070，L105"
+    },
+    {
+      "category": "人物",
+      "name": "司馬光",
+      "reading": "しばこう",
+      "description": "北宋の名臣・史家。温公・迂叟と号し、獨樂園の主。「大丞相司馬公」として新法を批判した首領にも挙げられる。",
+      "refs": [
+        "L028",
+        "L313",
+        "L320"
+      ],
+      "refs_compact": "L028，L313，L320"
+    },
+    {
+      "category": "人物",
+      "name": "李格非の女",
+      "reading": "りかくひのむすめ",
+      "description": "李格非の娘。趙挺之の子に嫁ぎ、詩をよくして父を救うよう趙丞相に上書したとされる。のちの李清照とみられるが、本文に名はなく推定（要確認）。",
+      "refs": [
+        "L039",
+        "L040"
+      ],
+      "refs_compact": "L039–L040"
+    },
+    {
+      "category": "人物",
+      "name": "趙挺之",
+      "reading": "ちょうていし",
+      "description": "北宋の宰相。本文に「趙相挺之」と見え、李格非の娘がその子に嫁いだとされる。",
+      "refs": [
+        "L039",
+        "L040"
+      ],
+      "refs_compact": "L039–L040"
+    },
+    {
+      "category": "人物",
+      "name": "文潞公",
+      "reading": "ぶんろこう",
+      "description": "文彦博（ぶんげんぱく）。北宋の元老で潞国公。東園の主で、太師・年九十にしてなお杖屨で園に遊んだ。原序にも「潞公」と見える。",
+      "refs": [
+        "L042",
+        "L229",
+        "L268",
+        "L273"
+      ],
+      "refs_compact": "L042，L229，L268，L273"
+    },
+    {
+      "category": "人物",
+      "name": "王明叟",
+      "reading": "おうめいそう",
+      "description": "北宋の官僚・内相。王覿（おうてき）、字は明叟。紹聖の当国者を舟を操る者に喩えたと引かれる。",
+      "refs": [
+        "L049",
+        "L050"
+      ],
+      "refs_compact": "L049–L050"
+    },
+    {
+      "category": "人物",
+      "name": "浮休侍郎",
+      "reading": "ふきゅうじろう",
+      "description": "張琰の季父（叔父）で、長安の廃興を詠じた詩を残す。名は本文になく未詳（要確認）。",
+      "refs": [
+        "L060"
+      ],
+      "refs_compact": "L060"
+    },
+    {
+      "category": "人物",
+      "name": "張琰",
+      "reading": "ちょうえん",
+      "description": "南宋の文人。字は徳和、豳国公。紹興八年（1138）三月望日、『洛陽名園記』の原序を書した。",
+      "refs": [
+        "L069"
+      ],
+      "refs_compact": "L069"
+    },
+    {
+      "category": "人物",
+      "name": "董氏",
+      "reading": "とうし",
+      "description": "洛陽の豪商。財をもって洛陽に雄たりしたが、元豐中に県官への借財により田宅を没収され、西園・東園の二園は荒廃した。",
+      "refs": [
+        "L110",
+        "L130",
+        "L131"
+      ],
+      "refs_compact": "L110，L130–L131"
+    },
+    {
+      "category": "人物",
+      "name": "王開府",
+      "reading": "おうかいふ",
+      "description": "環谿の主。開府の官にあった王氏。名は本文に記載なし（要確認）。",
+      "refs": [
+        "L147"
+      ],
+      "refs_compact": "L147"
+    },
+    {
+      "category": "人物",
+      "name": "劉給事",
+      "reading": "りゅうきゅうじ",
+      "description": "劉氏園の主。給事の官にあった劉氏。名は本文に記載なし（要確認）。",
+      "refs": [
+        "L162"
+      ],
+      "refs_compact": "L162"
+    },
+    {
+      "category": "人物",
+      "name": "安公",
+      "reading": "あんこう",
+      "description": "叢春園を尹氏から購入した門下侍郎。安燾（あんとう）に比定されることがあるが本文に名はなく、要確認。",
+      "refs": [
+        "L172"
+      ],
+      "refs_compact": "L172"
+    },
+    {
+      "category": "人物",
+      "name": "牛僧孺",
+      "reading": "ぎゅうそうじゅ",
+      "description": "唐の宰相。歸仁園は唐の丞相牛僧孺の園で、七里檜はその旧木とされる。",
+      "refs": [
+        "L200"
+      ],
+      "refs_compact": "L200"
+    },
+    {
+      "category": "人物",
+      "name": "苖侯",
+      "reading": "びょうこう",
+      "description": "苖帥園の主。節度使。開宝宰相王溥の園を得て園を造った。名は本文に記載なし（聞見後錄は「苗侯」）。",
+      "refs": [
+        "L204"
+      ],
+      "refs_compact": "L204"
+    },
+    {
+      "category": "人物",
+      "name": "王溥",
+      "reading": "おうふ",
+      "description": "五代・宋初の宰相。開宝年間の宰相で、その園はのちに苖侯が得て苖帥園とした。",
+      "refs": [
+        "L206"
+      ],
+      "refs_compact": "L206"
+    },
+    {
+      "category": "人物",
+      "name": "程丞相",
+      "reading": "ていじょうしょう",
+      "description": "文潞公の宅の旁らに池亭を有した程氏の丞相。名は本文に記載なし（要確認）。",
+      "refs": [
+        "L229"
+      ],
+      "refs_compact": "L229"
+    },
+    {
+      "category": "人物",
+      "name": "趙韓王",
+      "reading": "ちょうかんおう",
+      "description": "趙普（ちょうふ）。北宋の功臣で韓王に封じられた。趙韓王園の主。",
+      "refs": [
+        "L230",
+        "L231",
+        "L232",
+        "L234"
+      ],
+      "refs_compact": "L230–L232，L234"
+    },
+    {
+      "category": "人物",
+      "name": "李衞公",
+      "reading": "りえいこう",
+      "description": "唐の宰相李徳裕（りとくゆう）の封号（衞国公）。『平泉花木記』に百余種の花木を記したと引かれる。",
+      "refs": [
+        "L241"
+      ],
+      "refs_compact": "L241"
+    },
+    {
+      "category": "人物",
+      "name": "袁象先",
+      "reading": "えんしょうせん",
+      "description": "唐の人物。松島は唐の時、袁象先の園であった。",
+      "refs": [
+        "L256"
+      ],
+      "refs_compact": "L256"
+    },
+    {
+      "category": "人物",
+      "name": "李文定公",
+      "reading": "りぶんていこう",
+      "description": "李迪（りてき）。北宋の宰相で、諡は文定。松島は本朝に李文定公丞相に属したとされる。",
+      "refs": [
+        "L257"
+      ],
+      "refs_compact": "L257"
+    },
+    {
+      "category": "人物",
+      "name": "張氏",
+      "reading": "ちょうし",
+      "description": "紫金臺張氏園の主（張氏）。大字寺園の半ばを得て会隠園とした張氏も同一かは要確認。",
+      "refs": [
+        "L276",
+        "L305"
+      ],
+      "refs_compact": "L276，L305"
+    },
+    {
+      "category": "人物",
+      "name": "黄帝",
+      "reading": "こうてい",
+      "description": "『河図』の志に「玄扈臺に坐す」と伝える古代の帝王。",
+      "refs": [
+        "L278"
+      ],
+      "refs_compact": "L278"
+    },
+    {
+      "category": "人物",
+      "name": "郭璞",
+      "reading": "かくはく",
+      "description": "晋の学者。玄扈臺について「洛汭に在り」と注したと引かれる。",
+      "refs": [
+        "L279"
+      ],
+      "refs_compact": "L279"
+    },
+    {
+      "category": "人物",
+      "name": "胡氏",
+      "reading": "こし",
+      "description": "水北胡氏二園の主。名は本文に記載なし。",
+      "refs": [
+        "L281",
+        "L282"
+      ],
+      "refs_compact": "L281–L282"
+    },
+    {
+      "category": "人物",
+      "name": "白居易",
+      "reading": "はくきょい",
+      "description": "唐の詩人。字は楽天。大字寺園はその旧園で、履道坊の第・園についての語を引く。",
+      "refs": [
+        "L301",
+        "L302",
+        "L311"
+      ],
+      "refs_compact": "L301–L302，L311"
+    },
+    {
+      "category": "人物",
+      "name": "裴度",
+      "reading": "はいど",
+      "description": "唐の宰相。晉国公。湖園は唐の裴晉公の宅園であった。",
+      "refs": [
+        "L329"
+      ],
+      "refs_compact": "L329"
+    },
+    {
+      "category": "人物",
+      "name": "武后",
+      "reading": "ぶこう",
+      "description": "則天武后。師子は石ではなく、武后の天枢で銷鑠し尽くさなかったものだという伝えが引かれる。",
+      "refs": [
+        "L365"
+      ],
+      "refs_compact": "L365"
+    },
+    {
+      "category": "人物",
+      "name": "東坡",
+      "reading": "とうば",
+      "description": "蘇軾（そしょく）。北宋の文人。李格非（文叔）は東坡の門を出たと邵博が記す。",
+      "refs": [
+        "L394"
+      ],
+      "refs_compact": "L394"
+    },
+    {
+      "category": "人物",
+      "name": "邵博",
+      "reading": "しょうはく",
+      "description": "南宋の学者。字は公済。『聞見後錄』の著者で、卷24・25に『洛陽名園記』を引き、「河南邵博記」と記す。",
+      "refs": [
+        "L398"
+      ],
+      "refs_compact": "L398"
+    },
+    {
+      "category": "人物",
+      "name": "王羲之",
+      "reading": "おうぎし",
+      "description": "晋の書家。右軍将軍であったので王右軍と呼ばれる。「周益州に与うる帖」の筆者。",
+      "refs": [
+        "L399",
+        "L401"
+      ],
+      "refs_compact": "L399，L401"
+    },
+    {
+      "category": "人物",
+      "name": "周益州",
+      "reading": "しゅうえきしゅう",
+      "description": "王羲之が書簡を送った益州刺史。王羲之の成都への思いを伝える相手。名は本文に記載なし。",
+      "refs": [
+        "L401"
+      ],
+      "refs_compact": "L401"
+    },
+    {
+      "category": "人物",
+      "name": "呂太史",
+      "reading": "りょたいし",
+      "description": "陳瑗の書後に「宗少文の臥遊の語」があったとされる呂氏の太史。具体的な人名は本文になく未詳（要確認）。",
+      "refs": [
+        "L402"
+      ],
+      "refs_compact": "L402"
+    },
+    {
+      "category": "人物",
+      "name": "宗少文",
+      "reading": "そうしょうぶん",
+      "description": "宗炳（そうへい）。南朝宋の画家・隠者。字は少文。病を得て名山に備えることができず、画を描いて臥遊したという故事で知られる。",
+      "refs": [
+        "L402"
+      ],
+      "refs_compact": "L402"
+    },
+    {
+      "category": "人物",
+      "name": "陳瑗",
+      "reading": "ちんえん",
+      "description": "南宋の文人。字は伯玉、永嘉の人。『洛陽名園記』の書後を記す。",
+      "refs": [
+        "L416"
+      ],
+      "refs_compact": "L416"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "山東",
+      "reading": "さんとう",
+      "description": "原序の冒頭「山東李文叔」の地。李格非の故郷済南は現在の山東省に属する。",
+      "refs": [
+        "L002"
+      ],
+      "refs_compact": "L002"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "洛陽",
+      "reading": "らくよう",
+      "description": "北宋の西京（河南府）。天下の中央に位置し、隋唐以来の園池が多い。本書の舞台。",
+      "refs": [
+        "L002",
+        "L011",
+        "L122",
+        "L130",
+        "L253"
+      ],
+      "refs_compact": "L002，L011，L122，L130，L253"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "嵩山",
+      "reading": "すうざん",
+      "description": "五岳の一つ。本文では「嵩少」「嵩高」「嵩」として見え、環谿から望まれる。",
+      "refs": [
+        "L013",
+        "L151",
+        "L405"
+      ],
+      "refs_compact": "L013，L151，L405"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "瀍水",
+      "reading": "せんすい",
+      "description": "洛陽の川。嵩少瀍澗の一つ。水北胡氏園はそのほとりにある。東園の堂名「瀍水」も說郛は「漂水」、聞見後錄は「縹水」に作る。",
+      "refs": [
+        "L013",
+        "L270",
+        "L283"
+      ],
+      "refs_compact": "L013，L270，L283"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "伊洛",
+      "reading": "いらく",
+      "description": "伊水と洛水。原序の詩に「伊洛」、吕文穆園条に「伊洛二水」と見える。",
+      "refs": [
+        "L056",
+        "L347"
+      ],
+      "refs_compact": "L056，L347"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "長安",
+      "reading": "ちょうあん",
+      "description": "前漢・唐の都。原序の詩に「長安の廃興の地」、陳瑗書に蔵書『長安』として見える。",
+      "refs": [
+        "L060",
+        "L414"
+      ],
+      "refs_compact": "L060，L414"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "大谷",
+      "reading": "たいこく",
+      "description": "洛陽の南の谷。環谿の多景楼から望まれる。",
+      "refs": [
+        "L151"
+      ],
+      "refs_compact": "L151"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "少室",
+      "reading": "しょうしつ",
+      "description": "嵩山の西峰。環谿から南に望まれる。",
+      "refs": [
+        "L151"
+      ],
+      "refs_compact": "L151"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "龍門",
+      "reading": "りゅうもん",
+      "description": "洛陽の南にある山。環谿の多景楼から望まれる。",
+      "refs": [
+        "L151"
+      ],
+      "refs_compact": "L151"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "洛水",
+      "reading": "らくすい",
+      "description": "洛陽を流れる川。叢春園の北に望め、天津橋はその急流を堰き止める。",
+      "refs": [
+        "L175",
+        "L176",
+        "L181"
+      ],
+      "refs_compact": "L175–L176，L181"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "天津橋",
+      "reading": "てんしんきょう",
+      "description": "洛水に架かる橋。叢春園の北に望む。",
+      "refs": [
+        "L177"
+      ],
+      "refs_compact": "L177"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "洛中",
+      "reading": "らくちゅう",
+      "description": "洛陽のうち。洛中の花・園池・人物を指す称として多用される。",
+      "refs": [
+        "L185",
+        "L247"
+      ],
+      "refs_compact": "L185，L247"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "歸仁坊",
+      "reading": "きじんぼう",
+      "description": "歸仁園所在の坊。本文に「歸仁、その坊名なり」と明記される。GISは歸仁坊に模式配置（本文の坊名に拠る）。",
+      "refs": [
+        "L195",
+        "L196"
+      ],
+      "refs_compact": "L195–L196"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "河南",
+      "reading": "かなん",
+      "description": "河南府。本文では「河南城」「河南城中」「河南邵博」などとして見える。",
+      "refs": [
+        "L202",
+        "L204",
+        "L205",
+        "L347",
+        "L398"
+      ],
+      "refs_compact": "L202，L204–L205，L347，L398"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "河南城",
+      "reading": "かなんじょう",
+      "description": "河南府城。周囲五十余里で、多くの大園池があったとされる。",
+      "refs": [
+        "L202",
+        "L347"
+      ],
+      "refs_compact": "L202，L347"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "伊水",
+      "reading": "いすい",
+      "description": "洛陽を流れる川。伊·洛二水の一つで、とくに清澄。苖帥園の水は伊水から分かれ、吕文穆園は伊水の上流にある。",
+      "refs": [
+        "L216",
+        "L347",
+        "L348",
+        "L351"
+      ],
+      "refs_compact": "L216，L347–L348，L351"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "郟鄏陌",
+      "reading": "こうじょくばく",
+      "description": "苖帥園のやや北にある陌。七丞相の邸宅が列んでいた。",
+      "refs": [
+        "L227",
+        "L228"
+      ],
+      "refs_compact": "L227–L228"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "京師",
+      "reading": "けいし",
+      "description": "都。趙韓王の子孫は京師に家し、洛陽の園池にめったに住まなかった。",
+      "refs": [
+        "L235"
+      ],
+      "refs_compact": "L235"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "東城",
+      "reading": "とうじょう",
+      "description": "洛陽城の東の城壁付近。文潞公東園は「地薄東城」（東城に接する）とされる。",
+      "refs": [
+        "L268"
+      ],
+      "refs_compact": "L268"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "玄扈臺",
+      "reading": "げんこだい",
+      "description": "『河図』の志に黄帝が坐したという臺。郭璞は洛汭に在りとする。張氏園の地に擬えられる。",
+      "refs": [
+        "L278"
+      ],
+      "refs_compact": "L278"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "洛汭",
+      "reading": "らくぜい",
+      "description": "洛水が伊水などと合するあたり。郭璞は玄扈臺が洛汭にあると注した。",
+      "refs": [
+        "L279"
+      ],
+      "refs_compact": "L279"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "邙山",
+      "reading": "ぼうざん",
+      "description": "洛陽の北にある山。水北胡氏園はその麓にある。",
+      "refs": [
+        "L283"
+      ],
+      "refs_compact": "L283"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "履道坊",
+      "reading": "りどうぼう",
+      "description": "白居易の第・園があった坊。大字寺園（白居易旧園）の所在として本文に引かれる。GISは履道坊に模式配置。",
+      "refs": [
+        "L302"
+      ],
+      "refs_compact": "L302"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "伊水上流",
+      "reading": "いすいじょうりゅう",
+      "description": "伊水の上流。吕文穆園の位置。",
+      "refs": [
+        "L350",
+        "L351"
+      ],
+      "refs_compact": "L350–L351"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "大庾嶺",
+      "reading": "だいゆれい",
+      "description": "梅の名所。吕文穆園の早梅はその根株をここから移したという。",
+      "refs": [
+        "L362"
+      ],
+      "refs_compact": "L362"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "殽澠",
+      "reading": "こうべん",
+      "description": "殽山と澠池。洛陽の西の険阻。",
+      "refs": [
+        "L374"
+      ],
+      "refs_compact": "L374"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "秦瀧",
+      "reading": "しんろう",
+      "description": "秦の瀧（隴）。洛陽の西の要衝。聞見後錄は「秦隴」に作る。",
+      "refs": [
+        "L374"
+      ],
+      "refs_compact": "L374"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "東都",
+      "reading": "とうと",
+      "description": "唐の東都洛陽。貞観・開元の間、公卿貴戚が館を開き第を列ね、千有余邸と号された。",
+      "refs": [
+        "L378"
+      ],
+      "refs_compact": "L378"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "成都",
+      "reading": "せいと",
+      "description": "蜀の都。漢の講堂、秦の城池・門屋・楼観があったと王羲之が聞いた地。",
+      "refs": [
+        "L399"
+      ],
+      "refs_compact": "L399"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "亳社",
+      "reading": "はくしゃ",
+      "description": "殷の旧社。陳瑗書に「その亳社を奉祀する時…」と見える。",
+      "refs": [
+        "L404"
+      ],
+      "refs_compact": "L404"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "譙沛真源",
+      "reading": "しょうはいしんげん",
+      "description": "譙・沛・真源。陳瑗が臥遊のうちに恍然として目に浮かぶとした地。",
+      "refs": [
+        "L404"
+      ],
+      "refs_compact": "L404"
+    },
+    {
+      "category": "地名・坊名",
+      "name": "永嘉",
+      "reading": "えいか",
+      "description": "陳瑗の本貫。温州永嘉郡。",
+      "refs": [
+        "L416"
+      ],
+      "refs_compact": "L416"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "探春亭",
+      "reading": "たんしゅんてい",
+      "description": "富鄭公園の亭。園の邸から東へ出た所にある。",
+      "refs": [
+        "L073"
+      ],
+      "refs_compact": "L073"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "四景堂",
+      "reading": "しけいどう",
+      "description": "富鄭公園の堂。ここに登れば一園の景勝を見渡せる。臥雲堂と南北に並ぶ。",
+      "refs": [
+        "L074",
+        "L102"
+      ],
+      "refs_compact": "L074，L102"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "通津橋",
+      "reading": "つうしんきょう",
+      "description": "富鄭公園の南にある橋。",
+      "refs": [
+        "L075"
+      ],
+      "refs_compact": "L075"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "流亭",
+      "reading": "りゅうてい",
+      "description": "富鄭公園の亭。通津橋の上方にある。",
+      "refs": [
+        "L076"
+      ],
+      "refs_compact": "L076"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "紫筠堂",
+      "reading": "しうんどう",
+      "description": "富鄭公園の堂。流亭から望んで還る。",
+      "refs": [
+        "L077"
+      ],
+      "refs_compact": "L077"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "䕃樾亭",
+      "reading": "いんえつてい",
+      "description": "富鄭公園の亭。花木の中の百余歩を経て至る。",
+      "refs": [
+        "L079"
+      ],
+      "refs_compact": "L079"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "賞幽臺",
+      "reading": "しょうゆうだい",
+      "description": "富鄭公園の臺。",
+      "refs": [
+        "L080"
+      ],
+      "refs_compact": "L080"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "重波軒",
+      "reading": "じゅうはけん",
+      "description": "富鄭公園の軒。ここで止まる。",
+      "refs": [
+        "L081"
+      ],
+      "refs_compact": "L081"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "土筠洞",
+      "reading": "どいんどう",
+      "description": "富鄭公園の横なる洞。竹を切って水を通し、その上に径を通す。",
+      "refs": [
+        "L082",
+        "L086"
+      ],
+      "refs_compact": "L082，L086"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "水筠",
+      "reading": "すいいん",
+      "description": "富鄭公園の縦なる洞の一つ。",
+      "refs": [
+        "L088"
+      ],
+      "refs_compact": "L088"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "石筠",
+      "reading": "せきいん",
+      "description": "富鄭公園の縦なる洞の一つ。",
+      "refs": [
+        "L089"
+      ],
+      "refs_compact": "L089"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "榭筠",
+      "reading": "しゃいん",
+      "description": "富鄭公園の縦なる洞の一つ。",
+      "refs": [
+        "L090"
+      ],
+      "refs_compact": "L090"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "叢玉",
+      "reading": "そうぎょく",
+      "description": "富鄭公園・竹中の五亭の一つ。",
+      "refs": [
+        "L093"
+      ],
+      "refs_compact": "L093"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "披風",
+      "reading": "ひふう",
+      "description": "富鄭公園・竹中の五亭の一つ。",
+      "refs": [
+        "L094"
+      ],
+      "refs_compact": "L094"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "漪嵐",
+      "reading": "いらん",
+      "description": "富鄭公園・竹中の五亭の一つ。",
+      "refs": [
+        "L095"
+      ],
+      "refs_compact": "L095"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "夾竹",
+      "reading": "きょうちく",
+      "description": "富鄭公園・竹中の五亭の一つ。",
+      "refs": [
+        "L096"
+      ],
+      "refs_compact": "L096"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "兼山",
+      "reading": "けんざん",
+      "description": "富鄭公園・竹中の五亭の一つ。",
+      "refs": [
+        "L097"
+      ],
+      "refs_compact": "L097"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "梅臺（富鄭公園）",
+      "reading": "ばいだい",
+      "description": "富鄭公園の臺。四洞の北の五亭のやや南にある。",
+      "refs": [
+        "L098"
+      ],
+      "refs_compact": "L098"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "天光臺",
+      "reading": "てんこうだい",
+      "description": "富鄭公園の臺。梅臺の南にあり、竹木のこずえの上に出る。",
+      "refs": [
+        "L099"
+      ],
+      "refs_compact": "L099"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "臥雲堂",
+      "reading": "がうんどう",
+      "description": "富鄭公園の堂。四洞の南を東へ巡った所にあり、四景堂と南北に並ぶ。",
+      "refs": [
+        "L101"
+      ],
+      "refs_compact": "L101"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "石芙蓉",
+      "reading": "せきふよう",
+      "description": "董氏西園の石造の芙蓉。その花の間から水が湧き出るとされる。",
+      "refs": [
+        "L116"
+      ],
+      "refs_compact": "L116"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "寸碧",
+      "reading": "すんぺき",
+      "description": "董氏東園の亭。流盃亭とともに尚完。",
+      "refs": [
+        "L140"
+      ],
+      "refs_compact": "L140"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "流盃",
+      "reading": "りゅうはい",
+      "description": "董氏東園の亭。もう一つの寸碧亭とともに敗屋遺址のなかで完存した。",
+      "refs": [
+        "L140"
+      ],
+      "refs_compact": "L140"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "含碧",
+      "reading": "がんぺき",
+      "description": "董氏東園の大池の中の堂の額。水は四方から噴き注ぎ、陰で排出される。",
+      "refs": [
+        "L141"
+      ],
+      "refs_compact": "L141"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "醒酒池",
+      "reading": "せいしゅち",
+      "description": "董氏東園の大池の俗称。この堂に登ると酔いが醒めるという。",
+      "refs": [
+        "L144",
+        "L145"
+      ],
+      "refs_compact": "L144–L145"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "華亭",
+      "reading": "かてい",
+      "description": "環谿の亭。南に池に臨み、左右に翼を広げる。",
+      "refs": [
+        "L148"
+      ],
+      "refs_compact": "L148"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "涼榭",
+      "reading": "りょうしゃ",
+      "description": "環谿の榭。北へ過ぎると大池に集まる。その下に数百人を坐せしめる。",
+      "refs": [
+        "L149",
+        "L159"
+      ],
+      "refs_compact": "L149，L159"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "多景樓",
+      "reading": "たけいろう",
+      "description": "環谿の楼。南に嵩高・少室・龍門・大谷を望む。",
+      "refs": [
+        "L150"
+      ],
+      "refs_compact": "L150"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "風月臺",
+      "reading": "ふうげつだい",
+      "description": "環谿の臺。北に隋唐の宮闕・楼殿を望む。",
+      "refs": [
+        "L152"
+      ],
+      "refs_compact": "L152"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "秀野臺",
+      "reading": "しゅうやだい",
+      "description": "環谿の臺。錦㕔の西にある。",
+      "refs": [
+        "L156"
+      ],
+      "refs_compact": "L156"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "錦㕔",
+      "reading": "きんちょう",
+      "description": "環谿の廳。秀野臺と並び、その下に数百人を坐せしめる。",
+      "refs": [
+        "L156",
+        "L159"
+      ],
+      "refs_compact": "L156，L159"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "涼堂",
+      "reading": "りょうどう",
+      "description": "劉氏園の堂。高低・制度が適切で「木経」に合うと称される。",
+      "refs": [
+        "L162",
+        "L166"
+      ],
+      "refs_compact": "L162，L166"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "先春亭",
+      "reading": "せんしゅんてい",
+      "description": "叢春園の高亭。",
+      "refs": [
+        "L174"
+      ],
+      "refs_compact": "L174"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "叢春亭",
+      "reading": "そうしゅんてい",
+      "description": "叢春園の大亭。荼蘼（酴醿）の棚の上に出て洛水を望む。",
+      "refs": [
+        "L174",
+        "L175"
+      ],
+      "refs_compact": "L174–L175"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "道院",
+      "reading": "どういん",
+      "description": "松島の東北にある院。",
+      "refs": [
+        "L260"
+      ],
+      "refs_compact": "L260"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "淵映",
+      "reading": "えんえい",
+      "description": "文潞公東園の堂。瀍水堂とともに水中に宛としてある。",
+      "refs": [
+        "L270"
+      ],
+      "refs_compact": "L270"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "瀍水（堂）",
+      "reading": "せんすい（どう）",
+      "description": "文潞公東園の堂。淵映堂と並ぶ。說郛は「漂水」、聞見後錄は「縹水」に作る。",
+      "refs": [
+        "L270"
+      ],
+      "refs_compact": "L270"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "湘膚",
+      "reading": "しょうふ",
+      "description": "文潞公東園の堂。薬圃堂と間に列し、水石が並ぶ。",
+      "refs": [
+        "L271"
+      ],
+      "refs_compact": "L271"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "藥圃（堂）",
+      "reading": "やくほ（どう）",
+      "description": "文潞公東園の堂。湘膚堂と並ぶ。",
+      "refs": [
+        "L271"
+      ],
+      "refs_compact": "L271"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "土室（土竇）",
+      "reading": "どしつ（どとう）",
+      "description": "水北胡氏園の二つの土室（說郛は「土竇」）。深さ百余尺、埏埴（えんしょく。粘土をこねて陶器を作ること）のように堅固で、水に臨む。",
+      "refs": [
+        "L284"
+      ],
+      "refs_compact": "L284"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "玩月臺",
+      "reading": "がんげつだい",
+      "description": "水北胡氏園の臺。四方を望めば百余里、画工も図しえない景という。",
+      "refs": [
+        "L295"
+      ],
+      "refs_compact": "L295"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "學古庵",
+      "reading": "がくこあん",
+      "description": "水北胡氏園の庵。松檜藤葛の中にあり、臺の景を前に陳べる。",
+      "refs": [
+        "L296",
+        "L298"
+      ],
+      "refs_compact": "L296，L298"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "讀書堂",
+      "reading": "どくしょどう",
+      "description": "獨樂園の堂。数十本の椽の屋。",
+      "refs": [
+        "L315"
+      ],
+      "refs_compact": "L315"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "澆花亭",
+      "reading": "ぎょうかてい",
+      "description": "獨樂園の亭。読書堂よりさらに小さい。",
+      "refs": [
+        "L316"
+      ],
+      "refs_compact": "L316"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "弄水種竹軒",
+      "reading": "ろうすいしゅちくけん",
+      "description": "獨樂園の軒。とりわけ小さい。",
+      "refs": [
+        "L317"
+      ],
+      "refs_compact": "L317"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "見山臺",
+      "reading": "けんざんだい",
+      "description": "獨樂園の臺。高さは尋丈に過ぎない。",
+      "refs": [
+        "L318"
+      ],
+      "refs_compact": "L318"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "採藥圃",
+      "reading": "さいやくほ",
+      "description": "獨樂園の圃。釣魚庵と同様、竹杪に結んで造った。",
+      "refs": [
+        "L319"
+      ],
+      "refs_compact": "L319"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "釣魚菴",
+      "reading": "ちょうぎょあん",
+      "description": "獨樂園の庵。竹の末に結び蔓草を落として造った。",
+      "refs": [
+        "L319"
+      ],
+      "refs_compact": "L319"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "百花洲",
+      "reading": "ひゃっかしゅう",
+      "description": "湖園の湖中の堂。名は旧く、堂は新しいとされる。聞見後錄は「百花湖」に作る。",
+      "refs": [
+        "L331",
+        "L332"
+      ],
+      "refs_compact": "L331–L332"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "四并堂",
+      "reading": "しへいどう",
+      "description": "湖園の湖北の大堂。名は不足でも勝景は余りあるとされる。",
+      "refs": [
+        "L333",
+        "L334"
+      ],
+      "refs_compact": "L333–L334"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "桂堂",
+      "reading": "けいどう",
+      "description": "湖園の堂。四方に通じ東西の蹊に当たる。",
+      "refs": [
+        "L335"
+      ],
+      "refs_compact": "L335"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "迎暉亭",
+      "reading": "げいきてい",
+      "description": "湖園の亭。截然として湖の右に出る。",
+      "refs": [
+        "L336"
+      ],
+      "refs_compact": "L336"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "梅臺（湖園）",
+      "reading": "ばいだい",
+      "description": "湖園の臺。横地を過ぎ林莽を披き曲径を経て得られる。",
+      "refs": [
+        "L337"
+      ],
+      "refs_compact": "L337"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "知止庵",
+      "reading": "ちしあん",
+      "description": "湖園の庵。梅臺とともに曲径の先にある。",
+      "refs": [
+        "L337"
+      ],
+      "refs_compact": "L337"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "環翠亭",
+      "reading": "かんすいてい",
+      "description": "湖園の亭。竹径から望めば超然、登れば翛然とする。",
+      "refs": [
+        "L338"
+      ],
+      "refs_compact": "L338"
+    },
+    {
+      "category": "施設・亭臺",
+      "name": "翠樾軒",
+      "reading": "すいえつけん",
+      "description": "湖園の軒。眇眇重邃、花卉の盛りと池亭の勝を兼ねる。",
+      "refs": [
+        "L339"
+      ],
+      "refs_compact": "L339"
+    },
+    {
+      "category": "花木",
+      "name": "栝",
+      "reading": "びゃくしん",
+      "description": "董氏東園の十囲の栝、松島の敬愛される栝。イブキ（ヒノキ科ビャクシン属）とされ、松・柏・樅・杉・檜・栝はみな美木とされる。",
+      "refs": [
+        "L134",
+        "L253"
+      ],
+      "refs_compact": "L134，L253"
+    },
+    {
+      "category": "花木",
+      "name": "桐",
+      "reading": "きり",
+      "description": "叢春園の喬木として桐・梓・檜・柏が列をなす。",
+      "refs": [
+        "L173"
+      ],
+      "refs_compact": "L173"
+    },
+    {
+      "category": "花木",
+      "name": "梓",
+      "reading": "あずさ",
+      "description": "叢春園の喬木の一つ。",
+      "refs": [
+        "L173"
+      ],
+      "refs_compact": "L173"
+    },
+    {
+      "category": "花木",
+      "name": "酴醿",
+      "reading": "とび",
+      "description": "叢春亭の棚をなす植物。說郛は「荼蘼」、聞見後錄は「荼䕷」に作る。",
+      "refs": [
+        "L175"
+      ],
+      "refs_compact": "L175"
+    },
+    {
+      "category": "花木",
+      "name": "牡丹",
+      "reading": "ぼたん",
+      "description": "洛中で花王と名づけられ、諸園みな植える。天王院花園子には数十万本があり、姚黄・魏紫は一枝千銭とされる。",
+      "refs": [
+        "L185",
+        "L186",
+        "L187",
+        "L192",
+        "L243",
+        "L244"
+      ],
+      "refs_compact": "L185–L187，L192，L243–L244"
+    },
+    {
+      "category": "花木",
+      "name": "姚黃",
+      "reading": "ようこう",
+      "description": "牡丹の名品。天王院花園子条に「一枝千銭、姚黄を売る者なし」と見える。",
+      "refs": [
+        "L192",
+        "L193"
+      ],
+      "refs_compact": "L192–L193"
+    },
+    {
+      "category": "花木",
+      "name": "魏紫",
+      "reading": "いし",
+      "description": "牡丹の名品。魏花。姚黄と並び称される。",
+      "refs": [
+        "L192"
+      ],
+      "refs_compact": "L192"
+    },
+    {
+      "category": "花木",
+      "name": "芍藥",
+      "reading": "しゃくやく",
+      "description": "歸仁園に千株、李氏仁豐園に百余種があるとされる。",
+      "refs": [
+        "L197",
+        "L244"
+      ],
+      "refs_compact": "L197，L244"
+    },
+    {
+      "category": "花木",
+      "name": "竹",
+      "reading": "たけ",
+      "description": "富鄭公園の洞・竹中五亭、歸仁園の百畝、苖帥園の万余竿、松島、大字寺園の千竿など随所に描かれる。",
+      "refs": [
+        "L198",
+        "L213",
+        "L259",
+        "L304"
+      ],
+      "refs_compact": "L198，L213，L259，L304"
+    },
+    {
+      "category": "花木",
+      "name": "李",
+      "reading": "すもも",
+      "description": "歸仁園の桃李、李氏仁豐園の多数の品種。",
+      "refs": [
+        "L199",
+        "L243"
+      ],
+      "refs_compact": "L199，L243"
+    },
+    {
+      "category": "花木",
+      "name": "桃",
+      "reading": "もも",
+      "description": "歸仁園に南へ弥望し、李氏仁豐園では数十種を数える。",
+      "refs": [
+        "L199",
+        "L243"
+      ],
+      "refs_compact": "L199，L243"
+    },
+    {
+      "category": "花木",
+      "name": "七葉二樹",
+      "reading": "しちようのじじゅ",
+      "description": "苖帥園にあったという二樹。対峙して高さ百尺、春夏に望めば山のよう。",
+      "refs": [
+        "L210"
+      ],
+      "refs_compact": "L210"
+    },
+    {
+      "category": "花木",
+      "name": "松",
+      "reading": "まつ",
+      "description": "松島の数百年の松・双松、苖帥園の大松七などを指す。洛陽では栝を愛し松を敬うという。",
+      "refs": [
+        "L218",
+        "L253",
+        "L254",
+        "L255",
+        "L266"
+      ],
+      "refs_compact": "L218，L253–L255，L266"
+    },
+    {
+      "category": "花木",
+      "name": "蓮",
+      "reading": "はす",
+      "description": "李氏仁豐園の花木。苖帥園の池は蓮・荇に宜しとされる。",
+      "refs": [
+        "L220",
+        "L243"
+      ],
+      "refs_compact": "L220，L243"
+    },
+    {
+      "category": "花木",
+      "name": "杏",
+      "reading": "あんず",
+      "description": "李氏仁豐園の花木の一つ。",
+      "refs": [
+        "L243"
+      ],
+      "refs_compact": "L243"
+    },
+    {
+      "category": "花木",
+      "name": "梅",
+      "reading": "うめ",
+      "description": "李氏仁豐園の花木の一つ。大隠荘の梅は早梅で香り烈しく大、大庾嶺から移したという。",
+      "refs": [
+        "L243",
+        "L358",
+        "L361"
+      ],
+      "refs_compact": "L243，L358，L361"
+    },
+    {
+      "category": "花木",
+      "name": "菊",
+      "reading": "きく",
+      "description": "李氏仁豐園の花木の一つ。",
+      "refs": [
+        "L243"
+      ],
+      "refs_compact": "L243"
+    },
+    {
+      "category": "花木",
+      "name": "山茶",
+      "reading": "さんちゃ",
+      "description": "遠方の奇卉。洛陽に植えれば土産と異ならない。",
+      "refs": [
+        "L245"
+      ],
+      "refs_compact": "L245"
+    },
+    {
+      "category": "花木",
+      "name": "瓊花",
+      "reading": "けいか",
+      "description": "遠方の奇卉。洛陽に植えれば土産と異ならない。",
+      "refs": [
+        "L245"
+      ],
+      "refs_compact": "L245"
+    },
+    {
+      "category": "花木",
+      "name": "紫蘭",
+      "reading": "しらん",
+      "description": "遠方の奇卉で植え難いものとして挙げられる。",
+      "refs": [
+        "L245"
+      ],
+      "refs_compact": "L245"
+    },
+    {
+      "category": "花木",
+      "name": "茉莉",
+      "reading": "まつり",
+      "description": "遠方の奇卉で植え難いもの。洛陽に植えると土産と異ならないという。",
+      "refs": [
+        "L245"
+      ],
+      "refs_compact": "L245"
+    },
+    {
+      "category": "花木",
+      "name": "杉",
+      "reading": "すぎ",
+      "description": "松島条に美木として列挙される。",
+      "refs": [
+        "L252"
+      ],
+      "refs_compact": "L252"
+    },
+    {
+      "category": "花木",
+      "name": "柏",
+      "reading": "かしわ",
+      "description": "松島条に「松栢樅杉檜栝皆美朩」と列挙される。",
+      "refs": [
+        "L252"
+      ],
+      "refs_compact": "L252"
+    },
+    {
+      "category": "花木",
+      "name": "樅",
+      "reading": "しょう",
+      "description": "松島条に美木として列挙される。",
+      "refs": [
+        "L252"
+      ],
+      "refs_compact": "L252"
+    },
+    {
+      "category": "花木",
+      "name": "檜",
+      "reading": "ひのき",
+      "description": "松島条に美木として列挙される。",
+      "refs": [
+        "L252"
+      ],
+      "refs_compact": "L252"
+    },
+    {
+      "category": "花木",
+      "name": "藤葛",
+      "reading": "とうかつ",
+      "description": "水北胡氏園の学古庵を取り巻く蔓植物。",
+      "refs": [
+        "L296",
+        "L298"
+      ],
+      "refs_compact": "L296，L298"
+    },
+    {
+      "category": "花木",
+      "name": "青蘋",
+      "reading": "せいひん",
+      "description": "湖園条の水辺の植物。動いて林陰と合する。",
+      "refs": [
+        "L342"
+      ],
+      "refs_compact": "L342"
+    },
+    {
+      "category": "制度・用語",
+      "name": "造化",
+      "reading": "ぞうか",
+      "description": "天地自然の創造作用。僧坊の植栽や洛陽の接ぎ木が造化の功を奪うと評される。",
+      "refs": [
+        "L009",
+        "L242"
+      ],
+      "refs_compact": "L009，L242"
+    },
+    {
+      "category": "制度・用語",
+      "name": "土圭",
+      "reading": "どけい",
+      "description": "日影を測る器具。洛陽が天下の中央であることを示す。",
+      "refs": [
+        "L012"
+      ],
+      "refs_compact": "L012"
+    },
+    {
+      "category": "制度・用語",
+      "name": "熙寧",
+      "reading": "きねい",
+      "description": "神宗の年号。変法（新法）が行われ天下が風靡した時期。",
+      "refs": [
+        "L026"
+      ],
+      "refs_compact": "L026"
+    },
+    {
+      "category": "制度・用語",
+      "name": "丞相",
+      "reading": "じょうしょう",
+      "description": "宰相。大丞相司馬公、王丞相、程丞相、趙相などとして見える。",
+      "refs": [
+        "L028",
+        "L224",
+        "L229"
+      ],
+      "refs_compact": "L028，L224，L229"
+    },
+    {
+      "category": "制度・用語",
+      "name": "元祐",
+      "reading": "げんゆう",
+      "description": "哲宗の年号。文叔が太学の官にあった時、留守が西園で宴集した時。",
+      "refs": [
+        "L037",
+        "L128"
+      ],
+      "refs_compact": "L037，L128"
+    },
+    {
+      "category": "制度・用語",
+      "name": "太學",
+      "reading": "たいがく",
+      "description": "文叔が元祐の時に官を置いたとされる。",
+      "refs": [
+        "L037"
+      ],
+      "refs_compact": "L037"
+    },
+    {
+      "category": "制度・用語",
+      "name": "建中靖國",
+      "reading": "けんちゅうせいこく",
+      "description": "徽宗の年号。文叔が党人に竄せられた時。",
+      "refs": [
+        "L038"
+      ],
+      "refs_compact": "L038"
+    },
+    {
+      "category": "制度・用語",
+      "name": "黨人",
+      "reading": "とうじん",
+      "description": "建中靖国に再び邪朋が用いられ、文叔が竄せられた先。",
+      "refs": [
+        "L038"
+      ],
+      "refs_compact": "L038"
+    },
+    {
+      "category": "制度・用語",
+      "name": "太師",
+      "reading": "たいし",
+      "description": "最高位の栄誉職。潞公・韓王の官として見える。",
+      "refs": [
+        "L042",
+        "L043",
+        "L234",
+        "L273"
+      ],
+      "refs_compact": "L042–L043，L234，L273"
+    },
+    {
+      "category": "制度・用語",
+      "name": "紹聖",
+      "reading": "しょうせい",
+      "description": "哲宗の年号。党禁・譴逐の時期。",
+      "refs": [
+        "L044",
+        "L050"
+      ],
+      "refs_compact": "L044，L050"
+    },
+    {
+      "category": "制度・用語",
+      "name": "宣仁聖烈",
+      "reading": "せんじんせいれつ",
+      "description": "宣仁聖烈皇后（英宗の皇后・高氏）。誣謗され廃降されたと序にいう。",
+      "refs": [
+        "L046"
+      ],
+      "refs_compact": "L046"
+    },
+    {
+      "category": "制度・用語",
+      "name": "昭慈獻聖",
+      "reading": "しょうじけんせい",
+      "description": "昭慈献聖皇后（哲宗の皇后・孟氏）。廃位・降格されたと序にいう。",
+      "refs": [
+        "L046"
+      ],
+      "refs_compact": "L046"
+    },
+    {
+      "category": "制度・用語",
+      "name": "銅駝",
+      "reading": "どうだ",
+      "description": "宮門に置かれた銅製の駱駝。洛陽の荒廃の象徴として「銅駝荊棘」の語で知られる。",
+      "refs": [
+        "L056"
+      ],
+      "refs_compact": "L056"
+    },
+    {
+      "category": "制度・用語",
+      "name": "開元",
+      "reading": "かいげん",
+      "description": "唐の玄宗の年号。繁華の全盛期として原序・論曰に引かれる。",
+      "refs": [
+        "L062",
+        "L378"
+      ],
+      "refs_compact": "L062，L378"
+    },
+    {
+      "category": "制度・用語",
+      "name": "黍離",
+      "reading": "しょり",
+      "description": "『詩経』の「黍離」の詩。故宮の荒廃を嘆く意。原序の詩に「漢苑隋宮巳黍離」。",
+      "refs": [
+        "L063"
+      ],
+      "refs_compact": "L063"
+    },
+    {
+      "category": "制度・用語",
+      "name": "覆轍",
+      "reading": "ふくてつ",
+      "description": "前人の失敗の轍。原序の詩に「覆轍の由來は皆在説（後）」と見える。",
+      "refs": [
+        "L064"
+      ],
+      "refs_compact": "L064"
+    },
+    {
+      "category": "制度・用語",
+      "name": "紹興八年",
+      "reading": "しょうこうはちねん",
+      "description": "1138年。張琰が原序を書した年。",
+      "refs": [
+        "L069"
+      ],
+      "refs_compact": "L069"
+    },
+    {
+      "category": "制度・用語",
+      "name": "迷樓",
+      "reading": "めいろう",
+      "description": "前世に伝える迷いの楼。董氏西園の屈曲深邃な堂をこれに類するものと評する。",
+      "refs": [
+        "L127"
+      ],
+      "refs_compact": "L127"
+    },
+    {
+      "category": "制度・用語",
+      "name": "留守",
+      "reading": "るしゅ",
+      "description": "西京留守。元祐中に董氏西園で宴集を好んだ。",
+      "refs": [
+        "L128"
+      ],
+      "refs_compact": "L128"
+    },
+    {
+      "category": "制度・用語",
+      "name": "元豐",
+      "reading": "げんぽう",
+      "description": "神宗の年号。董氏の二園が官没・荒廃した時。",
+      "refs": [
+        "L131"
+      ],
+      "refs_compact": "L131"
+    },
+    {
+      "category": "制度・用語",
+      "name": "開府",
+      "reading": "かいふ",
+      "description": "王開府の官。",
+      "refs": [
+        "L147"
+      ],
+      "refs_compact": "L147"
+    },
+    {
+      "category": "制度・用語",
+      "name": "給事",
+      "reading": "きゅうじ",
+      "description": "劉氏園の主・劉給事の官。",
+      "refs": [
+        "L162"
+      ],
+      "refs_compact": "L162"
+    },
+    {
+      "category": "制度・用語",
+      "name": "木經",
+      "reading": "もくけい",
+      "description": "建築の法式書。劉氏園の涼堂を「木経に合う」と評する。",
+      "refs": [
+        "L163"
+      ],
+      "refs_compact": "L163"
+    },
+    {
+      "category": "制度・用語",
+      "name": "門下侍郎",
+      "reading": "もんかじろう",
+      "description": "安公の官。門下省の副長官。",
+      "refs": [
+        "L172"
+      ],
+      "refs_compact": "L172"
+    },
+    {
+      "category": "制度・用語",
+      "name": "中書侍郎",
+      "reading": "ちゅうしょじろう",
+      "description": "歸仁園を所有した官。說郛・聞見後錄は「中書李侍郎」に作る。人名は本文になし。",
+      "refs": [
+        "L201"
+      ],
+      "refs_compact": "L201"
+    },
+    {
+      "category": "制度・用語",
+      "name": "節度使",
+      "reading": "せつどし",
+      "description": "苖侯の官。唐代以来の地方軍政長官。",
+      "refs": [
+        "L204"
+      ],
+      "refs_compact": "L204"
+    },
+    {
+      "category": "制度・用語",
+      "name": "開寶",
+      "reading": "かいほう",
+      "description": "太祖の年号。王溥が宰相であった時。",
+      "refs": [
+        "L206"
+      ],
+      "refs_compact": "L206"
+    },
+    {
+      "category": "制度・用語",
+      "name": "直龍圖閣",
+      "reading": "ちょくりゅうとがく",
+      "description": "趙氏の官。苖帥園の水東の地を得た。",
+      "refs": [
+        "L225"
+      ],
+      "refs_compact": "L225"
+    },
+    {
+      "category": "制度・用語",
+      "name": "將作",
+      "reading": "しょうさく",
+      "description": "将作監。趙韓王の宅園を国初に詔して営治させた官司。",
+      "refs": [
+        "L232"
+      ],
+      "refs_compact": "L232"
+    },
+    {
+      "category": "制度・用語",
+      "name": "平泉花木記",
+      "reading": "へいせんかぼくき",
+      "description": "唐の李徳裕（李衞公）の著。百余種の花木を記すのみと引かれる。",
+      "refs": [
+        "L241"
+      ],
+      "refs_compact": "L241"
+    },
+    {
+      "category": "制度・用語",
+      "name": "河圖志",
+      "reading": "かとし",
+      "description": "黄帝が玄扈臺に坐したという伝承を載せる書。",
+      "refs": [
+        "L278"
+      ],
+      "refs_compact": "L278"
+    },
+    {
+      "category": "制度・用語",
+      "name": "兼六",
+      "reading": "けんろく",
+      "description": "湖園条で「この六つを兼ねる」とされる六つの条件（宏大・幽邃、人力・蒼古、水泉・眺望）を指し、のちに兼六園の名の由来ともなった語。本文に「兼六」の語はなく「兼此六者」とある。",
+      "refs": [
+        "L324",
+        "L325",
+        "L326",
+        "L327"
+      ],
+      "refs_compact": "L324–L327"
+    },
+    {
+      "category": "制度・用語",
+      "name": "流杯",
+      "reading": "りゅうはい",
+      "description": "楊侍郎園の流杯。水が急でも旁らに触れないのを異とする。",
+      "refs": [
+        "L359",
+        "L363"
+      ],
+      "refs_compact": "L359，L363"
+    },
+    {
+      "category": "制度・用語",
+      "name": "師子",
+      "reading": "しし",
+      "description": "師子園の師子。石ではなく地に数十尺入り、武后の天枢の残りであるという。",
+      "refs": [
+        "L360",
+        "L364",
+        "L365"
+      ],
+      "refs_compact": "L360，L364–L365"
+    },
+    {
+      "category": "制度・用語",
+      "name": "天樞",
+      "reading": "てんすう",
+      "description": "武后が造った銅鉄の柱。銷鑠し尽くさなかった残りが師子であるという伝え。",
+      "refs": [
+        "L365"
+      ],
+      "refs_compact": "L365"
+    },
+    {
+      "category": "制度・用語",
+      "name": "貞觀",
+      "reading": "じょうがん",
+      "description": "唐の太宗の年号。公卿貴戚が東都に館を開いた時期。",
+      "refs": [
+        "L378"
+      ],
+      "refs_compact": "L378"
+    },
+    {
+      "category": "制度・用語",
+      "name": "五季",
+      "reading": "ごき",
+      "description": "五代。唐末の乱離に続く酷烈な時期。",
+      "refs": [
+        "L379"
+      ],
+      "refs_compact": "L379"
+    },
+    {
+      "category": "制度・用語",
+      "name": "洛陽名園記",
+      "reading": "らくようめいえんき",
+      "description": "李格非（文叔）の著、全1巻。論曰に「名園記の作」とあり、邵博記に「洛陽名園記」と見える。",
+      "refs": [
+        "L386",
+        "L393"
+      ],
+      "refs_compact": "L386，L393"
+    },
+    {
+      "category": "制度・用語",
+      "name": "靖康",
+      "reading": "きょうこう",
+      "description": "欽宗の年号。その後の変乱（靖康の変）で洛陽の園林は火災により失われたとされる。",
+      "refs": [
+        "L392"
+      ],
+      "refs_compact": "L392"
+    },
+    {
+      "category": "制度・用語",
+      "name": "與周益州帖",
+      "reading": "しゅうえきしゅうにあたうるじょう",
+      "description": "王羲之が益州刺史周氏に与えた書簡。成都への思いを致したもの。",
+      "refs": [
+        "L401"
+      ],
+      "refs_compact": "L401"
+    },
+    {
+      "category": "制度・用語",
+      "name": "臥遊",
+      "reading": "がゆう",
+      "description": "宗少文が山水画を掛けて遊んだ故事に由来する語。陳瑗書の主題。",
+      "refs": [
+        "L402",
+        "L405",
+        "L415"
+      ],
+      "refs_compact": "L402，L405，L415"
+    },
+    {
+      "category": "制度・用語",
+      "name": "弧矢",
+      "reading": "こし",
+      "description": "弧（弓）と矢。天地四方に及ぼうとする志のたとえ。",
+      "refs": [
+        "L406"
+      ],
+      "refs_compact": "L406"
+    },
+    {
+      "category": "制度・用語",
+      "name": "夢華錄",
+      "reading": "むかろく",
+      "description": "陳瑗が蔵した書。『東京夢華録』（孟元老）。",
+      "refs": [
+        "L414"
+      ],
+      "refs_compact": "L414"
+    },
+    {
+      "category": "制度・用語",
+      "name": "東京記",
+      "reading": "とうきょうき",
+      "description": "陳瑗が蔵した書。『東京記』。",
+      "refs": [
+        "L414"
+      ],
+      "refs_compact": "L414"
+    },
+    {
+      "category": "制度・用語",
+      "name": "河南志",
+      "reading": "かなんし",
+      "description": "陳瑗が蔵した書。『河南志』。",
+      "refs": [
+        "L414"
+      ],
+      "refs_compact": "L414"
+    }
+  ]
+}
