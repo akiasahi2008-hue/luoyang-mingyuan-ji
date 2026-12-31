@@ -1,0 +1,497 @@
+/* 洛陽名園記 固有の追加スタイル（寺塔記 custom.css を踏襲した assets/page.css の後ろに結合して使用） */
+.toc-details {
+  margin: 0 0 22px 0;
+  border: 1px solid #d9c99e;
+  border-radius: 8px;
+  background-color: #fbf7ea;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+.toc-details > summary {
+  cursor: pointer;
+  padding: 8px 14px;
+  font-weight: bold;
+  color: #5c4614;
+  list-style-position: inside;
+}
+.toc-inner {
+  padding: 0 14px 12px;
+  border-top: 1px solid #e6dcc2;
+}
+.toc-chapters, .toc-subs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-chapters > li { margin-top: 8px; }
+.toc-chapters > li > a {
+  display: inline-block;
+  font-weight: bold;
+  color: #6b5010;
+  text-decoration: none;
+  border-bottom: 1px solid #d9c99e;
+  padding: 1px 4px;
+}
+.toc-subs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 5px 0 2px 0;
+}
+.toc-subs a {
+  display: inline-block;
+  color: #4b4b4b;
+  text-decoration: none;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: #f3ecd9;
+}
+.toc-subs a:hover, .toc-chapters > li > a:hover {
+  background: #e8d9b4;
+  color: #3d2f0b;
+}
+.toc-chapter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+.toc-count {
+  font-size: 0.78em;
+  color: #7a6a48;
+  white-space: nowrap;
+}
+
+/* 訳者補足括弧（青）・原文の割り注（茶）・校注（T2093対校、橙）の区別 */
+.tr-gloss {
+  background-color: #eef3f8;
+  border-bottom: 1px dashed #8aa0b5;
+  color: #33485c;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.orig-note {
+  background-color: #f4ecd8;
+  border-bottom: 1px dotted #a8863d;
+  color: #5d4716;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.col-note {
+  background-color: #fdeee9;
+  border-bottom: 1px dashed #b5654a;
+  color: #7a2f17;
+  padding: 0 2px;
+  border-radius: 2px;
+  font-size: 0.96em;
+}
+.note-badge {
+  display: inline-block;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 10.5px;
+  font-weight: bold;
+  color: #6e5010;
+  background: #efe1bd;
+  border: 1px solid #d2bd87;
+  border-radius: 3px;
+  padding: 0 6px;
+  margin: 0 4px 0 0;
+  letter-spacing: 0.02em;
+}
+.collation-badge {
+  background: #fbe3da;
+  border-color: #d8a48f;
+  color: #7a2f17;
+}
+.t-row.is-heading.is-section-title {
+  margin-top: 2.2em;
+  margin-bottom: 1.2em;
+}
+.t-row.is-heading.is-section-title .translation-line {
+  font-size: 1.35em;
+  text-align: center;
+  border-top: 2px double #c0a154;
+  border-bottom: 1px solid #c0a154;
+  padding: 8px 0;
+  letter-spacing: 0.25em;
+}
+.t-row.is-heading.is-subheading {
+  margin-top: 1.9em;
+  margin-bottom: 0.7em;
+}
+.t-row.is-heading.is-subheading .translation-line {
+  font-size: 1.08em;
+  border-left: 5px solid #b08a2e;
+  padding-left: 10px;
+  color: #3b2c0c;
+}
+.orig-meta { margin: 0 0 6px 0; }
+.t-row .collation-line {
+  margin: 0.2em 0 0.8em 0;
+  padding: 5px 10px;
+  background: #fbf1ec;
+  border-left: 3px solid #c9866c;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.82em;
+  line-height: 1.6;
+  color: #6a3018;
+  text-indent: 0;
+  text-align: left;
+}
+
+/* 解説カード内の根拠・推定バッジ */
+.ev-badge {
+  display: inline-block;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 1px 6px;
+  border-radius: 999px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.ev-source { background: #e4f1e6; color: #1d5a2a; border: 1px solid #b9d8bf; }
+.ev-infer { background: #fdf0df; color: #8a4a08; border: 1px solid #e7c796; }
+.ev-note { background: #efe8d8; color: #5d4a1c; border: 1px solid #d6c69e; }
+.ev-other { background: #e6eef8; color: #1f4f73; border: 1px solid #b9d0e6; }
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  font-size: 0.88em;
+  margin: 6px 0 10px;
+}
+.legend-item { display: inline-flex; align-items: center; gap: 4px; }
+
+/* 人物・地名・用語カード */
+.entity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+  gap: 9px;
+}
+.entity-card {
+  background: #fcfaf3;
+  border: 1px solid #e2d8be;
+  border-left: 3px solid #d2bd87;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 0.84em;
+  line-height: 1.65;
+}
+.entity-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.entity-name { font-weight: bold; color: #2c2416; font-size: 1.02em; }
+.entity-reading { font-weight: normal; color: #777; font-size: 0.88em; margin-left: 3px; }
+.entity-meta { font-size: 0.86em; color: #7a6a48; margin-bottom: 4px; }
+.entity-desc { margin: 0 0 6px !important; font-size: 1em !important; }
+.entity-refs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.88em;
+  color: #6b5b38;
+}
+.line-ref {
+  font-family: inherit;
+  font-size: 0.86em;
+  font-weight: bold;
+  padding: 1px 6px;
+  border: 1px solid #c9b47c;
+  border-radius: 4px;
+  background: #f8f1df;
+  color: #6b5010;
+  cursor: pointer;
+  line-height: 1.45;
+}
+.line-ref:hover { background: #b08a2e; color: #fff; }
+
+/* 寺条一覧・GIS対応表 */
+.temple-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 8px;
+  margin: 8px 0;
+}
+.temple-card {
+  background: #fcfaf3;
+  border: 1px solid #e2d8be;
+  border-left: 4px solid #c0a154;
+  border-radius: 6px;
+  padding: 7px 9px;
+  font-size: 0.84em;
+  line-height: 1.6;
+}
+.temple-card .tc-name { font-weight: bold; color: #3b2c0c; }
+.temple-card .tc-fang { color: #7a6a48; font-size: 0.9em; margin-left: 4px; }
+.temple-card .tc-node { color: #5d4716; font-size: 0.9em; }
+.gis-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82em;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+.gis-table th, .gis-table td {
+  border: 1px solid #e2d8be;
+  padding: 4px 6px;
+  vertical-align: top;
+  text-align: left;
+}
+.gis-table th { background: #f3ecd9; color: #5c4614; white-space: nowrap; }
+.gis-link-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #6b5010;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.88em;
+  border: 1px solid #57400a;
+  margin: 2px 4px 2px 0;
+}
+.gis-link-btn:hover { background: #8a6a18; }
+.comm-card-body .linked-list { list-style: disc; font-size: 0.93em; line-height: 1.8; }
+.comm-card-body .linked-list a { color: #6b5010; font-weight: bold; }
+.comm-card-body .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 7px; margin: 8px 0; }
+.stat-box { background: #fbf6e8; border: 1px solid #e4d8bc; border-radius: 6px; padding: 6px 8px; text-align: center; }
+.stat-num { display: block; font-size: 1.2em; font-weight: bold; color: #6b5010; line-height: 1.3; }
+.stat-label { display: block; font-size: 0.78em; color: #65583b; }
+.banner-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 10px;
+  font-size: 0.84em;
+  line-height: 1.6;
+}
+.banner-legend .legend-item { display: inline-flex; align-items: center; gap: 4px; color: #4b3f22; }
+
+/* 本文ヘッダ・表示凡例 */
+.work-header { margin-bottom: 16px; }
+.work-kicker {
+  margin: 0 0 2px 0;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.8em;
+  color: #8b6914;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-indent: 0;
+}
+.display-legend {
+  margin: 0 0 18px 0;
+  padding: 8px 12px;
+  background: #fbf7ea;
+  border: 1px solid #e2d6b6;
+  border-radius: 6px;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.82em;
+  line-height: 1.65;
+  color: #4a3d20;
+}
+.display-legend .legend-row { margin: 0; }
+.glossary-inline {
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+}
+.footer-license {
+  margin-top: 18px;
+  font-size: 0.86em;
+  color: #555;
+  line-height: 1.75;
+  text-align: left;
+}
+.footer-license a { color: #8b6914; }
+
+/* カテゴリバッジ（寺塔記で追加） */
+.cat-geo { background-color: #e4f0f8; color: #1f4f73; }
+.cat-gallery { background-color: #f3e8f6; color: #5a2c6b; }
+.cat-source { background-color: #e9ecef; color: #3f4a55; }
+
+/* JavaScript 無効時の表示 */
+.noscript-banner {
+  margin: 0;
+  padding: 8px 16px;
+  background: #fff6d9;
+  border-bottom: 1px solid #d9c99e;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #5a4515;
+}
+@media (max-width: 900px) {
+  .t-row.is-heading.is-section-title .translation-line { font-size: 1.18em; }
+  .entity-grid, .temple-list { grid-template-columns: 1fr; }
+  .toc-subs { gap: 3px 4px; }
+}
+
+/* === 洛陽名園記 追加分 === */
+/* 層タグ */
+.layer-badge {
+  display: inline-block;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 10.5px;
+  font-weight: bold;
+  line-height: 1.5;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.layer-joyo { background: #eef3f8; color: #1f4f73; border-color: #b9d0e6; }
+.layer-honbun { background: #e4f1e6; color: #1d5a2a; border-color: #b9d8bf; }
+.layer-jingkang { background: #fdeee9; color: #7a2f17; border-color: #d8a48f; }
+.layer-shao { background: #fdf0df; color: #8a4a08; border-color: #e7c796; }
+.layer-chen { background: #efe8f6; color: #5a2c6b; border-color: #cdb8df; }
+.row-header-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 6px 0; }
+.gis-link-btn.gis-link-inline {
+  font-size: 0.74rem;
+  padding: 3px 9px;
+  font-weight: bold;
+  line-height: 1.45;
+  white-space: normal;
+  text-align: left;
+}
+.t-row.is-heading.is-subheading .orig-meta { margin-bottom: 4px; }
+
+/* 校注（原文欄の下に表示） */
+.t-row .annotation-box {
+  margin-top: 8px;
+  padding: 6px 9px 4px;
+  background: #fbf1ec;
+  border-left: 3px solid #c9866c;
+  border-radius: 0 5px 5px 0;
+  text-indent: 0;
+  text-align: left;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.82em;
+  line-height: 1.65;
+  color: #6a3018;
+}
+.annotation-box-head { font-weight: bold; color: #7a2f17; margin-bottom: 3px; font-size: 0.92em; }
+.annotation-line { padding: 5px 0; border-top: 1px dashed #e3c2b4; }
+.annotation-line:first-of-type { border-top: 0; }
+.ann-title { font-weight: bold; color: #5a2412; margin-left: 2px; }
+.ann-body { margin: 2px 0 1px; color: #3d2a22; }
+.ann-variants {
+  margin-top: 2px;
+  padding: 3px 6px;
+  background: #fff8f4;
+  border: 1px solid #ecd2c6;
+  border-radius: 4px;
+  color: #6a4a3a;
+  font-size: 0.94em;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.translation-line.has-ann::after {
+  content: "校注";
+  display: inline-block;
+  margin-left: 5px;
+  padding: 0 4px;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.55em;
+  font-weight: bold;
+  line-height: 1.55;
+  vertical-align: super;
+  color: #7a2f17;
+  background: #fbe3da;
+  border: 1px solid #d8a48f;
+  border-radius: 3px;
+  text-indent: 0;
+}
+
+/* カテゴリバッジ（洛陽名園記） */
+.cat-garden { background-color: #e4f1e6; color: #1d5a2a; }
+.cat-collation { background-color: #fbe3da; color: #7a2f17; }
+.cat-source { background-color: #e9ecef; color: #3f4a55; }
+
+/* テーブルの横スクロール（スマホで画面をはみ出さない） */
+.table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0; }
+.table-wrap .gis-table { margin: 0; min-width: 520px; }
+.comm-card-body { overflow-wrap: anywhere; word-break: break-word; }
+.comm-card-body p { margin: 0 0 0.7em !important; }
+.comm-card-body .annotation-list { padding-left: 1.4em; font-size: 0.9em; line-height: 1.7; }
+.comm-card-body .annotation-list li { margin-bottom: 8px; }
+.comm-card-body code { font-size: 0.9em; background: #f3ecd9; padding: 0 3px; border-radius: 3px; }
+.comm-card-body .gis-link-btn { margin: 3px 4px 3px 0; }
+
+/* スマートフォン専用の表示 */
+.mobile-only { display: none !important; }
+
+/* スマートフォン（≤900px）: 1カラム・本文主・解説は本文下または切替 */
+@media (max-width: 900px) {
+  html, body { max-width: 100%; }
+  body.has-commentary {
+    display: block;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+  body.has-commentary .app-header {
+    position: sticky;
+    top: 0;
+    z-index: 200;
+  }
+  .header-main { padding: 6px 10px 5px; gap: 6px; }
+  .header-kicker { font-size: 10px; }
+  .header-book-title { font-size: 16px; }
+  .header-period-badge { font-size: 10px; padding: 1px 6px; white-space: normal; }
+  .view-mode-group { padding: 2px; gap: 2px; }
+  .view-mode-btn { padding: 6px 8px; font-size: 12px; min-height: 36px; gap: 4px; }
+  .view-mode-btn svg { width: 13px; height: 13px; }
+  .header-sub { padding: 4px 10px 6px; gap: 5px; font-size: 11.5px; }
+  body.has-commentary .breadcrumb { font-size: 11.5px; line-height: 1.6; }
+  .header-font-tools { font-size: 11.5px; gap: 5px; }
+  .header-font-tools button { padding: 3px 9px; min-height: 32px; }
+  .header-font-tools input[type="range"] { width: 78px; }
+  .split-workspace { display: block; overflow: visible; flex: none; }
+  .split-pane { display: block; min-width: 0 !important; overflow: visible; width: 100% !important; flex: none !important; }
+  .split-resizer { display: none !important; }
+  .pane-header { padding: 6px 10px; font-size: 12px; gap: 5px; }
+  .pane-title { font-size: 12px; }
+  .pane-controls { gap: 4px; }
+  .pane-select { max-width: 150px; font-size: 12px; padding: 3px 5px; min-height: 32px; }
+  .pane-mini-btn { font-size: 11.5px; padding: 4px 8px; min-height: 32px; display: inline-flex; align-items: center; text-decoration: none; }
+  .mobile-only { display: inline-flex !important; }
+  .pane-body { overflow: visible; max-height: none; padding: 12px 14px 40px; }
+  .container-inner, .commentary-inner { max-width: 100%; }
+  body.mode-split .pane-left { border-bottom: 2px solid #c0a154; }
+  body.mode-left #pane-right, body.mode-right #pane-left { display: none !important; }
+  body.mode-split #pane-right, body.mode-left #pane-left, body.mode-right #pane-right { display: block !important; }
+  body.mode-left #pane-left, body.mode-right #pane-right { flex: none !important; width: 100% !important; }
+  body.mode-left .only-in-split, body.mode-right .only-in-split { display: none !important; }
+  body.mode-left .only-in-single, body.mode-right .only-in-single { display: inline-flex !important; }
+  .toc-details { font-size: 0.84rem; }
+  .toc-chapter-row { gap: 3px 6px; }
+  .toc-count { white-space: normal; }
+  .translation-line { padding: 3px 0; }
+  .t-row { margin-bottom: 1em; }
+  .t-row:not(.is-heading) p { text-indent: 0.6em; text-align: left; }
+  .orig-text { word-break: break-all; overflow-wrap: anywhere; }
+  .orig-meta { margin-bottom: 4px; }
+  .gis-link-btn.gis-link-inline { font-size: 0.74rem; padding: 4px 8px; }
+  .display-legend { font-size: 0.8em; padding: 7px 9px; }
+  .comm-filter-bar { padding: 6px 10px; gap: 5px; }
+  .comm-filter-pills { gap: 4px; }
+  .comm-filter-btn { font-size: 11.5px; padding: 4px 8px; min-height: 32px; }
+  .comm-card { padding: 14px 13px; margin-bottom: 12px; }
+  .comm-card-title { font-size: 1.02em; }
+  .entity-grid { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  .gis-table { font-size: 0.8em; }
+  .table-wrap .gis-table { min-width: 480px; }
+  .nav-bottom { flex-wrap: wrap; gap: 8px; font-size: 13px; }
+  .footer { font-size: 0.82em; text-align: left; margin-top: 30px; }
+  .work-header h1 { font-size: 1.4em; }
+  h2.chapter-title { font-size: 0.98em; margin-bottom: 16px; }
+}

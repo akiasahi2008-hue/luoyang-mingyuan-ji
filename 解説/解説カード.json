@@ -1,0 +1,746 @@
+{
+  "version": "1.0",
+  "source_note": "底本（暫定）: Wikisource「洛陽名園記 (四庫全書本)」 https://zh.wikisource.org/wiki/洛陽名園記_(四庫全書本) pageid 229013 / revid 14234065 / 2026-12-20T20:08:49Z。実体は文淵閣四庫全書 0587冊（葉957a〜989b）の Proofread Page（pagequality level=1 未校正）。底本は未確定。對校: Kanripo KR2k0093、Wikisource『洛陽名園記』（涵芬樓本『說郛』系）、Wikisource『聞見後錄 (四庫全書本)』卷24・25、識典古籍『說郛』卷二十六 OCR（参考）。",
+  "banner": {
+    "badge": "北宋・李格非『洛陽名園記』（全1巻・19園＋論曰）",
+    "title": "「洛陽名園記」は何を語るか——北宋末の洛陽、19の名園とその興廃",
+    "desc": "北宋末の李格非（字は文叔）が洛陽の名園19所を記し、末尾の「論曰」で天下の治乱と園圃の興廃を論じた書。富鄭公園から吕文穆園まで、園主・由来・亭臺池沼・花木を描き、原序（張琰・紹興八年）・靖康付加文・邵博記・陳瑗書を伴う。原文416行・和訳416行（1行＝1行）、人物・園名・地名・用語223項目、解説カード35枚。"
+  },
+  "categories": [
+    {
+      "key": "all",
+      "label": "すべて"
+    },
+    {
+      "key": "overview",
+      "label": "概要",
+      "badge": "概要",
+      "css": "cat-intro"
+    },
+    {
+      "key": "source",
+      "label": "底本・作者",
+      "badge": "底本",
+      "css": "cat-source"
+    },
+    {
+      "key": "gardens",
+      "label": "園ごと",
+      "badge": "園",
+      "css": "cat-garden"
+    },
+    {
+      "key": "people",
+      "label": "人物",
+      "badge": "人物",
+      "css": "cat-people"
+    },
+    {
+      "key": "glossary",
+      "label": "用語・施設",
+      "badge": "用語",
+      "css": "cat-glossary"
+    },
+    {
+      "key": "collation",
+      "label": "校注",
+      "badge": "校注",
+      "css": "cat-collation"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ov-01",
+      "category": "overview",
+      "badge": "概要",
+      "title": "洛陽名園記とは：北宋末の洛陽、19の名園と園圃の興廃",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 『洛陽名園記』は北宋末の李格非（りかくひ、字は文叔（りぶんしゅく））が撰した全1巻の書。洛陽にあった名園19所（富鄭公園・董氏西園・董氏東園・環谿・劉氏園・叢春園・天王院花園子・歸仁園・苖帥園・趙韓王園・李氏仁豐園・松島・東園・紫金臺張氏園・水北胡氏園・大字寺園・獨樂園・湖園・吕文穆園）を順に記し、末尾の「論曰」（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L373\">L373</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L390\">L390</button>）で洛陽の盛衰を天下の治乱の候（しるし）とし、園圃の興廃を洛陽盛衰の候とする（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L374\">L374</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L383\">L383</button>）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 巻頭の原序（張琰・紹興八年＝1138年、<button type=\"button\" class=\"line-ref\" data-jump-line=\"L002\">L002</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L069\">L069</button>）は、洛陽の園池が隋唐の旧跡を因り、北宋の盛時に館榭池臺・花卉が華夏に比ぶるものなしと述べ、文叔の記が単なる台榭池館の賞美ではないことを説く。本文の後には靖康付加文（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L391\">L391</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L392\">L392</button>）・邵博記（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L393\">L393</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L398\">L398</button>）・陳瑗書（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L399\">L399</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L416\">L416</button>）が続く。</p><div class=\"stat-grid\"><div class=\"stat-box\"><span class=\"stat-num\">416行</span><span class=\"stat-label\">原文＝和訳</span></div><div class=\"stat-box\"><span class=\"stat-num\">19園</span><span class=\"stat-label\">＋原序・論曰等</span></div><div class=\"stat-box\"><span class=\"stat-num\">223件</span><span class=\"stat-label\">人物・園名・用語</span></div><div class=\"stat-box\"><span class=\"stat-num\">35枚</span><span class=\"stat-label\">解説カード</span></div></div><div class=\"comm-callout\"><strong>底本は未確定です。</strong>現在は Wikisource「洛陽名園記 (四庫全書本)」（文淵閣四庫全書 0587冊の転写・未校正）を暫定底本としています。詳細は「底本と出典」カードをご覧ください。</div>",
+      "foot": [
+        {
+          "label": "原序の冒頭へ",
+          "line": "L001"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        },
+        {
+          "label": "陳瑗書の末尾へ",
+          "line": "L416"
+        }
+      ]
+    },
+    {
+      "id": "ov-02",
+      "category": "overview",
+      "badge": "構成",
+      "title": "構成と層：原序・19園・論曰・靖康付加文・邵博記・陳瑗書（全416行）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 本文は層タグで5層に区別しています。四庫提要は本文外（翻訳対象外）として解説でのみ扱います。</p><div class=\"table-wrap\"><table class=\"gis-table\"><thead><tr><th>層タグ</th><th>内容</th><th>節</th><th>行数</th><th>行ID</th></tr></thead><tbody><tr><td>原序</td><td>洛陽名園記原序（張琰・紹興八年三月望日）</td><td>S00</td><td>69</td><td>L001–L069</td></tr><tr><td>本文</td><td>19園（富鄭公園〜吕文穆園）＋論曰</td><td>B01–B19・R00</td><td>321</td><td>L070–L390</td></tr><tr><td>靖康付加文</td><td>洛陽名公卿園林為天下第一…</td><td>K00</td><td>2</td><td>L391–L392</td></tr><tr><td>邵博記</td><td>予得李格非文叔洛陽名園記…河南邵博記</td><td>H00</td><td>6</td><td>L393–L398</td></tr><tr><td>陳瑗書</td><td>晉王右軍…永嘉陳瑗伯玉書</td><td>C00</td><td>18</td><td>L399–L416</td></tr></tbody></table></div><p><span class=\"ev-badge ev-source\">原文根拠</span> 全416行 ＝ 見出し21行（原序見出し・園名19・「論曰」）＋散文395行。原文に句読点がないため、文字の追加・削除をせず、文意・句法の切れ目で分割し、連結すると原文44行（4,047字）に完全復元できます（分割根拠は各データの split_basis に記録）。</p><p><span class=\"ev-badge ev-other\">他史料</span> 四庫全書本では「論曰」の直後に靖康付加文・邵博記が連接し、陳瑗書が続きます。原序は四庫提要が「この本に佚す」と述べる一方、文淵閣四庫全書本の巻頭には現存します（提要と本文の不一致）。</p>",
+      "foot": [
+        {
+          "label": "原序へ",
+          "line": "L001"
+        },
+        {
+          "label": "富鄭公園へ",
+          "line": "L070"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        },
+        {
+          "label": "靖康付加文へ",
+          "line": "L391"
+        }
+      ]
+    },
+    {
+      "id": "ov-03",
+      "category": "overview",
+      "badge": "背景",
+      "title": "時代背景：北宋末の洛陽・新法と党争・靖康の変・南宋紹興",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 原序は、熙寧の変革（新法）の時「天下風靡」するなかで大丞相司馬公（司馬光）を首領として「必不可」とする者があったこと、文叔が洛陽の盛時にあって今日の禍を見通したことを述べます（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L026\">L026</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L036\">L036</button>）。また文叔が元祐に太学の官にあり、建中靖国に党人として竄せられ、娘（李清照とされる）が趙挺之の子に嫁いだと記します（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L037\">L037</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L041\">L041</button>）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 論曰は、唐の貞観・開元の盛時に公卿貴戚が東都に館を開いた者が千有余邸あったが、乱離と五季の酷烈によって池塘竹樹は丘墟、高亭大榭は灰燼となり、唐とともに滅びたと述べます（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L378\">L378</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L382\">L382</button>）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 靖康付加文は「洛陽名公卿園林為天下第一、靖康後祝融囘祿盡取以去矣」と、靖康の後の大火で園林が失われたと記します（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L391\">L391</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L392\">L392</button>）。邵博記は李格非の文を読み涙したと述べ（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L393\">L393</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L398\">L398</button>）、陳瑗書は王羲之・宗少文の故事を引きつつ「臥遊の意」を記します（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L399\">L399</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L416\">L416</button>）。</p><p><span class=\"ev-badge ev-infer\">推定</span> 原序の張琰は紹興八年（1138年）三月望日の署（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L069\">L069</button>）。邵博記・陳瑗書も南宋期のものとみられますが、本文に年次は明記されません。靖康付加文は四庫本では論曰の直後・邵博記の直前に連接し、聞見後錄（四庫全書本）では邵博の序説の一部として引かれます。後人の付加とみる説があり、層タグで区別しています（要確認）。</p>",
+      "foot": [
+        {
+          "label": "原序の新法批判へ",
+          "line": "L026"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        },
+        {
+          "label": "靖康付加文へ",
+          "line": "L391"
+        }
+      ]
+    },
+    {
+      "id": "ov-04",
+      "category": "overview",
+      "badge": "凡例",
+      "title": "読み方・凡例：行クリックで原文、層タグ、校注35件、根拠バッジ",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<ul class=\"linked-list\"><li><strong>本文（左）</strong>：和訳は原文1行＝和訳1行のミラー。各和訳行をクリック（スマホはタップ）すると、その行の原文と校注が開きます。行IDは L001〜L416 で、各和訳行に <code>#L001</code> などのアンカーがあります。</li><li><strong>層タグ</strong>：<span class=\"layer-badge layer-joyo\">原序</span> <span class=\"layer-badge layer-honbun\">本文（19園・論曰）</span> <span class=\"layer-badge layer-jingkang\">靖康付加文</span> <span class=\"layer-badge layer-shao\">邵博記</span> <span class=\"layer-badge layer-chen\">陳瑗書</span> を色分けで表示。各節の見出しにも層バッジがあります。</li><li><strong>校注</strong>：重点候補96件から表示用に選んだ35件（必須2件＝作者表記・湖園「兼六」句＋選定33件）を、該当行の原文欄の下に表示します。</li><li><strong>訳文の括弧</strong>：<span class=\"tr-gloss\">青色</span>＝訳者による補足（読み・説明）／<span class=\"col-note\">橙色</span>＝校注・異文の注意（例: 說郛・聞見後錄では…に作る）。</li><li><strong>根拠バッジ</strong>：<span class=\"ev-badge ev-source\">原文根拠</span>本文に明記／<span class=\"ev-badge ev-other\">他史料</span>対校資料・書誌・GIS／<span class=\"ev-badge ev-infer\">推定</span>本文から確定しない推定／<span class=\"ev-badge ev-note\">未詳・校注</span>未確定・異同。</li><li><strong>表示切替</strong>：右上の「本文のみ／左右分割／解説のみ」で表示を切替。スマートフォンでは1カラムになり、同じボタンで本文と解説を切り替えられます。文字サイズは A−／スライダー／A＋ で調整できます。</li></ul>",
+      "foot": [
+        {
+          "label": "原序の冒頭へ",
+          "line": "L001"
+        },
+        {
+          "label": "校注の選定一覧へ",
+          "line": "L324"
+        }
+      ]
+    },
+    {
+      "id": "src-01",
+      "category": "source",
+      "badge": "底本",
+      "title": "底本と出典：暫定底本は Wikisource「洛陽名園記 (四庫全書本)」・底本未確定",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-other\">他史料</span> 使用したテキストは、Wikisource「洛陽名園記 (四庫全書本)」（https://zh.wikisource.org/wiki/洛陽名園記_(四庫全書本)、pageid 229013 / revid 14234065 / 2026-12-20T20:08:49Z）です。これは文淵閣四庫全書 0587冊（葉957a〜989b）の Proofread Page を読み込んだもので、各ページの校訂状態は <code>pagequality level=\"1\"</code>（未校正）です。取得日は 2026-12-31（UTC）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> したがって<strong>底本（版本）は未確定</strong>です。四庫全書系の文淵閣本を暫定底本として扱い、確定事項とはしません。原文の文字は書き換えず、欠字・文字化けは0件（`{{SKchar|3392}}` 1箇所のみ表示文字「眩」に置換）。「朩」は四庫本の字形（木の異体）で欠字ではありません。</p><p><span class=\"ev-badge ev-other\">他史料</span> 対校資料：Kanripo KR2k0093（文淵閣四庫全書・同一版本の別転写、句読点除去後の字面で正本と完全一致・差分0）／Wikisource「洛陽名園記」（1927年涵芬樓本『說郛』による旨の注記）＋「洛陽名園記序」／Wikisource「聞見後錄 (四庫全書本)」卷24・卷25（邵博所引）／識典古籍『說郛』卷二十六 OCR（宛委山堂本系統と推定・参考のみ）。津逮祕書本は公開本文電子テキスト未確認のため書誌情報のみです。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> 四庫提要は「張琰序はこの本に佚す」と述べますが、文淵閣四庫全書本の巻頭には原序が現存します（提要と本文の不一致）。四庫提要は本文外として翻訳せず、この解説でのみ扱います。</p>",
+      "foot": [
+        {
+          "label": "原序へ",
+          "line": "L001"
+        },
+        {
+          "label": "作者表記の異同へ",
+          "line": "L002"
+        }
+      ]
+    },
+    {
+      "id": "src-02",
+      "category": "source",
+      "badge": "作者",
+      "title": "作者表記の異同（李格非／李廌）——津逮祕書本は「華州李廌」と誤題",
+      "row_range": [
+        "L002",
+        "L393"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 正本の巻首は「宋 李格非 撰」、邵博記は「予得李格非文叔洛陽名園記」（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L393\">L393</button>）とし、原序冒頭も「山東李文叔」と記します（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L002\">L002</button>）。李格非（りかくひ、字は文叔（りぶんしゅく））は済南の人で、元祐末に国子博士、紹聖初に礼部郎・提点京東刑獄となり、党籍により罷免され、李清照の父とされます。</p><div class=\"table-wrap\"><table class=\"gis-table\"><thead><tr><th>資料</th><th>作者表記</th><th>根拠</th></tr></thead><tbody><tr><td>四庫全書本（暫定底本）</td><td>宋 李格非 撰</td><td>巻首・四庫提要・邵博記</td></tr><tr><td>說郛（涵芬樓本系）</td><td>李格非</td><td>Wikisource ページの作者表記。說郛卷26 OCR も「宋李格非」</td></tr><tr><td>聞見後錄（四庫全書本）</td><td>李格非</td><td>邵博の序説「予得李格非文叔洛陽名園記」・論曰の冒頭「李格非曰」</td></tr><tr><td>津逮祕書本</td><td><strong>華州 李廌</strong></td><td>四庫提要、名古屋大学本・徐州図書館本等の目録（李廌撰・毛晉訂）</td></tr><tr><td>文政11年和刻本（津逮系・松本幸彦重校）</td><td>宋 濟南 李格非撰</td><td>岩瀬文庫書誌（卷首）。津逮本を底に李格非へ訂正し校異を付す</td></tr></tbody></table></div><p><span class=\"ev-badge ev-other\">他史料</span> 四庫提要は、毛晉『津逮祕書』が「華州李廌」と題するのを誤りとし、邵博『聞見後錄』が李格非の名で全文を載せること、同時代人の記述に誤りはないことを根拠に、毛晉の誤題と断じています。文政11年（1828年）の和刻本（松本幸彦重校）も巻首を「李格非撰」に訂正しています。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> 現段階の判断：作者は<strong>李格非</strong>。津逮祕書本の「華州李廌」は誤題とされますが、津逮本本文の直接対校と文政和刻本の校異は未確認です（要確認）。</p>",
+      "foot": [
+        {
+          "label": "原序の冒頭へ",
+          "line": "L002"
+        },
+        {
+          "label": "邵博記へ",
+          "line": "L393"
+        }
+      ]
+    },
+    {
+      "id": "src-03",
+      "category": "source",
+      "badge": "対校",
+      "title": "対校資料と校注：重点候補96件から表示35件へ",
+      "row_range": [
+        "L324",
+        "L327"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-other\">他史料</span> 正本（四庫全書本）と、Kanripo KR2k0093・說郛（涵芬樓本系）・聞見後錄（四庫全書本 卷24・25）・說郛卷26 OCR（参考）を対校しました。句読点除去後の字面の差分ブロック数は、四庫別転写 0件／說郛 264件／聞見後錄 263件（全件は原文/対校/自動差分.md）。このうち意味・語句に関わるものを重点候補96件として記録し、ページに表示する校注35件（必須2件＋選定33件）を選びました。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> 湖園「兼六」句の異同（正本行38＝<button type=\"button\" class=\"line-ref\" data-jump-line=\"L324\">L324</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L327\">L327</button>）は必須校注です。詳細は「校注」カテゴリの「湖園『兼六』句の異同」カードをご覧ください。</p><div class=\"table-wrap\"><table class=\"gis-table\"><thead><tr><th>句</th><th>正本（四庫本）</th><th>說郛</th><th>聞見後錄（四庫本 卷25）</th></tr></thead><tbody><tr><td>幽邃</td><td>少幽邃</td><td>少幽邃</td><td>少幽邃</td></tr><tr><td>蒼古</td><td><strong>少蒼古</strong></td><td><strong>少蒼古</strong></td><td><strong>乏蒼古</strong></td></tr><tr><td>水泉</td><td>多水泉者</td><td><strong>水泉多者</strong></td><td>多水泉者</td></tr><tr><td>眺望</td><td><strong>艱眺望</strong></td><td><strong>艱眺望</strong></td><td><strong>無眺望</strong></td></tr><tr><td>兼六</td><td>兼此六者</td><td>兼此六者</td><td><strong>能</strong>兼此六者</td></tr></tbody></table></div><p><span class=\"ev-badge ev-note\">未詳・校注</span> 正本は「少蒼古」「艱眺望」を維持し、說郛・聞見後錄の異文を校注に併記します。網絡公開の現代排印本には「乏閑古」に作るものがあります（參考）。說郛卷26 OCR は「少蒼古・難眺望」（OCRのため參考のみ）。津逮祕書本の本文と文政和刻本の校異は未確認です。</p><p><span class=\"ev-badge ev-other\">他史料</span> 構造の異同：聞見後錄（四庫全書本）は卷24（叢春園まで）・卷25（天王院花園子から）に分載し、四庫提要の「第十七巻」とは卷次が異なります。說郛は「靖康後」を「夷虜以勢役」に作ります。</p>",
+      "foot": [
+        {
+          "label": "湖園の兼六句へ",
+          "line": "L324"
+        },
+        {
+          "label": "校注表示35件へ",
+          "line": "L324"
+        }
+      ]
+    },
+    {
+      "id": "src-04",
+      "category": "source",
+      "badge": "出典",
+      "title": "出典・ライセンス・底本未確定・リンク",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<div id=\"license\"><p><span class=\"ev-badge ev-other\">他史料</span> <strong>出典（原典）</strong>：Wikisource「洛陽名園記 (四庫全書本)」 https://zh.wikisource.org/wiki/洛陽名園記_(四庫全書本) （CC BY-SA 4.0、出典明記。原典は公有領域）。取得版：pageid 229013 / revid 14234065 / 2026-12-20T20:08:49Z / user PacmanD。実体は文淵閣四庫全書 0587冊 の Proofread Page（葉957a〜989b・pagequality level=1 未校正）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>底本は未確定です。</strong>四庫全書系（文淵閣四庫全書）を暫定底本としており、版本の確定は今後の課題です。</p><p><span class=\"ev-badge ev-other\">他史料</span> <strong>ライセンス</strong>：本ページの和訳・解説・解説カード・ページデザイン・OGP画像は CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。原文は Wikisource の CC BY-SA 4.0 に由来し、原典は公有領域です。詳細はリポジトリの LICENSE を参照してください。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>注意</strong>：本ページの和訳・解説には AI による翻訳を含みます。正確な内容は原文を参照してください。推定・同定には「要確認」「とみられる」と明記しています。</p><p><span class=\"ev-badge ev-other\">他史料</span> <strong>リンク</strong>：<a class=\"gis-link-btn\" href=\"../洛陽伽藍記/map/index.html\" target=\"_blank\" rel=\"noopener\">洛陽ミクロGIS（北宋レイヤー）↗</a><a class=\"gis-link-btn\" href=\"../史書.html\">史書ポータルへ戻る</a></p><p>公開URL：https://aki-asahi.com/hobby/史書/洛陽名園記/index.html ／ 底本・対校・行分割・和訳・抽出の確定値は README.md と各JSONを参照。</p></div>",
+      "foot": [
+        {
+          "label": "ページ先頭（原序）へ",
+          "line": "L001"
+        }
+      ]
+    },
+    {
+      "id": "g01",
+      "category": "gardens",
+      "badge": "園",
+      "title": "01 富鄭公園（ふていこうえん）",
+      "row_range": [
+        "L070",
+        "L109"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 富弼（鄭国公）の新園。洛陽園池の多くが隋唐の旧跡を因るなか、最も新たに開かれた園で景物最勝とされる。探春亭・四景堂・通津橋・流亭・紫筠堂・䕃樾亭・賞幽臺・重波軒・四洞（土筠・水筠・石筠・榭筠）・五亭・梅臺・天光臺・臥雲堂などを含む。坊名の記載はなくGIS未配置（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L070\">L070</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L109\">L109</button>（全40行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。本文は「洛陽園池多因隋唐之舊、獨富鄭公園最為近闢」「鄭公自還政事歸第…燕息此園幾二十年」とし、邸から東へ出て探春亭に至るのみで、坊名・方位の特定手がかりはない。 GIS未配置（要確認）。新規マーカーは作らない（DESIGN.md）。</p>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L070"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "category": "gardens",
+      "badge": "園",
+      "title": "02 董氏西園（とうしせいえん）",
+      "row_range": [
+        "L110",
+        "L128"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 董氏の西園。亭臺花木を行列区処とせず、歳増月葺によって成った。堂三・石芙蓉・池など。元祐中に留守が宴集した。坊名の記載なし。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L110\">L110</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L128\">L128</button>（全19行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。「自南門入…」と南門・池・堂の記述があるのみ。 GIS未配置（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L112\">A06</button> 董氏西園「周旋景物」：正本「周旋」を說郛・聞見後錄は「疑因」に作る。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L114\">A07</button> 董氏西園「在大地間」：正本「大地間」を說郛・聞見後錄は「大池間」に作る。文意からは「大池間」が自然（校注候補）。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L118\">A08</button> 董氏西園「四面甚敞」：正本「敞」を說郛は「蔽」に作る。聞見後錄は正本と同じ「敞」。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L110"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "category": "gardens",
+      "badge": "園",
+      "title": "03 董氏東園（とうしとうえん）",
+      "row_range": [
+        "L129",
+        "L145"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 董氏の東園。董氏は財をもって洛陽に雄たりしたが、元豐中に官没となり二園とも荒廃。それでも規模は称賛に値するとされる。栝・流盃亭・寸碧亭・含碧堂・醒酒池などを含む。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L129\">L129</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L145\">L145</button>（全17行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。「東園北向入門…」と北向きの門があるのみ。董氏の二園の一つ。 GIS未配置（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L137\">A09</button> 董氏東園「載歌舞」：說郛は「酒」を補う。聞見後錄は「載歌舞游之」で正本と同じ。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L129"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g04",
+      "category": "gardens",
+      "badge": "園",
+      "title": "04 環谿（かんけい）",
+      "row_range": [
+        "L146",
+        "L160"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 王開府の宅園。華亭・涼榭・多景楼・風月臺・錦㕔・秀野臺などを含み、池が環のように巡る。宏大壮麗で洛中に並ぶものなしとされる。坊名の記載なし。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L146\">L146</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L160\">L160</button>（全15行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。王開府宅園。南の多景楼から嵩高・少室・龍門・大谷を、北の風月臺から隋唐宮闕を望むとあるが、坊名・城外方位は特定できない。 GIS未配置（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L148\">A10</button> 環谿「南臨池左右翼」：正本は「池」1字。說郛は「池谿」、聞見後錄は「池池」に作る。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L158\">A11</button> 環谿「使可張幄次」：聞見後錄は「使」を「上」に作り「次」を脱する。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L146"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "category": "gardens",
+      "badge": "園",
+      "title": "05 劉氏園（りゅうしえん）",
+      "row_range": [
+        "L161",
+        "L170"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 劉給事の園。涼堂・臺・廊廡などを含み、洛人は「劉氏小景」と称した。今は二つに分けられ他園と争えないとされる。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L161\">L161</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L170\">L170</button>（全10行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。劉給事園。西南に臺一区。洛人「劉氏小景」。 GIS未配置（要確認）。</p>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L161"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "category": "gardens",
+      "badge": "園",
+      "title": "06 叢春園（そうしゅんえん）",
+      "row_range": [
+        "L171",
+        "L183"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> もと尹氏の園を門下侍郎安公が購入。叢春亭・先春亭があり、北に洛水を望む。坊名の記載なし。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L171\">L171</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L183\">L183</button>（全13行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。尹氏から安公が購入。叢春亭の上から北に洛水・天津橋を望む。 GIS未配置（要確認）。</p>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L171"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g07",
+      "category": "gardens",
+      "badge": "園",
+      "title": "07 天王院花園子（てんのういんかえんし）",
+      "row_range": [
+        "L184",
+        "L193"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 天王院の花園。他の池亭はなく牡丹数十万本のみ。花時には市が立ち管弦が奏され、士女が遊ぶ。坊名の記載はなく、天王院も河南志の坊注・既存北宋寺観に同名がない（GIS側注記・要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L184\">L184</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L193\">L193</button>（全10行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。天王院の花園で池亭なし。天王院は河南志の坊注・既存北宋寺観に同名がない（GIS側注記）。 GIS未配置（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L192\">A12</button> 天王院花園子「姚黃魏紫一枝千錢」：正本は「一枝千錢」のみ。說郛・聞見後錄は「愈難得」「魏花一枝千錢」を加える。聞見後錄は「姚魏花」に作る。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L184"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g08",
+      "category": "gardens",
+      "badge": "園",
+      "title": "08 歸仁園（きじんえん）",
+      "row_range": [
+        "L194",
+        "L202"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 坊名「歸仁」を園名とする。一坊を尽くす広さで、唐の牛僧孺園。七里檜はその旧木。今は中書侍郎の所有（說郛・聞見後錄は「中書李侍郎」）。牡丹・芍薬・竹・桃李などを含む。GISは歸仁坊に模式配置（本文の坊名に拠る）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L194\">L194</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L202\">L202</button>（全9行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：対応（GIS配置・歸仁坊・確度中）。本文に「歸仁、其坊名也」と明記（L195）。園はこの一坊を尽くす。GISは歸仁坊に模式配置。 本文の坊名に拠る対応（GISは模式配置・要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L201\">A13</button> 歸仁園「中書侍郎」：說郛・聞見後錄は「李」を補う。正本は官名のみで人名を欠く。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L194"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g09",
+      "category": "gardens",
+      "badge": "園",
+      "title": "09 苖帥園（びょうすいえん）",
+      "row_range": [
+        "L203",
+        "L230"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 節度使苖侯が開宝宰相王溥の園を得て造った園（聞見後錄は「苗帥園」）。七葉二樹・竹・松・池・水軒・橋亭など。水東は直龍図閣趙氏の所有。坊名の記載はないが、GISは會節坊の王溥宅・王史館園に比定（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L203\">L203</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L230\">L230</button>（全28行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：推定（GIS配置・會節坊・確度中）。本文に坊名の記載なし。開宝宰相王溥園を苖侯が得たとあり、GISは河南志會節坊の王溥宅・王史館園に相当するとみて會節坊へ模式配置。 推定同定（要確認）。GIS名は「苗帥園」、正本は「苖帥園」。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L207\">A14</button> 苖帥園「景物皆蒼老」：正本「蒼老」を說郛・聞見後錄は「蒼然」に作る。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L212\">A15</button> 苖帥園「剏」4箇所：說郛は「剏（造る）」を4箇所とも「架（架ける）」に作る。聞見後錄は「剏」のまま。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L221\">A16</button> 苖帥園「駕出水上」：正本「駕」を說郛・聞見後錄は「板」に作る。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L230\">A17</button> 苖帥園「趙韓王園獨可與諸園列」：聞見後錄は「趙韓王園に及ばず」の意に作る。文意が大きく異なる。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L203"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "category": "gardens",
+      "badge": "園",
+      "title": "10 趙韓王園（ちょうかんおうえん）",
+      "row_range": [
+        "L231",
+        "L239"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 趙韓王（趙普）の宅園。国初に将作に詔して営治させ、経画制作は禁省にほぼ等しい。韓王の没後、子孫は京師に住み、園池は鍵をかけるのが常となった。坊名の記載はないが、GISは從善坊の趙普宅に比定（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L231\">L231</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L239\">L239</button>（全9行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：推定（GIS配置・從善坊・確度中）。本文に坊名の記載なし。趙普の宅園で国初に将作に詔して営治。GISは河南志從善坊の趙普宅に相当するとみて從善坊へ模式配置（仁風坊の趙普園も参照）。 推定同定（要確認）。</p>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L231"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "category": "gardens",
+      "badge": "園",
+      "title": "11 李氏仁豐園（りしじんぽうえん）",
+      "row_range": [
+        "L240",
+        "L250"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 甘露院の東にある李氏の園。人力が整い洛中の花木を尽くす。四并・迎翠・濯纓・観徳・超然の五亭（說郛・聞見後錄は「觀清」に作る）。GISは睦仁坊の甘露院東李氏園に比定（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L240\">L240</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L250\">L250</button>（全11行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：推定（GIS配置・睦仁坊・確度中）。本文に「甘露院東李氏園」とある（L248）。GISは河南志睦仁坊の甘露院東李氏園に比定して睦仁坊へ模式配置。 推定同定（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L250\">A18</button> 李氏仁豐園「觀徳五亭」：正本「觀徳」を說郛・聞見後錄は「觀清」に作る。聞見後錄は「五亭」を「四亭」に作る。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L240"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "category": "gardens",
+      "badge": "園",
+      "title": "12 松島（しょうとう）",
+      "row_range": [
+        "L251",
+        "L266"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 数百年の松のある園。唐は袁象先園、本朝は李文定公（李迪）に属し、今は呉氏の園で三世を伝える。東南隅の双松が奇。道院・池・亭榭などを含む。GISは睦仁坊の李迪園に比定（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L251\">L251</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L266\">L266</button>（全16行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：推定（GIS配置・睦仁坊・確度中）。本文に坊名の記載なし。本朝属李文定公丞相（李迪）とあり、GISは河南志睦仁坊の李迪園（本袁象先園、園有松島）に比定して睦仁坊へ模式配置。 推定同定（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L260\">A19</button> 松島「北構堂東北曰道院」：說郛は「構」を「修」、「曰」を「有」に作る。聞見後錄は「曰」を脱する。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L251"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "category": "gardens",
+      "badge": "園",
+      "title": "13 東園（とうえん）",
+      "row_range": [
+        "L267",
+        "L273"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 文潞公（文彦博）の東園。もと薬圃で「地薄東城」（東城に接する）。水が広く、淵映・瀍水（說郛は漂水、聞見後錄は縹水）・湘膚・薬圃の二堂二堂を含む。坊名の記載なし（聞見後錄は見出しを「東田」に作る）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L267\">L267</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L273\">L273</button>（全7行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。本文に「地薄東城」（東城に接する）とあり、東城付近の区域的手がかり。西は邸を去ること一里余り。 GIS未配置（要確認）。区域レベル（東城付近）の模式配置の可否は地図側Issueで扱う。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L270\">A20</button> 東園「淵映瀍水二堂」：正本「瀍水」を說郛は「漂水」、聞見後錄は「縹水」に作る。水名の異同。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L267"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "category": "gardens",
+      "badge": "園",
+      "title": "14 紫金臺張氏園（しきんだいちょうしえん）",
+      "row_range": [
+        "L274",
+        "L280"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 東園から城に沿って北にある張氏園。亭四。『河図』の玄扈臺・郭璞の洛汭伝承を引く。坊名の記載なし。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L274\">L274</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L280\">L280</button>（全7行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。「自東園並城而北」（東園から城に沿って北）とあり、東城の北という手がかり。玄扈臺・洛汭の伝承を引く。 GIS未配置（要確認）。</p>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L274"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "category": "gardens",
+      "badge": "園",
+      "title": "15 水北胡氏園（すいほくこしえん）",
+      "row_range": [
+        "L281",
+        "L299"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 水北にある胡氏の二園。邙山の麓・瀍水のほとりにあり、岸を穿って二つの土室を造り、水に臨む。玩月臺・学古庵など。坊名の記載なし。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L281\">L281</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L299\">L299</button>（全19行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。「水北胡氏二園相距十餘步、在邙山之麓、瀍水經其旁」とあり、邙山の麓・瀍水のほとりという区域的手がかり。 GIS未配置（要確認）。区域レベル（邙山麓・瀍水畔）の模式配置の可否は地図側Issueで扱う。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L288\">A21</button> 水北胡氏園「凡登覽徜徉」：正本「徜徉」を說郛・聞見後錄は「而惝恍」に作る。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L298\">A22</button> 水北胡氏園「避松檜騫藤葛…」：說郛は「騫」1字を脱し、聞見後錄は「避松檜騫藤葛的然與人目相㑹」13字を脱する。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L281"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "category": "gardens",
+      "badge": "園",
+      "title": "16 大字寺園（だいじじえん）",
+      "row_range": [
+        "L300",
+        "L311"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 唐の白楽天（白居易）の旧園。楽天の「吾が第は履道坊にあり」の語を引き、今は張氏がその半ばを得て会隠園とする。水竹は洛陽で第一。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L300\">L300</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L311\">L311</button>（全12行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：対応（GIS配置・履道坊・確度中）。白楽天の語として「吾有第在履道坊」と明記（L302）。GISは履道坊に模式配置（唐レイヤーの白居易宅とは別レイヤー）。 本文の坊名に拠る対応（GISは模式配置・要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L308\">A23</button> 大字寺園「其水其朩」：說郛は「其水其木」を「某水某木」に作る。聞見後錄は「凡曰」を補い「其水其木」を脱し「存」を「在」に作る。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L310\">A24</button> 大字寺園「不可恃耶」：說郛は「耶」を「也」に作る。聞見後錄は「不可」を「不足」に作る。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L300"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "category": "gardens",
+      "badge": "園",
+      "title": "17 獨樂園（どくらくえん）",
+      "row_range": [
+        "L312",
+        "L322"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 司馬温公（司馬光）が迂叟と号し、その園を独楽園と呼んだ。卑小で他園と列しないが、読書堂・澆花亭・弄水種竹軒・見山臺・釣魚庵・採薬圃などを含む。坊名の記載なし。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L312\">L312</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L322\">L322</button>（全11行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：未収録（GIS未配置・確度低）。位置の手がかり：坊名の記載なし。司馬温公の園で、洛陽城内の所在を本文から特定できない。 GIS未配置（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L319\">A25</button> 獨樂園「竹杪落蕃蔓草」：說郛は「落」を脱し「草」を「繫」に作る。聞見後錄は「竹梢」「蔓草」に作り「爾」を脱する。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L312"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g18",
+      "category": "gardens",
+      "badge": "園",
+      "title": "18 湖園（こうえん）",
+      "row_range": [
+        "L323",
+        "L345"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 唐の裴晉公（裴度）の宅園。園中に湖があり、百花洲・四并堂・桂堂・迎暉亭・梅臺・知止庵・環翠亭・翠樾軒などを含む。「兼六」の句で知られる。坊名の記載はないが、GISは集賢坊の湖園に比定（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L323\">L323</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L345\">L345</button>（全23行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：推定（GIS配置・集賢坊・確度中）。本文に坊名の記載なし。唐の裴晉公（裴度）宅園。GISは河南志集賢坊の湖園に比定して集賢坊へ模式配置。 推定同定（要確認）。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L324\">A02</button> 湖園「兼六」句：正本は「少蒼古」「多水泉者」「艱眺望」「兼此六者」。說郛は「水泉多者」の語順で「少蒼古」「艱眺望」、聞見後錄（四庫全書本）は「乏蒼古」「無眺望」「能兼此六者」に作る。兼六園の名の由来として知られる句であり、異同を併記して正本を維持する。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L331\">A26</button> 湖園「百花洲・四并堂」：聞見後錄は「百花洲」を「百花湖」に作り、堂の説明（名蓋舊堂蓋新也／名蓋不足勝蓋有餘也）を省く。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L337\">A27</button> 湖園「過横地…曲逕」：正本「横地」を說郛・聞見後錄は「橫池」に作り、ともに「循」を補う。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L341\">A28</button> 湖園「白晝眩」：正本「眩」を聞見後錄は「暝」に作る。說郛は「眩」で正本と同じ。</li></ul><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>「兼六」句（必須校注）</strong>：正本は「少蒼古」「艱眺望」、說郛は「水泉多者」の語順で「少蒼古」「艱眺望」、聞見後錄（四庫全書本 卷25）は「乏蒼古」「無眺望」「能兼此六者」に作ります。正本を維持し異文を併記します（詳細は「校注」カテゴリ）。</p>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L323"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "g19",
+      "category": "gardens",
+      "badge": "園",
+      "title": "19 吕文穆園（りょぼくえん）",
+      "row_range": [
+        "L346",
+        "L372"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 呂蒙正（文穆公）の園。伊水の上流にあり、木茂り竹盛ん。亭三・橋・池がある。洛陽の他の名物として大隠荘の梅・楊侍郎園の流杯・師子園の師子を挙げ、嘉猷・会節・恭安・渓園など隋唐の官園にも触れる。GISは集賢坊の呂蒙正園に比定（要確認）。</p><p><span class=\"ev-badge ev-source\">原文根拠</span> 本文の範囲：<button type=\"button\" class=\"line-ref\" data-jump-line=\"L346\">L346</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L372\">L372</button>（全27行・見出し込み）。和訳は左の本文を参照。</p><p><span class=\"ev-badge ev-infer\">推定</span> <strong>洛陽ミクロGIS（北宋レイヤー）</strong>：推定（GIS配置・集賢坊・確度中）。本文に「吕文穆園在伊水上流」とある（L351）が坊名の記載なし。GISは河南志集賢坊の呂蒙正園に比定して集賢坊へ模式配置。 推定同定（要確認）。GIS名は「呂文穆園」、正本は「吕文穆園」。伊水上流という記述と集賢坊配置の関係は要確認。</p><p><span class=\"ev-badge ev-note\">未詳・校注</span> <strong>この園の校注（表示選定）</strong></p><ul class=\"linked-list\"><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L364\">A29</button> 吕文穆園「師子非石也」：聞見後錄は「非」を「丱」に作る。「丱」は「非」の字形誤とみられる。</li><li><button type=\"button\" class=\"line-ref\" data-jump-line=\"L366\">A30</button> 吕文穆園「皆隋唐官園」：說郛は「舍此」を脱し「官園」を「公主園」に作る。聞見後錄は正本と同じ「官園」。</li></ul>",
+      "foot": [
+        {
+          "label": "この園の見出しへ",
+          "line": "L346"
+        },
+        {
+          "label": "論曰へ",
+          "line": "L373"
+        }
+      ]
+    },
+    {
+      "id": "pe-01",
+      "category": "people",
+      "badge": "人物",
+      "title": "人物一覧：李格非・富弼・司馬光・文彦博・邵博・陳瑗ら（36件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "entity_category": "人物",
+      "intro_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 本文に現れる人物36件を、読み・説明・参照行ID付きで収録しました。本文に名のない人物（王開府・劉給事・安公・苖侯・程丞相・張氏・胡氏・呂太史・浮休侍郎など）は「名は本文に記載なし」「要確認」と明記しています。李格非の娘は本文に名がなく、のちの李清照とみられることを「推定（要確認）」としています。</p>"
+    },
+    {
+      "id": "gl-01",
+      "category": "glossary",
+      "badge": "用語",
+      "title": "施設・亭臺一覧：四景堂・探春亭・百花洲・四并堂・翠樾軒ら（56件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "entity_category": "施設・亭臺",
+      "intro_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 19園に登場する亭・堂・臺・軒・樓・榭・橋・洞・庵・池・土室など56件。同名の「梅臺」は富鄭公園と湖園で別項目としています。</p>"
+    },
+    {
+      "id": "gl-02",
+      "category": "glossary",
+      "badge": "用語",
+      "title": "地名・坊名一覧：洛陽・河南城・歸仁坊・履道坊・伊水・洛水・邙山・大庾嶺ら（32件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "entity_category": "地名・坊名",
+      "intro_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 本文に現れる地名・坊名・河川・山名など32件。坊名が本文に明記されるのは歸仁坊（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L195\">L195</button>）と履道坊（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L302\">L302</button>）です。</p>"
+    },
+    {
+      "id": "gl-03",
+      "category": "glossary",
+      "badge": "用語",
+      "title": "花木一覧：牡丹・姚黃・魏紫・芍藥・竹・松・栝・梅・酴醿ら（27件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "entity_category": "花木",
+      "intro_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 本文に現れる花木27件。牡丹は「花王」、天王院花園子の数十万本、姚黃・魏紫は一枝千銭と記されます（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L185\">L185</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L193\">L193</button>）。栝はイブキ（びゃくしん）としました。</p>"
+    },
+    {
+      "id": "gl-04",
+      "category": "glossary",
+      "badge": "用語",
+      "title": "制度・用語一覧：官職・年号・典籍・故事（45件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "entity_category": "制度・用語",
+      "intro_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 留守・太學・黨人・節度使・門下侍郎・中書侍郎・太師・丞相・直龍圖閣・將作などの制度・官職、熙寧・元祐・紹聖・元豐・開寶・建中靖國・貞觀・開元・紹興八年・靖康などの年号、『平泉花木記』『木經』『河圖志』『東京記』『河南志』『夢華錄』『與周益州帖』などの典籍、臥遊・弧矢・覆轍・銅駝・黍離・天樞などの用語45件。「兼六」は本文に語としては現れない後世の称である旨を説明に明記しています。</p>"
+    },
+    {
+      "id": "gl-05",
+      "category": "glossary",
+      "badge": "用語",
+      "title": "園名一覧：19園と本文に言及される諸園（27件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "entity_category": "園名",
+      "intro_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 19園（富鄭公園〜吕文穆園）に加え、本文に言及される會隠園・大隠莊・楊侍郎園・師子園・嘉猷・會節・恭安・溪園の8件、計27件。19園の詳細は「園ごと」カードを参照してください。</p>"
+    },
+    {
+      "id": "co-01",
+      "category": "collation",
+      "badge": "校注",
+      "title": "【必須】湖園「兼六」句の異同——少蒼古／乏蒼古、艱眺望／無眺望",
+      "row_range": [
+        "L324",
+        "L327"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-source\">原文根拠</span> 正本（四庫全書本）の湖園条（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L324\">L324</button>〜<button type=\"button\" class=\"line-ref\" data-jump-line=\"L327\">L327</button>）は「洛人云園圃之勝不能相兼者六務宏大者少幽邃／人力勝者少蒼古／多水泉者艱眺望／兼此六者惟湖園而巳」。兼六園の名の由来として知られる句です。</p><div class=\"table-wrap\"><table class=\"gis-table\"><thead><tr><th>資料</th><th>句</th></tr></thead><tbody><tr><td>正本（四庫全書本）</td><td>宏大者<strong>少</strong>幽邃／人力勝者<strong>少蒼古</strong>／<strong>多水泉者</strong>／<strong>艱眺望</strong>／兼此六者</td></tr><tr><td>說郛（涵芬樓本系）</td><td>宏大者少幽邃／人力勝者<strong>少蒼古</strong>／<strong>水泉多者</strong>（語順）／<strong>艱眺望</strong>／兼此六者</td></tr><tr><td>聞見後錄（四庫全書本 卷25）</td><td>宏大者少幽邃／人力勝者<strong>乏蒼古</strong>／多水泉者／<strong>無眺望</strong>／<strong>能</strong>兼此六者</td></tr><tr><td>說郛卷26 OCR（參考）</td><td>…力勝者少蒼古、水泉密者難眺望、兼此六者…（OCRのため參考のみ）</td></tr><tr><td>（參考）網絡公開の現代排印本</td><td>人力勝者<strong>乏閑古</strong>、多水泉者無眺望</td></tr></tbody></table></div><p><span class=\"ev-badge ev-note\">未詳・校注</span> 正本は「少蒼古」「多水泉者」「艱眺望」「兼此六者」を維持し、說郛・聞見後錄の異文を校注に併記します。聞見後錄（四庫全書本）は「乏蒼古」「無眺望」「能兼此六者」に作り、說郛は語順が「水泉多者」に異なります。湖園の他の異同：聞見後錄は「百花洲」を「百花湖」に作ること（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L331\">L331</button>）、說郛・聞見後錄は「過横地」を「過橫池」に作り「循」を補うこと（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L337\">L337</button>）、聞見後錄は「白晝眩」を「白晝暝」に作ること（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L341\">L341</button>）。</p>",
+      "foot": [
+        {
+          "label": "湖園の見出しへ",
+          "line": "L323"
+        },
+        {
+          "label": "兼六句へ",
+          "line": "L324"
+        }
+      ]
+    },
+    {
+      "id": "co-02",
+      "category": "collation",
+      "badge": "校注",
+      "title": "校注表示選定35件の一覧（必須2件＋選定33件）",
+      "row_range": [
+        "L001",
+        "L416"
+      ],
+      "body_html": "<p><span class=\"ev-badge ev-note\">未詳・校注</span> 重点候補96件から、ページに表示する校注35件を選定しました。各項目の対象行の原文欄の下に表示されます。正本の文字は書き換えず、異文は校注として併記します。</p><ol class=\"annotation-list\"><li><strong>A01 作者表記（李格非／李廌）</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L002\">L002</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L393\">L393</button>）<span class=\"ev-badge ev-note\">必須</span> <br>正本：四庫全書本 卷首「宋 李格非 撰」・邵博記「予得李格非文叔洛陽名園記」<br>対校：津逮祕書本「華州李廌（四庫提要・諸目録）」／文政11年和刻本「宋 濟南 李格非撰（津逮本を訂正）」<br>表示：著者は李格非（りかくひ、字は文叔）。津逮祕書本は「華州李廌（りち）」と誤題するが、四庫提要は邵博『聞見後錄』が李格非と明記することを根拠に誤題とする。文政11年（1828）の和刻本（松本幸彦重校）も李格非に訂正している。</li><li><strong>A02 湖園「兼六」句</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L324\">L324</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L325\">L325</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L326\">L326</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L327\">L327</button>）<span class=\"ev-badge ev-note\">必須</span> <br>正本：正本（四庫全書本）: 洛人云園圃之勝不能相兼者六務宏大者少幽邃／人力勝者少蒼古／多水泉者艱眺望／兼此六者惟湖園而巳<br>対校：說郛（涵芬樓本系）「洛人云︰園圃之勝，不能相兼者，六務。宏大者，少幽邃。人力勝者，少蒼古。水泉多者，艱眺望。兼此六者，惟湖園而已。」／聞見後錄（四庫全書本 卷25）「洛人云園圃之勝不能相兼者六務宏大者少幽邃人力勝者乏蒼古多水泉者無眺望能兼此六者惟湖園而已」／（参考）modern 排印本「人力勝者乏閑古，多水泉者無眺望」<br>表示：正本は「少蒼古」「多水泉者」「艱眺望」「兼此六者」。說郛は「水泉多者」の語順で「少蒼古」「艱眺望」、聞見後錄（四庫全書本）は「乏蒼古」「無眺望」「能兼此六者」に作る。兼六園の名の由来として知られる句であり、異同を併記して正本を維持する。</li><li><strong>A03 原序「可以致近世之盛」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L022\">L022</button>）<br>正本：可以致近世之盛<br>対校：說郛「可以知近世之盛」<br>表示：說郛は「致」を「知」に作る。正本「致」は近世の盛を招来した意、說郛「知」は知る意。</li><li><strong>A04 原序「銅駝遍於伊洛」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L056\">L056</button>）<br>正本：至於荆棘銅駝遍於伊洛<br>対校：說郛「至于荊棘，銅駝腥羶伊洛」<br>表示：正本「遍於伊洛」を、說郛は「腥羶伊洛」に作る。金滅亡後の荒廃を連想させる異文。</li><li><strong>A05 原序「覆轍由來皆在説」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L064\">L064</button>）<br>正本：覆轍由來皆在説<br>対校：說郛「覆轍由來皆在後」<br>表示：正本「在説」を說郛は「在後」に作る。「在説」は「在後」の転写上の異同とみられる（要確認）。</li><li><strong>A06 董氏西園「周旋景物」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L112\">L112</button>）<br>正本：周旋景物嵗増月葺所成<br>対校：說郛・聞見後錄「疑因景物，歲增月葺所成」<br>表示：正本「周旋」を說郛・聞見後錄は「疑因」に作る。</li><li><strong>A07 董氏西園「在大地間」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L114\">L114</button>）<br>正本：稍西一堂在大地間<br>対校：說郛・聞見後錄「稍西一堂在大池間」<br>表示：正本「大地間」を說郛・聞見後錄は「大池間」に作る。文意からは「大池間」が自然（校注候補）。</li><li><strong>A08 董氏西園「四面甚敞」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L118\">L118</button>）<br>正本：四面甚敞<br>対校：說郛「四面甚蔽」<br>表示：正本「敞」を說郛は「蔽」に作る。聞見後錄は正本と同じ「敞」。</li><li><strong>A09 董氏東園「載歌舞」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L137\">L137</button>）<br>正本：載歌舞遊之<br>対校：說郛「載酒歌舞，遊之」<br>表示：說郛は「酒」を補う。聞見後錄は「載歌舞游之」で正本と同じ。</li><li><strong>A10 環谿「南臨池左右翼」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L148\">L148</button>）<br>正本：南臨池左右翼<br>対校：說郛「南臨池谿左右翼」／聞見後錄「南臨池池左右翼」<br>表示：正本は「池」1字。說郛は「池谿」、聞見後錄は「池池」に作る。</li><li><strong>A11 環谿「使可張幄次」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L158\">L158</button>）<br>正本：其中為島塢使可張幄次各待其盛而賞之<br>対校：聞見後錄「其中為島塢上可張幄各待其盛而賞之」<br>表示：聞見後錄は「使」を「上」に作り「次」を脱する。</li><li><strong>A12 天王院花園子「姚黃魏紫一枝千錢」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L192\">L192</button>）<br>正本：而姚黄魏紫一枝千錢<br>対校：說郛「而姚黃魏紫愈難得，魏花一枝千錢」／聞見後錄「而姚魏花愈難得，魏花一枝千錢」<br>表示：正本は「一枝千錢」のみ。說郛・聞見後錄は「愈難得」「魏花一枝千錢」を加える。聞見後錄は「姚魏花」に作る。</li><li><strong>A13 歸仁園「中書侍郎」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L201\">L201</button>）<br>正本：今屬中書侍郎方剏亭其中<br>対校：說郛・聞見後錄「今屬中書李侍郎方剏亭其中」<br>表示：說郛・聞見後錄は「李」を補う。正本は官名のみで人名を欠く。</li><li><strong>A14 苖帥園「景物皆蒼老」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L207\">L207</button>）<br>正本：園既古景物皆蒼老<br>対校：說郛・聞見後錄「園既古，景物皆蒼然」<br>表示：正本「蒼老」を說郛・聞見後錄は「蒼然」に作る。</li><li><strong>A15 苖帥園「剏」4箇所</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L212\">L212</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L215\">L215</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L217\">L217</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L221\">L221</button>）<br>正本：今剏堂其北／今剏亭其南／今剏亭壓其溪／今剏水軒駕出水上<br>対校：說郛「今架堂其北／今架亭其南／今架亭壓其溪／今架水軒板出水上」<br>表示：說郛は「剏（造る）」を4箇所とも「架（架ける）」に作る。聞見後錄は「剏」のまま。</li><li><strong>A16 苖帥園「駕出水上」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L221\">L221</button>）<br>正本：今剏水軒駕出水上<br>対校：說郛「今架水軒板出水上」／聞見後錄「今剏水軒板出水上」<br>表示：正本「駕」を說郛・聞見後錄は「板」に作る。</li><li><strong>A17 苖帥園「趙韓王園獨可與諸園列」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L230\">L230</button>）<br>正本：而趙韓王園獨可與諸園列<br>対校：聞見後錄「尚不可與趙韓王園比」<br>表示：聞見後錄は「趙韓王園に及ばず」の意に作る。文意が大きく異なる。</li><li><strong>A18 李氏仁豐園「觀徳五亭」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L250\">L250</button>）<br>正本：有四并迎翠濯纓觀徳超然五亭<br>対校：說郛「有四幷、迎翠、濯纓、觀清、超然五亭」／聞見後錄「中有四并迎翠濯纓觀清超然四亭」<br>表示：正本「觀徳」を說郛・聞見後錄は「觀清」に作る。聞見後錄は「五亭」を「四亭」に作る。</li><li><strong>A19 松島「北構堂東北曰道院」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L260\">L260</button>）<br>正本：南築臺北構堂東北曰道院<br>対校：說郛「南築臺，北修堂，東北有道院」／聞見後錄「南築臺北搆堂東北道院」<br>表示：說郛は「構」を「修」、「曰」を「有」に作る。聞見後錄は「曰」を脱する。</li><li><strong>A20 東園「淵映瀍水二堂」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L270\">L270</button>）<br>正本：淵映瀍水二堂宛宛在水中<br>対校：說郛「淵映、漂水二堂」／聞見後錄「淵映縹水二堂」<br>表示：正本「瀍水」を說郛は「漂水」、聞見後錄は「縹水」に作る。水名の異同。</li><li><strong>A21 水北胡氏園「凡登覽徜徉」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L288\">L288</button>）<br>正本：凡登覽徜徉俯瞰而峭絶<br>対校：說郛・聞見後錄「凡登覽而惝恍，俯瞰而峭絕」<br>表示：正本「徜徉」を說郛・聞見後錄は「而惝恍」に作る。</li><li><strong>A22 水北胡氏園「避松檜騫藤葛…」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L298\">L298</button>）<br>正本：避松檜騫藤葛的然與人目相㑹而名之曰學古庵<br>対校：說郛「避松檜藤葛，的然與人目相會（「騫」を脱する）」／聞見後錄「「避松檜騫藤葛的然與人目相㑹」13字を脱する」<br>表示：說郛は「騫」1字を脱し、聞見後錄は「避松檜騫藤葛的然與人目相㑹」13字を脱する。</li><li><strong>A23 大字寺園「其水其朩」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L308\">L308</button>）<br>正本：其水其朩至今猶存<br>対校：說郛「某水某木至今猶存」／聞見後錄「則凡曰某堂有某水某亭有某木至今猶在（「其水其木」を脱する）」<br>表示：說郛は「其水其木」を「某水某木」に作る。聞見後錄は「凡曰」を補い「其水其木」を脱し「存」を「在」に作る。</li><li><strong>A24 大字寺園「不可恃耶」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L310\">L310</button>）<br>正本：而成於人力者不可恃耶<br>対校：說郛「而成于人力者不可恃也」／聞見後錄「而成于人力者不足恃也」<br>表示：說郛は「耶」を「也」に作る。聞見後錄は「不可」を「不足」に作る。</li><li><strong>A25 獨樂園「竹杪落蕃蔓草」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L319\">L319</button>）<br>正本：又特結竹杪落蕃蔓草為之爾<br>対校：說郛「又特結竹杪蕃蔓，繫爲之爾」／聞見後錄「又特結竹梢蔓草為之」<br>表示：說郛は「落」を脱し「草」を「繫」に作る。聞見後錄は「竹梢」「蔓草」に作り「爾」を脱する。</li><li><strong>A26 湖園「百花洲・四并堂」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L331\">L331</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L333\">L333</button>）<br>正本：湖中有堂曰百花洲…湖北之大堂曰四并堂<br>対校：聞見後錄「湖中有洲曰百花湖北有堂曰四并」<br>表示：聞見後錄は「百花洲」を「百花湖」に作り、堂の説明（名蓋舊堂蓋新也／名蓋不足勝蓋有餘也）を省く。</li><li><strong>A27 湖園「過横地…曲逕」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L337\">L337</button>）<br>正本：過横地披林莽曲逕而後得者梅臺知止菴也<br>対校：說郛・聞見後錄「過橫池，披林莽，循曲徑而後得者梅臺、知止菴也」<br>表示：正本「横地」を說郛・聞見後錄は「橫池」に作り、ともに「循」を補う。</li><li><strong>A28 湖園「白晝眩」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L341\">L341</button>）<br>正本：百花酣而白晝眩<br>対校：聞見後錄「百花酣而白晝暝」<br>表示：正本「眩」を聞見後錄は「暝」に作る。說郛は「眩」で正本と同じ。</li><li><strong>A29 吕文穆園「師子非石也」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L364\">L364</button>）<br>正本：師子非石也入地數十尺<br>対校：聞見後錄「師子丱石也入地數十尺」<br>表示：聞見後錄は「非」を「丱」に作る。「丱」は「非」の字形誤とみられる。</li><li><strong>A30 吕文穆園「皆隋唐官園」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L366\">L366</button>・<button type=\"button\" class=\"line-ref\" data-jump-line=\"L367\">L367</button>）<br>正本：舍此又有嘉猷㑹節恭安溪園等／皆隋唐官園<br>対校：說郛「又有嘉猷會節、恭安溪園，皆隋唐公主園」<br>表示：說郛は「舍此」を脱し「官園」を「公主園」に作る。聞見後錄は正本と同じ「官園」。</li><li><strong>A31 論曰「當秦瀧之襟喉」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L374\">L374</button>）<br>正本：當秦瀧之襟喉而趙魏之走集<br>対校：聞見後錄「當秦隴之襟喉而趙魏之走集」<br>表示：正本「秦瀧」を聞見後錄は「秦隴」に作る。說郛は正本と同じ「秦瀧」。</li><li><strong>A32 論曰「無餘處矣」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L382\">L382</button>）<br>正本：與唐共滅而俱亡者無餘處矣<br>対校：聞見後錄「與唐共滅而俱亡者無餘家矣」<br>表示：正本「餘處」を聞見後錄は「餘家」に作る。</li><li><strong>A33 靖康付加文「靖康後」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L392\">L392</button>）<br>正本：靖康後祝融囘祿盡取以去矣<br>対校：說郛「夷虜以勢役，祝融、回祿盡取以去矣」／聞見後錄「靖康以後為祝融回禄盡取以去矣」<br>表示：正本「靖康後」を說郛は「夷虜以勢役」に作る。聞見後錄は「靖康以後」に作る。</li><li><strong>A34 邵博記「園圃之廢興」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L396\">L396</button>）<br>正本：洛陽之盛衰候于園圃之廢興<br>対校：聞見後錄「洛陽之盛衰候于園囿之興廢」<br>表示：聞見後錄の邵博序説は「園圃之廢興」を「園囿之興廢」に作る。</li><li><strong>A35 陳瑗書「惟遠患不往爾」</strong>（<button type=\"button\" class=\"line-ref\" data-jump-line=\"L408\">L408</button>）<br>正本：蜀在境内惟逺患不往爾<br>対校：說郛「蜀在境内，雖遠患不往爾」<br>表示：正本「惟」を說郛は「雖」に作る。</li></ol>",
+      "foot": [
+        {
+          "label": "原序の冒頭へ",
+          "line": "L001"
+        },
+        {
+          "label": "湖園の兼六句へ",
+          "line": "L324"
+        }
+      ]
+    }
+  ]
+}

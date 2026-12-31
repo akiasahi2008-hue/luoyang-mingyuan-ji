@@ -1,0 +1,348 @@
+{
+  "url": "file:///E:/%E3%83%9E%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96/%E5%8F%B2%E6%9B%B8/%E6%B4%9B%E9%99%BD%E5%90%8D%E5%9C%92%E8%A8%98/index.html",
+  "pc": {
+    "initial": {
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "scrollHeight": 900,
+      "bodyClass": "has-commentary mode-split",
+      "htmlFont": "16px",
+      "rows": 416,
+      "cardsVisible": 35,
+      "tocLinks": 24,
+      "paneLeft": {
+        "top": 99,
+        "left": 0,
+        "right": 720,
+        "width": 720,
+        "height": 801,
+        "display": "flex"
+      },
+      "paneRight": {
+        "top": 99,
+        "left": 729,
+        "right": 1440,
+        "width": 711,
+        "height": 801,
+        "display": "flex"
+      },
+      "overflowCount": 0,
+      "overflow": [],
+      "mobileOnlyDisplay": "none",
+      "tocVisible": "block"
+    },
+    "annotation_L324": {
+      "open": true,
+      "has_kenroku": true,
+      "text_head": "校注（表示選定）\n校注 A02・必須湖園「兼六」句\n正本は「少蒼古」「多水泉者」「艱眺望」「兼此六者」。說郛は「水泉多者」の語順で「少蒼古」「艱眺望」、聞見後錄（四庫全書本）は「乏蒼古」「無眺望」「能兼此六者」に作る。兼六園の名の由来として"
+    }
+  },
+  "mobile": {
+    "initial": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "bodyScrollWidth": 375,
+      "scrollHeight": 87042,
+      "bodyClass": "has-commentary mode-split",
+      "htmlFont": "16px",
+      "rows": 416,
+      "cardsVisible": 35,
+      "tocLinks": 24,
+      "paneLeft": {
+        "top": 212,
+        "left": 0,
+        "right": 375,
+        "width": 375,
+        "height": 31384,
+        "display": "block"
+      },
+      "paneRight": {
+        "top": 31596,
+        "left": 0,
+        "right": 375,
+        "width": 375,
+        "height": 55446,
+        "display": "block"
+      },
+      "overflowCount": 0,
+      "overflow": [],
+      "mobileOnlyDisplay": "flex",
+      "tocVisible": "block"
+    },
+    "annotation_L324": {
+      "open": true,
+      "has_kenroku": true
+    },
+    "font": {
+      "before": "16px",
+      "after_plus2": "17.6px"
+    },
+    "mode_right": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "bodyScrollWidth": 375,
+      "scrollHeight": 55658,
+      "bodyClass": "has-commentary mode-right",
+      "htmlFont": "16px",
+      "rows": 416,
+      "cardsVisible": 35,
+      "tocLinks": 24,
+      "paneLeft": {
+        "top": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0,
+        "display": "none"
+      },
+      "paneRight": {
+        "top": 212,
+        "left": 0,
+        "right": 375,
+        "width": 375,
+        "height": 55446,
+        "display": "block"
+      },
+      "overflowCount": 0,
+      "overflow": [],
+      "mobileOnlyDisplay": "flex",
+      "tocVisible": "block"
+    },
+    "co01": {
+      "text_has_kenroku": true,
+      "width": 347,
+      "right": 361,
+      "scrollWidth": 375
+    },
+    "mode_left": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "bodyScrollWidth": 375,
+      "scrollHeight": 32026,
+      "bodyClass": "has-commentary mode-left",
+      "htmlFont": "16px",
+      "rows": 416,
+      "cardsVisible": 2,
+      "tocLinks": 24,
+      "paneLeft": {
+        "top": 212,
+        "left": 0,
+        "right": 375,
+        "width": 375,
+        "height": 31814,
+        "display": "block"
+      },
+      "paneRight": {
+        "top": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0,
+        "display": "none"
+      },
+      "overflowCount": 0,
+      "overflow": [],
+      "mobileOnlyDisplay": "flex",
+      "tocVisible": "block"
+    },
+    "jump_select": {
+      "top": 358,
+      "hash": "#L323",
+      "visible": true
+    }
+  },
+  "checks": [
+    {
+      "name": "PC: 416行表示",
+      "ok": true,
+      "detail": 416
+    },
+    {
+      "name": "PC: カード35枚",
+      "ok": true,
+      "detail": 35
+    },
+    {
+      "name": "PC: 目次24節",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "PC: 横スクロールなし",
+      "ok": true,
+      "detail": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "PC: 分割表示（左右）",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "PC: L324行タップで原文・校注が開く",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "PC: L324校注に『兼六』を含む",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Mobile: 416行表示",
+      "ok": true,
+      "detail": 416
+    },
+    {
+      "name": "Mobile: 横スクロールなし（documentElement）",
+      "ok": true,
+      "detail": [
+        375,
+        375
+      ]
+    },
+    {
+      "name": "Mobile: 横スクロールなし（body）",
+      "ok": true,
+      "detail": [
+        375,
+        375
+      ]
+    },
+    {
+      "name": "Mobile: はみ出し要素0",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "Mobile: 1カラム（本文の下に解説）",
+      "ok": true,
+      "detail": [
+        {
+          "top": 212,
+          "left": 0,
+          "right": 375,
+          "width": 375,
+          "height": 31384,
+          "display": "block"
+        },
+        {
+          "top": 31596,
+          "left": 0,
+          "right": 375,
+          "width": 375,
+          "height": 55446,
+          "display": "block"
+        }
+      ]
+    },
+    {
+      "name": "Mobile: モバイル専用ボタン表示",
+      "ok": true,
+      "detail": "flex"
+    },
+    {
+      "name": "Mobile: 行タップで原文が開く（L001）",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "Mobile: L324行タップで校注（兼六）が開く",
+      "ok": true,
+      "detail": {
+        "open": true,
+        "has_kenroku": true
+      }
+    },
+    {
+      "name": "Mobile: 校注展開後も横スクロールなし",
+      "ok": true,
+      "detail": [
+        375,
+        []
+      ]
+    },
+    {
+      "name": "Mobile: 文字サイズ拡大が動作",
+      "ok": true,
+      "detail": [
+        "16px",
+        "17.6px"
+      ]
+    },
+    {
+      "name": "Mobile: 文字サイズを元に戻せる",
+      "ok": true,
+      "detail": [
+        "16px",
+        "16px"
+      ]
+    },
+    {
+      "name": "Mobile: 『解説のみ』切替で本文が非表示・解説が表示",
+      "ok": true,
+      "detail": [
+        "none",
+        "block",
+        375
+      ]
+    },
+    {
+      "name": "Mobile: 解説表示でも横スクロールなし",
+      "ok": true,
+      "detail": [
+        375,
+        375,
+        []
+      ]
+    },
+    {
+      "name": "Mobile: 解説『校注』カードに兼六句表示・はみ出しなし",
+      "ok": true,
+      "detail": {
+        "text_has_kenroku": true,
+        "width": 347,
+        "right": 361,
+        "scrollWidth": 375
+      }
+    },
+    {
+      "name": "Mobile: 『本文のみ』切替で解説が非表示・本文が表示",
+      "ok": true,
+      "detail": [
+        "none",
+        "block"
+      ]
+    },
+    {
+      "name": "Mobile: 『分割に戻す』で縦並びに戻る",
+      "ok": true,
+      "detail": [
+        "has-commentary mode-split",
+        375
+      ]
+    },
+    {
+      "name": "Mobile: 節セレクトで湖園へ移動",
+      "ok": true,
+      "detail": {
+        "top": 358,
+        "hash": "#L323",
+        "visible": true
+      }
+    },
+    {
+      "name": "JS例外なし",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "exceptions": 0
+}
