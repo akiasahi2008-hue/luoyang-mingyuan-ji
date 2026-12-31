@@ -1,0 +1,4713 @@
+{
+  "base": {
+    "file": "原文/洛陽名園記.txt",
+    "line_of_section": {
+      "原序": 2,
+      "富鄭公園": 3,
+      "董氏西園": 5,
+      "董氏東園": 7,
+      "環谿": 9,
+      "劉氏園": 11,
+      "叢春園": 13,
+      "天王院花園子": 15,
+      "歸仁園": 17,
+      "苖帥園": 19,
+      "趙韓王園": 21,
+      "李氏仁豐園": 23,
+      "松島": 25,
+      "東園": 27,
+      "紫金臺張氏園": 29,
+      "水北胡氏園": 31,
+      "大字寺園": 33,
+      "獨樂園": 35,
+      "湖園": 37,
+      "吕文穆園": 39,
+      "論曰": 41,
+      "靖康付加文": 42,
+      "邵博記": 43,
+      "陳瑗書": 44
+    }
+  },
+  "witnesses": {
+    "kanripo": {
+      "原序": {
+        "base_chars_norm": 685,
+        "witness_chars_norm": 685,
+        "diff_count": 0,
+        "ops": []
+      },
+      "富鄭公園": {
+        "base_chars_norm": 266,
+        "witness_chars_norm": 266,
+        "diff_count": 0,
+        "ops": []
+      },
+      "董氏西園": {
+        "base_chars_norm": 164,
+        "witness_chars_norm": 164,
+        "diff_count": 0,
+        "ops": []
+      },
+      "董氏東園": {
+        "base_chars_norm": 147,
+        "witness_chars_norm": 147,
+        "diff_count": 0,
+        "ops": []
+      },
+      "環谿": {
+        "base_chars_norm": 170,
+        "witness_chars_norm": 170,
+        "diff_count": 0,
+        "ops": []
+      },
+      "劉氏園": {
+        "base_chars_norm": 101,
+        "witness_chars_norm": 101,
+        "diff_count": 0,
+        "ops": []
+      },
+      "叢春園": {
+        "base_chars_norm": 128,
+        "witness_chars_norm": 128,
+        "diff_count": 0,
+        "ops": []
+      },
+      "天王院花園子": {
+        "base_chars_norm": 110,
+        "witness_chars_norm": 110,
+        "diff_count": 0,
+        "ops": []
+      },
+      "歸仁園": {
+        "base_chars_norm": 77,
+        "witness_chars_norm": 77,
+        "diff_count": 0,
+        "ops": []
+      },
+      "苖帥園": {
+        "base_chars_norm": 230,
+        "witness_chars_norm": 230,
+        "diff_count": 0,
+        "ops": []
+      },
+      "趙韓王園": {
+        "base_chars_norm": 94,
+        "witness_chars_norm": 94,
+        "diff_count": 0,
+        "ops": []
+      },
+      "李氏仁豐園": {
+        "base_chars_norm": 135,
+        "witness_chars_norm": 135,
+        "diff_count": 0,
+        "ops": []
+      },
+      "松島": {
+        "base_chars_norm": 122,
+        "witness_chars_norm": 122,
+        "diff_count": 0,
+        "ops": []
+      },
+      "東園": {
+        "base_chars_norm": 69,
+        "witness_chars_norm": 69,
+        "diff_count": 0,
+        "ops": []
+      },
+      "紫金臺張氏園": {
+        "base_chars_norm": 42,
+        "witness_chars_norm": 42,
+        "diff_count": 0,
+        "ops": []
+      },
+      "水北胡氏園": {
+        "base_chars_norm": 209,
+        "witness_chars_norm": 209,
+        "diff_count": 0,
+        "ops": []
+      },
+      "大字寺園": {
+        "base_chars_norm": 119,
+        "witness_chars_norm": 119,
+        "diff_count": 0,
+        "ops": []
+      },
+      "獨樂園": {
+        "base_chars_norm": 107,
+        "witness_chars_norm": 107,
+        "diff_count": 0,
+        "ops": []
+      },
+      "湖園": {
+        "base_chars_norm": 227,
+        "witness_chars_norm": 227,
+        "diff_count": 0,
+        "ops": []
+      },
+      "吕文穆園": {
+        "base_chars_norm": 240,
+        "witness_chars_norm": 240,
+        "diff_count": 0,
+        "ops": []
+      },
+      "論曰": {
+        "base_chars_norm": 234,
+        "witness_chars_norm": 234,
+        "diff_count": 0,
+        "ops": []
+      },
+      "靖康付加文": {
+        "base_chars_norm": 24,
+        "witness_chars_norm": 24,
+        "diff_count": 0,
+        "ops": []
+      },
+      "邵博記": {
+        "base_chars_norm": 64,
+        "witness_chars_norm": 64,
+        "diff_count": 0,
+        "ops": []
+      },
+      "陳瑗書": {
+        "base_chars_norm": 207,
+        "witness_chars_norm": 207,
+        "diff_count": 0,
+        "ops": []
+      }
+    },
+    "shuofu": {
+      "原序": {
+        "base_chars_norm": 685,
+        "witness_chars_norm": 686,
+        "diff_count": 43,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 21,
+            "b_pos": 21,
+            "a": "於吕",
+            "b": "于呂",
+            "context": "自富鄭公而終【於吕】文穆其聲名氣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 29,
+            "b_pos": 29,
+            "a": "熖",
+            "b": "焰",
+            "context": "文穆其聲名氣【熖】見於功徳者遺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 31,
+            "b_pos": 31,
+            "a": "於",
+            "b": "于",
+            "context": "其聲名氣熖見【於】功徳者遺芳餘"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 33,
+            "b_pos": 33,
+            "a": "徳",
+            "b": "德",
+            "context": "名氣熖見於功【徳】者遺芳餘烈足"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 42,
+            "b_pos": 42,
+            "a": "像",
+            "b": "象",
+            "context": "芳餘烈足以想【像】其賢其次世位"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "坊",
+            "b": "房",
+            "context": "之勞又其次僧【坊】以清淨化度羣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 80,
+            "b_pos": 80,
+            "a": "羣",
+            "b": "群",
+            "context": "坊以清淨化度【羣】品而乃斥餘事"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 90,
+            "b_pos": 90,
+            "a": "溉",
+            "b": "漑",
+            "context": "斥餘事種植灌【溉】奪造化之功與"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 95,
+            "b_pos": 95,
+            "a": "功",
+            "b": "工",
+            "context": "灌溉奪造化之【功】與王公大姓相"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 111,
+            "b_pos": 111,
+            "a": "為",
+            "b": "爲",
+            "context": "陽帝王東西宅【為】天下之中土圭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 121,
+            "b_pos": 121,
+            "a": "隂",
+            "b": "陰",
+            "context": "中土圭日影得【隂】陽之和嵩少瀍"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 138,
+            "b_pos": 138,
+            "a": "為",
+            "b": "爲",
+            "context": "之秀名公大人【為】冠冕之望天匠"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 147,
+            "b_pos": 147,
+            "a": "為",
+            "b": "爲",
+            "context": "之望天匠地孕【為】花卉之奇加以"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 160,
+            "b_pos": 160,
+            "a": "閒",
+            "b": "閑",
+            "context": "富貴利達優游【閒】暇之士配造物"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 175,
+            "b_pos": 175,
+            "a": "於",
+            "b": "于",
+            "context": "嫵媚爭妍競巧【於】鼎新革故之際"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 190,
+            "b_pos": 190,
+            "a": "嵗",
+            "b": "歲",
+            "context": "池臺風俗之習【嵗】時嬉遊聲詩之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 199,
+            "b_pos": 199,
+            "a": "圗",
+            "b": "圖",
+            "context": "遊聲詩之播揚【圗】畫之傳寫古今"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 217,
+            "b_pos": 217,
+            "a": "致",
+            "b": "知",
+            "context": "文叔之記可以【致】近世之盛可以"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 222,
+            "b_pos": 222,
+            "a": "",
+            "b": "又",
+            "context": "以致近世之盛【】可以信文叔之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 229,
+            "b_pos": 230,
+            "a": "為",
+            "b": "爲",
+            "context": "以信文叔之言【為】不茍且夫識明"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 252,
+            "b_pos": 253,
+            "a": "為",
+            "b": "爲",
+            "context": "隨其所見淺深【為】近逺大小之應"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 254,
+            "b_pos": 255,
+            "a": "逺",
+            "b": "遠",
+            "context": "所見淺深為近【逺】大小之應於熙"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 261,
+            "b_pos": 262,
+            "a": "寜",
+            "b": "寧",
+            "context": "大小之應於熙【寜】變更天下風靡"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 280,
+            "b_pos": 281,
+            "a": "為",
+            "b": "爲",
+            "context": "大丞相司馬公【為】首後十五年無"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 323,
+            "b_pos": 324,
+            "a": "逺",
+            "b": "遠",
+            "context": "心思之所及亦【逺】見髙覽知今日"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 325,
+            "b_pos": 326,
+            "a": "髙",
+            "b": "高",
+            "context": "之所及亦逺見【髙】覽知今日之禍"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 337,
+            "b_pos": 338,
+            "a": "為",
+            "b": "爲",
+            "context": "禍曰洛陽可以【為】天下治亂之候"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 348,
+            "b_pos": 349,
+            "a": "髙",
+            "b": "高",
+            "context": "之候又曰公卿【髙】進於朝放乎一"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 350,
+            "b_pos": 351,
+            "a": "於",
+            "b": "于",
+            "context": "又曰公卿髙進【於】朝放乎一巳之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 355,
+            "b_pos": 356,
+            "a": "巳",
+            "b": "己",
+            "context": "進於朝放乎一【巳】之私意忘天下"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 390,
+            "b_pos": 391,
+            "a": "為",
+            "b": "爲",
+            "context": "國再用邪朋竄【為】黨人女適趙相"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 440,
+            "b_pos": 441,
+            "a": "正",
+            "b": "至",
+            "context": "按太師丙午生【正】紹聖乙亥嵗譴"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 445,
+            "b_pos": 446,
+            "a": "嵗",
+            "b": "歲",
+            "context": "生正紹聖乙亥【嵗】譴逐嶺表立黨"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 468,
+            "b_pos": 469,
+            "a": "隂",
+            "b": "陰",
+            "context": "降昭慈獻聖羣【隂】巳壯芽孽弄權"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 511,
+            "b_pos": 512,
+            "a": "為",
+            "b": "爲",
+            "context": "右而左旁觀者【為】之寒心與文叔"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 523,
+            "b_pos": 524,
+            "a": "巳",
+            "b": "己",
+            "context": "叔所言放乎一【巳】之私意而忘天"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 558,
+            "b_pos": 559,
+            "a": "於荆",
+            "b": "于荊",
+            "context": "麗過盡一時至【於荆】棘銅駝遍於伊"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 563,
+            "b_pos": 564,
+            "a": "遍於",
+            "b": "腥羶",
+            "context": "至於荆棘銅駝【遍於】伊洛雖宫室苑"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 568,
+            "b_pos": 569,
+            "a": "宫",
+            "b": "宮",
+            "context": "駝遍於伊洛雖【宫】室苑囿滌除皆"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 573,
+            "b_pos": 574,
+            "a": "除",
+            "b": "地",
+            "context": "雖宫室苑囿滌【除】皆盡然一廢一"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 631,
+            "b_pos": 632,
+            "a": "宫巳",
+            "b": "宮已",
+            "context": "全盛日漢苑隋【宫巳】黍離覆轍由來"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 641,
+            "b_pos": 642,
+            "a": "説",
+            "b": "後",
+            "context": "覆轍由來皆在【説】今人還起古人"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 682,
+            "b_pos": 683,
+            "a": "徳",
+            "b": "德",
+            "context": "望日豳國張琰【徳】和序"
+          }
+        ]
+      },
+      "富鄭公園": {
+        "base_chars_norm": 266,
+        "witness_chars_norm": 266,
+        "diff_count": 12,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 16,
+            "b_pos": 16,
+            "a": "為",
+            "b": "爲",
+            "context": "獨富鄭公園最【為】近闢而景物最"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 24,
+            "b_pos": 24,
+            "a": "游",
+            "b": "遊",
+            "context": "闢而景物最勝【游】者自其第東出"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 67,
+            "b_pos": 67,
+            "a": "朩",
+            "b": "木",
+            "context": "堂而還右旋花【朩】中有百餘步走"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "䕃",
+            "b": "蔭",
+            "context": "中有百餘步走【䕃】樾亭賞幽臺抵"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 116,
+            "b_pos": 116,
+            "a": "横為",
+            "b": "橫爲",
+            "context": "穿之而徑其上【横為】洞一曰土筠縱"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 124,
+            "a": "為",
+            "b": "爲",
+            "context": "洞一曰土筠縱【為】洞三曰水筠曰"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 136,
+            "b_pos": 136,
+            "a": "厯",
+            "b": "歷",
+            "context": "曰石筠曰榭筠【厯】四洞之北有亭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 177,
+            "b_pos": 177,
+            "a": "朩",
+            "b": "木",
+            "context": "天光臺臺出竹【朩】之杪遵洞之南"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 188,
+            "b_pos": 188,
+            "a": "卧",
+            "b": "臥",
+            "context": "之南而東還有【卧】雲堂堂與四景"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 196,
+            "b_pos": 196,
+            "a": "並",
+            "b": "相",
+            "context": "堂堂與四景堂【並】南北左右二山"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 244,
+            "b_pos": 244,
+            "a": "朩",
+            "b": "木",
+            "context": "二十年亭臺花【朩】皆出其目營心"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 260,
+            "b_pos": 260,
+            "a": "宻",
+            "b": "密",
+            "context": "迤衡直闓爽深【宻】皆曲有奥思"
+          }
+        ]
+      },
+      "董氏西園": {
+        "base_chars_norm": 164,
+        "witness_chars_norm": 164,
+        "diff_count": 11,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 7,
+            "b_pos": 7,
+            "a": "朩",
+            "b": "木",
+            "context": "氏西園亭臺花【朩】不為行列區處"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 9,
+            "b_pos": 9,
+            "a": "為",
+            "b": "爲",
+            "context": "園亭臺花朩不【為】行列區處周旋"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 14,
+            "b_pos": 14,
+            "a": "周旋",
+            "b": "疑因",
+            "context": "不為行列區處【周旋】景物嵗増月葺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 18,
+            "b_pos": 18,
+            "a": "嵗増",
+            "b": "歲增",
+            "context": "區處周旋景物【嵗増】月葺所成自南"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 40,
+            "a": "地",
+            "b": "池",
+            "context": "稍西一堂在大【地】間逾小橋有髙"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 46,
+            "b_pos": 46,
+            "a": "髙",
+            "b": "高",
+            "context": "地間逾小橋有【髙】臺一又西一堂"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 70,
+            "b_pos": 70,
+            "a": "窓",
+            "b": "窗",
+            "context": "花間湧出開軒【窓】四面甚敞盛夏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "敞",
+            "b": "蔽",
+            "context": "開軒窓四面甚【敞】盛夏燠暑不見"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 93,
+            "a": "静",
+            "b": "靜",
+            "context": "留而不去幽禽【静】鳴各誇得意此"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 112,
+            "b_pos": 112,
+            "a": "於",
+            "b": "于",
+            "context": "陽城中遂得之【於】此小路抵池池"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 123,
+            "b_pos": 123,
+            "a": "髙",
+            "b": "高",
+            "context": "池池南有堂面【髙】亭堂雖不宏大"
+          }
+        ]
+      },
+      "董氏東園": {
+        "base_chars_norm": 147,
+        "witness_chars_norm": 148,
+        "diff_count": 8,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 14,
+            "b_pos": 14,
+            "a": "粮",
+            "b": "糧",
+            "context": "豐中少縣官錢【粮】盡籍入田宅城"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 40,
+            "a": "向",
+            "b": "鄕",
+            "context": "足稱賞東園北【向】入門有栝可十"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 67,
+            "b_pos": 67,
+            "a": "",
+            "b": "酒",
+            "context": "居董氏盛時載【】歌舞遊之醉不"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 101,
+            "b_pos": 102,
+            "a": "為",
+            "b": "爲",
+            "context": "完西有大池中【為】堂榜之曰含碧"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 110,
+            "b_pos": 111,
+            "a": "向",
+            "b": "面",
+            "context": "之曰含碧水四【向】噴瀉池中而隂"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 116,
+            "b_pos": 117,
+            "a": "隂",
+            "b": "陰",
+            "context": "向噴瀉池中而【隂】出之故朝夕如"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 138,
+            "b_pos": 139,
+            "a": "輙",
+            "b": "輒",
+            "context": "醉者走登其堂【輙】醒故俗目曰醒"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 143,
+            "b_pos": 144,
+            "a": "曰",
+            "b": "爲",
+            "context": "堂輙醒故俗目【曰】醒酒池"
+          }
+        ]
+      },
+      "環谿": {
+        "base_chars_norm": 170,
+        "witness_chars_norm": 170,
+        "diff_count": 14,
+        "ops": [
+          {
+            "tag": "insert",
+            "a_pos": 15,
+            "b_pos": 15,
+            "a": "",
+            "b": "谿",
+            "context": "華亭者南臨池【】左右翼而北過"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 21,
+            "b_pos": 22,
+            "a": "凉",
+            "b": "涼",
+            "context": "左右翼而北過【凉】榭復匯為大池"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 24,
+            "b_pos": 25,
+            "a": "匯為",
+            "b": "滙爲",
+            "context": "而北過凉榭復【匯為】大池周圍如環"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 47,
+            "b_pos": 48,
+            "a": "髙",
+            "b": "高",
+            "context": "樓以南望則嵩【髙】少室龍門大谷"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 60,
+            "b_pos": 61,
+            "a": "竒於",
+            "b": "奇于",
+            "context": "層峯翠巘畢効【竒於】前榭北有風月"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 75,
+            "b_pos": 76,
+            "a": "宫",
+            "b": "宮",
+            "context": "以北望則隋唐【宫】闕樓殿千門萬"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 82,
+            "b_pos": 83,
+            "a": "戸",
+            "b": "戶",
+            "context": "闕樓殿千門萬【戸】岧嶤璀璨延亘"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 87,
+            "b_pos": 88,
+            "a": "延",
+            "b": "",
+            "context": "萬戸岧嶤璀璨【延】亘十餘里凡左"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 95,
+            "b_pos": 95,
+            "a": "冲",
+            "b": "沖",
+            "context": "十餘里凡左太【冲】十餘年極力而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 114,
+            "b_pos": 114,
+            "a": "㕔",
+            "b": "廳",
+            "context": "盡也又西有錦【㕔】秀野臺園中樹"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 124,
+            "a": "朩",
+            "b": "木",
+            "context": "園中樹松檜花【朩】千株皆品别種"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 135,
+            "b_pos": 135,
+            "a": "為",
+            "b": "爲",
+            "context": "别種列除其中【為】島塢使可張幄"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 150,
+            "b_pos": 150,
+            "a": "凉",
+            "b": "涼",
+            "context": "待其盛而賞之【凉】榭錦㕔其下可"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 153,
+            "b_pos": 153,
+            "a": "㕔",
+            "b": "廳",
+            "context": "而賞之凉榭錦【㕔】其下可坐數百"
+          }
+        ]
+      },
+      "劉氏園": {
+        "base_chars_norm": 101,
+        "witness_chars_norm": 101,
+        "diff_count": 11,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 4,
+            "b_pos": 4,
+            "a": "凉",
+            "b": "涼",
+            "context": "劉給事園【凉】堂髙卑制度適"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 6,
+            "b_pos": 6,
+            "a": "髙",
+            "b": "高",
+            "context": "劉給事園凉堂【髙】卑制度適愜可"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 17,
+            "b_pos": 17,
+            "a": "朩",
+            "b": "木",
+            "context": "愜可人意有知【朩】經者見之且云"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 40,
+            "a": "唯",
+            "b": "惟",
+            "context": "者不便而易壞【唯】此堂正與法合"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 63,
+            "b_pos": 63,
+            "a": "横",
+            "b": "橫",
+            "context": "十許丈地而樓【横】堂列廊廡囘繚"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 68,
+            "b_pos": 68,
+            "a": "囘",
+            "b": "回",
+            "context": "樓横堂列廊廡【囘】繚䦨楯周接朩"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 70,
+            "b_pos": 70,
+            "a": "䦨",
+            "b": "闌",
+            "context": "堂列廊廡囘繚【䦨】楯周接朩映花"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "朩",
+            "b": "木",
+            "context": "囘繚䦨楯周接【朩】映花承無不妍"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 81,
+            "b_pos": 81,
+            "a": "穏",
+            "b": "穩",
+            "context": "映花承無不妍【穏】洛人目為劉氏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 85,
+            "b_pos": 85,
+            "a": "為",
+            "b": "爲",
+            "context": "不妍穏洛人目【為】劉氏小景今析"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 92,
+            "b_pos": 92,
+            "a": "為",
+            "b": "爲",
+            "context": "劉氏小景今析【為】二不能與他園"
+          }
+        ]
+      },
+      "叢春園": {
+        "base_chars_norm": 128,
+        "witness_chars_norm": 128,
+        "diff_count": 4,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 15,
+            "b_pos": 15,
+            "a": "朩",
+            "b": "木",
+            "context": "尹氏岑寂而喬【朩】森然桐梓檜柏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 33,
+            "b_pos": 33,
+            "a": "髙",
+            "b": "高",
+            "context": "大亭有叢春亭【髙】亭有先春亭叢"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 43,
+            "b_pos": 43,
+            "a": "酴醿",
+            "b": "荼蘼",
+            "context": "春亭叢春亭出【酴醿】架上北可望洛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 69,
+            "b_pos": 69,
+            "a": "為",
+            "b": "爲",
+            "context": "天津橋者疊石【為】之直力滀其怒"
+          }
+        ]
+      },
+      "天王院花園子": {
+        "base_chars_norm": 110,
+        "witness_chars_norm": 115,
+        "diff_count": 9,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 30,
+            "b_pos": 30,
+            "a": "他",
+            "b": "它",
+            "context": "曰花園子蓋無【他】池亭獨有牡丹"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 41,
+            "b_pos": 41,
+            "a": "皆",
+            "b": "凡",
+            "context": "牡丹數十萬本【皆】城中賴花以生"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 51,
+            "b_pos": 51,
+            "a": "於",
+            "b": "于",
+            "context": "花以生者畢家【於】此至花時張幙"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 70,
+            "b_pos": 70,
+            "a": "絶",
+            "b": "絕",
+            "context": "其中城中士女【絶】烟火游之過花"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 80,
+            "b_pos": 80,
+            "a": "為",
+            "b": "爲",
+            "context": "之過花時則復【為】丘墟破垣遺竈"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 93,
+            "a": "嵗",
+            "b": "歲",
+            "context": "相望矣今牡丹【嵗】益滋而姚黄魏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 98,
+            "b_pos": 98,
+            "a": "黄",
+            "b": "黃",
+            "context": "丹嵗益滋而姚【黄】魏紫一枝千錢"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 101,
+            "b_pos": 101,
+            "a": "",
+            "b": "愈難得魏花",
+            "context": "滋而姚黄魏紫【】一枝千錢姚黄"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 106,
+            "b_pos": 111,
+            "a": "黄",
+            "b": "黃",
+            "context": "紫一枝千錢姚【黄】無賣者"
+          }
+        ]
+      },
+      "歸仁園": {
+        "base_chars_norm": 77,
+        "witness_chars_norm": 78,
+        "diff_count": 3,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 47,
+            "b_pos": 47,
+            "a": "朩",
+            "b": "木",
+            "context": "園七里檜其故【朩】也今屬中書侍"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 53,
+            "b_pos": 53,
+            "a": "",
+            "b": "李",
+            "context": "朩也今屬中書【】侍郎方剏亭其"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 75,
+            "b_pos": 76,
+            "a": "為",
+            "b": "爲",
+            "context": "多大園池而此【為】冠"
+          }
+        ]
+      },
+      "苖帥園": {
+        "base_chars_norm": 230,
+        "witness_chars_norm": 229,
+        "diff_count": 19,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 5,
+            "b_pos": 5,
+            "a": "既",
+            "b": "旣",
+            "context": "節度使苖侯【既】貴欲極天下佳"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 39,
+            "b_pos": 39,
+            "a": "既",
+            "b": "旣",
+            "context": "溥園遂搆之園【既】古景物皆蒼老"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 45,
+            "b_pos": 45,
+            "a": "老",
+            "b": "然",
+            "context": "既古景物皆蒼【老】復得完力藻飾"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 54,
+            "b_pos": 54,
+            "a": "於",
+            "b": "于",
+            "context": "完力藻飾出之【於】是有欲凴陵諸"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 58,
+            "b_pos": 58,
+            "a": "凴",
+            "b": "憑",
+            "context": "出之於是有欲【凴】陵諸園之意矣"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 65,
+            "b_pos": 65,
+            "a": "園",
+            "b": "",
+            "context": "陵諸園之意矣【園】故有七葉二樹"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 73,
+            "a": "髙",
+            "b": "高",
+            "context": "七葉二樹對峙【髙】百尺春夏望之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 85,
+            "b_pos": 84,
+            "a": "剏",
+            "b": "架",
+            "context": "望之如山然今【剏】堂其北竹萬餘"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 108,
+            "b_pos": 107,
+            "a": "剏",
+            "b": "架",
+            "context": "玕如碧玉椽今【剏】亭其南東有水"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 126,
+            "b_pos": 125,
+            "a": "剏",
+            "b": "架",
+            "context": "可浮十石舟今【剏】亭壓其溪有大"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 142,
+            "b_pos": 141,
+            "a": "",
+            "b": "池",
+            "context": "引水繞之有池【】宜蓮荇今剏水"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 144,
+            "b_pos": 144,
+            "a": "荇",
+            "b": "荷",
+            "context": "繞之有池宜蓮【荇】今剏水軒駕出"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 146,
+            "b_pos": 146,
+            "a": "剏",
+            "b": "架",
+            "context": "有池宜蓮荇今【剏】水軒駕出水上"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 149,
+            "b_pos": 149,
+            "a": "駕",
+            "b": "板",
+            "context": "蓮荇今剏水軒【駕】出水上對軒有"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 169,
+            "b_pos": 169,
+            "a": "王",
+            "b": "之",
+            "context": "然此猶未盡得【王】丞相故園水東"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 176,
+            "b_pos": 176,
+            "a": "為",
+            "b": "爲",
+            "context": "丞相故園水東【為】直龍圗閣趙氏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 179,
+            "b_pos": 179,
+            "a": "圗",
+            "b": "圖",
+            "context": "園水東為直龍【圗】閣趙氏所得亦"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 205,
+            "b_pos": 205,
+            "a": "之",
+            "b": "",
+            "context": "陌陌列七丞相【之】第文潞公程丞"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 214,
+            "b_pos": 213,
+            "a": "㫄",
+            "b": "旁",
+            "context": "潞公程丞相宅【㫄】皆有池亭而趙"
+          }
+        ]
+      },
+      "趙韓王園": {
+        "base_chars_norm": 94,
+        "witness_chars_norm": 94,
+        "diff_count": 10,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 8,
+            "b_pos": 8,
+            "a": "将",
+            "b": "將",
+            "context": "王宅園國初詔【将】作營治故其經"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 48,
+            "b_pos": 48,
+            "a": "扄",
+            "b": "扃",
+            "context": "之故園池亦以【扄】鑰為常髙亭大"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 50,
+            "b_pos": 50,
+            "a": "為",
+            "b": "爲",
+            "context": "園池亦以扄鑰【為】常髙亭大榭花"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 52,
+            "b_pos": 52,
+            "a": "髙",
+            "b": "高",
+            "context": "亦以扄鑰為常【髙】亭大榭花木之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 61,
+            "b_pos": 61,
+            "a": "嵗",
+            "b": "歲",
+            "context": "榭花木之淵藪【嵗】時獨厮養擁彗"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 67,
+            "b_pos": 67,
+            "a": "彗",
+            "b": "篲",
+            "context": "嵗時獨厮養擁【彗】負畚鍤者於其"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 72,
+            "b_pos": 72,
+            "a": "於",
+            "b": "于",
+            "context": "擁彗負畚鍤者【於】其間而巳蓋人"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 80,
+            "b_pos": 80,
+            "a": "於",
+            "b": "于",
+            "context": "間而巳蓋人之【於】宴閒毎自吝惜"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 82,
+            "b_pos": 82,
+            "a": "閒毎",
+            "b": "間每",
+            "context": "巳蓋人之於宴【閒毎】自吝惜宜甚於"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 89,
+            "b_pos": 89,
+            "a": "於",
+            "b": "于",
+            "context": "毎自吝惜宜甚【於】聲名爵位"
+          }
+        ]
+      },
+      "李氏仁豐園": {
+        "base_chars_norm": 135,
+        "witness_chars_norm": 135,
+        "diff_count": 12,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 1,
+            "b_pos": 1,
+            "a": "衞",
+            "b": "衛",
+            "context": "李【衞】公有平泉花朩"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 7,
+            "b_pos": 7,
+            "a": "朩",
+            "b": "木",
+            "context": "衞公有平泉花【朩】記百餘種耳今"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 27,
+            "b_pos": 27,
+            "a": "朩",
+            "b": "木",
+            "context": "紅判白接以它【朩】與造化爭妙故"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 34,
+            "b_pos": 34,
+            "a": "嵗嵗",
+            "b": "歲歲",
+            "context": "與造化爭妙故【嵗嵗】益竒且廣桃李"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 37,
+            "b_pos": 37,
+            "a": "竒",
+            "b": "奇",
+            "context": "爭妙故嵗嵗益【竒】且廣桃李梅杏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 60,
+            "b_pos": 60,
+            "a": "逺",
+            "b": "遠",
+            "context": "至百餘種而又【逺】方竒卉如紫蘭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 62,
+            "b_pos": 62,
+            "a": "竒",
+            "b": "奇",
+            "context": "餘種而又逺方【竒】卉如紫蘭茉莉"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 76,
+            "b_pos": 76,
+            "a": "為",
+            "b": "爲",
+            "context": "花山茶之儔號【為】難植獨植之洛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 97,
+            "b_pos": 97,
+            "a": "朩",
+            "b": "木",
+            "context": "故洛陽園囿花【朩】有至千種者甘"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 118,
+            "b_pos": 118,
+            "a": "朩",
+            "b": "木",
+            "context": "甚治而洛中花【朩】無不有有四并"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 124,
+            "a": "并",
+            "b": "幷",
+            "context": "朩無不有有四【并】迎翠濯纓觀徳"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 130,
+            "b_pos": 130,
+            "a": "徳",
+            "b": "清",
+            "context": "并迎翠濯纓觀【徳】超然五亭"
+          }
+        ]
+      },
+      "松島": {
+        "base_chars_norm": 122,
+        "witness_chars_norm": 123,
+        "diff_count": 11,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 1,
+            "b_pos": 1,
+            "a": "栢",
+            "b": "柏",
+            "context": "松【栢】樅杉檜栝皆美"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 8,
+            "b_pos": 8,
+            "a": "朩",
+            "b": "木",
+            "context": "樅杉檜栝皆美【朩】洛陽獨愛栝而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 31,
+            "b_pos": 31,
+            "a": "竒",
+            "b": "奇",
+            "context": "東南隅雙松尤【竒】在唐為袁象先"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 34,
+            "b_pos": 34,
+            "a": "為",
+            "b": "爲",
+            "context": "雙松尤竒在唐【為】袁象先園本朝"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 49,
+            "b_pos": 49,
+            "a": "為",
+            "b": "爲",
+            "context": "文定公丞相今【為】吳氏園傳三世"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 65,
+            "b_pos": 65,
+            "a": "朩",
+            "b": "木",
+            "context": "亭榭池沼植竹【朩】其㫄南築臺北"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 67,
+            "b_pos": 67,
+            "a": "㫄",
+            "b": "旁",
+            "context": "池沼植竹朩其【㫄】南築臺北構堂"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 72,
+            "b_pos": 72,
+            "a": "構",
+            "b": "修",
+            "context": "其㫄南築臺北【構】堂東北曰道院"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 76,
+            "b_pos": 76,
+            "a": "曰",
+            "b": "有",
+            "context": "臺北構堂東北【曰】道院又東有池"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 86,
+            "b_pos": 86,
+            "a": "為",
+            "b": "爲",
+            "context": "東有池池前後【為】亭臨之自東大"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 103,
+            "b_pos": 103,
+            "a": "",
+            "b": "涓",
+            "context": "園中清泉細流【】涓無不通處在"
+          }
+        ]
+      },
+      "東園": {
+        "base_chars_norm": 69,
+        "witness_chars_norm": 70,
+        "diff_count": 4,
+        "ops": [
+          {
+            "tag": "insert",
+            "a_pos": 8,
+            "b_pos": 8,
+            "a": "",
+            "b": "也",
+            "context": "公東園本藥圃【】地薄東城水渺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 17,
+            "b_pos": 18,
+            "a": "汎",
+            "b": "泛",
+            "context": "城水渺瀰甚廣【汎】舟游者如在江"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 29,
+            "b_pos": 30,
+            "a": "瀍",
+            "b": "漂",
+            "context": "江湖間也淵映【瀍】水二堂宛宛在"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 67,
+            "b_pos": 68,
+            "a": "游",
+            "b": "遊",
+            "context": "九十尚時杖屨【游】之"
+          }
+        ]
+      },
+      "紫金臺張氏園": {
+        "base_chars_norm": 42,
+        "witness_chars_norm": 42,
+        "diff_count": 4,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 16,
+            "b_pos": 16,
+            "a": "朩",
+            "b": "木",
+            "context": "亦繞水而富竹【朩】有亭四河圗志"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 21,
+            "b_pos": 21,
+            "a": "圗",
+            "b": "圖",
+            "context": "竹朩有亭四河【圗】志云黄帝坐𤣥"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 24,
+            "b_pos": 24,
+            "a": "黄",
+            "b": "黃",
+            "context": "亭四河圗志云【黄】帝坐𤣥扈臺郭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 27,
+            "b_pos": 27,
+            "a": "𤣥",
+            "b": "玄",
+            "context": "圗志云黄帝坐【𤣥】扈臺郭璞云在"
+          }
+        ]
+      },
+      "水北胡氏園": {
+        "base_chars_norm": 209,
+        "witness_chars_norm": 209,
+        "diff_count": 15,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 9,
+            "b_pos": 9,
+            "a": "餘",
+            "b": "許",
+            "context": "氏二園相距十【餘】步在邙山之麓"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 26,
+            "b_pos": 26,
+            "a": "室",
+            "b": "竇",
+            "context": "旁因岸穿二土【室】深百餘尺堅完"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 38,
+            "b_pos": 38,
+            "a": "窓",
+            "b": "窗",
+            "context": "完如埏埴開軒【窓】其前以臨水上"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 64,
+            "b_pos": 64,
+            "a": "朩",
+            "b": "木",
+            "context": "喜也有亭榭花【朩】率在二室之東"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "徜徉",
+            "b": "而惝恍",
+            "context": "室之東凡登覽【徜徉】俯瞰而峭絶天"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 80,
+            "b_pos": 81,
+            "a": "絶",
+            "b": "絕",
+            "context": "徜徉俯瞰而峭【絶】天授地設不待"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 119,
+            "b_pos": 120,
+            "a": "盡",
+            "b": "皆",
+            "context": "實如其臺四望【盡】百餘里而縈伊"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 132,
+            "b_pos": 133,
+            "a": "朩",
+            "b": "木",
+            "context": "繚洛乎其間林【朩】薈蔚烟雲掩映"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 135,
+            "b_pos": 136,
+            "a": "",
+            "b": "雲",
+            "context": "其間林朩薈蔚【】烟雲掩映髙樓"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 136,
+            "b_pos": 138,
+            "a": "雲",
+            "b": "",
+            "context": "間林朩薈蔚烟【雲】掩映髙樓曲榭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 139,
+            "b_pos": 140,
+            "a": "髙",
+            "b": "高",
+            "context": "薈蔚烟雲掩映【髙】樓曲榭時隠時"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 144,
+            "b_pos": 145,
+            "a": "隠",
+            "b": "隱",
+            "context": "映髙樓曲榭時【隠】時見使畫工極"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 154,
+            "b_pos": 155,
+            "a": "圗",
+            "b": "圖",
+            "context": "畫工極思不可【圗】而名之曰玩月"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 187,
+            "b_pos": 188,
+            "a": "騫",
+            "b": "",
+            "context": "陳於前避松檜【騫】藤葛的然與人"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 196,
+            "b_pos": 196,
+            "a": "㑹",
+            "b": "會",
+            "context": "的然與人目相【㑹】而名之曰學古"
+          }
+        ]
+      },
+      "大字寺園": {
+        "base_chars_norm": 119,
+        "witness_chars_norm": 119,
+        "diff_count": 5,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 45,
+            "b_pos": 45,
+            "a": "為㑹隠",
+            "b": "爲會隱",
+            "context": "今張氏得其半【為㑹隠】園水竹尚甲洛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 71,
+            "b_pos": 71,
+            "a": "朩其",
+            "b": "木某",
+            "context": "某水某亭有某【朩其】水其朩至今猶"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "其朩",
+            "b": "某木",
+            "context": "亭有某朩其水【其朩】至今猶存而曰"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 101,
+            "b_pos": 101,
+            "a": "於",
+            "b": "于",
+            "context": "理者可久而成【於】人力者不可恃"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 108,
+            "b_pos": 108,
+            "a": "耶",
+            "b": "也",
+            "context": "人力者不可恃【耶】寺中樂天石刻"
+          }
+        ]
+      },
+      "獨樂園": {
+        "base_chars_norm": 107,
+        "witness_chars_norm": 105,
+        "diff_count": 10,
+        "ops": [
+          {
+            "tag": "insert",
+            "a_pos": 17,
+            "b_pos": 17,
+            "a": "",
+            "b": "園",
+            "context": "謂其園曰獨樂【】園卑小不可與"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 50,
+            "b_pos": 51,
+            "a": "曰",
+            "b": "",
+            "context": "種竹軒者尤小【曰】見山臺者髙不"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 55,
+            "b_pos": 55,
+            "a": "髙",
+            "b": "高",
+            "context": "小曰見山臺者【髙】不過尋丈曰釣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 64,
+            "b_pos": 64,
+            "a": "曰采",
+            "b": "採",
+            "context": "尋丈曰釣魚菴【曰采】藥圃者又特結"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 74,
+            "b_pos": 73,
+            "a": "落",
+            "b": "",
+            "context": "者又特結竹杪【落】蕃蔓草為之爾"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 77,
+            "b_pos": 75,
+            "a": "草為",
+            "b": "繫爲",
+            "context": "結竹杪落蕃蔓【草為】之爾温公自為"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 84,
+            "b_pos": 82,
+            "a": "為",
+            "b": "爲",
+            "context": "為之爾温公自【為】之序諸亭臺詩"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 91,
+            "a": "於",
+            "b": "于",
+            "context": "諸亭臺詩頗行【於】世所以為人欣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 97,
+            "b_pos": 95,
+            "a": "為",
+            "b": "爲",
+            "context": "頗行於世所以【為】人欣慕者不在"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 104,
+            "b_pos": 102,
+            "a": "於",
+            "b": "于",
+            "context": "人欣慕者不在【於】園耳"
+          }
+        ]
+      },
+      "湖園": {
+        "base_chars_norm": 227,
+        "witness_chars_norm": 228,
+        "diff_count": 13,
+        "ops": [
+          {
+            "tag": "delete",
+            "a_pos": 27,
+            "b_pos": 27,
+            "a": "多",
+            "b": "",
+            "context": "力勝者少蒼古【多】水泉者艱眺望"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 30,
+            "b_pos": 29,
+            "a": "",
+            "b": "多",
+            "context": "少蒼古多水泉【】者艱眺望兼此"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 42,
+            "b_pos": 42,
+            "a": "巳",
+            "b": "已",
+            "context": "六者惟湖園而【巳】予嘗游之信然"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 45,
+            "b_pos": 45,
+            "a": "游",
+            "b": "遊",
+            "context": "湖園而巳予嘗【游】之信然在唐為"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 51,
+            "b_pos": 51,
+            "a": "為",
+            "b": "爲",
+            "context": "游之信然在唐【為】裴晉公宅園園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 83,
+            "b_pos": 83,
+            "a": "并",
+            "b": "幷",
+            "context": "北之大堂曰四【并】堂名蓋不足勝"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 110,
+            "b_pos": 110,
+            "a": "於",
+            "b": "于",
+            "context": "桂堂也截然出【於】湖之右者迎暉"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 120,
+            "b_pos": 120,
+            "a": "横地",
+            "b": "橫池",
+            "context": "者迎暉亭也過【横地】披林莽曲逕而"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 125,
+            "b_pos": 125,
+            "a": "",
+            "b": "循",
+            "context": "過横地披林莽【】曲逕而後得者"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 126,
+            "b_pos": 127,
+            "a": "逕",
+            "b": "徑",
+            "context": "横地披林莽曲【逕】而後得者梅臺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 139,
+            "b_pos": 140,
+            "a": "逕",
+            "b": "徑",
+            "context": "知止菴也自竹【逕】望之超然登之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 194,
+            "b_pos": 195,
+            "a": "隂",
+            "b": "陰",
+            "context": "眩青蘋動而林【隂】合水静而跳魚"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 202,
+            "b_pos": 203,
+            "a": "朩",
+            "b": "木",
+            "context": "水静而跳魚鳴【朩】落而羣峰出雖"
+          }
+        ]
+      },
+      "吕文穆園": {
+        "base_chars_norm": 240,
+        "witness_chars_norm": 237,
+        "diff_count": 19,
+        "ops": [
+          {
+            "tag": "delete",
+            "a_pos": 25,
+            "b_pos": 25,
+            "a": "又",
+            "b": "",
+            "context": "園亭喜得之若【又】當其上流則春"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 38,
+            "b_pos": 37,
+            "a": "吕",
+            "b": "呂",
+            "context": "秋無枯涸之病【吕】文穆園在伊水"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 47,
+            "b_pos": 46,
+            "a": "朩",
+            "b": "木",
+            "context": "園在伊水上流【朩】茂而竹盛有亭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 86,
+            "b_pos": 85,
+            "a": "隠",
+            "b": "隱",
+            "context": "特可稱者如大【隠】莊梅楊侍郎園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 103,
+            "b_pos": 102,
+            "a": "葢",
+            "b": "蓋",
+            "context": "園師子是也梅【葢】早梅香甚烈而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 111,
+            "b_pos": 110,
+            "a": "説",
+            "b": "說",
+            "context": "梅香甚烈而大【説】者云自大庾嶺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 123,
+            "a": "盃",
+            "b": "杯",
+            "context": "移其本至此流【盃】水雖急不㫄觸"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 129,
+            "b_pos": 128,
+            "a": "㫄",
+            "b": "旁",
+            "context": "流盃水雖急不【㫄】觸為異師子非"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 131,
+            "b_pos": 130,
+            "a": "為",
+            "b": "爲",
+            "context": "水雖急不㫄觸【為】異師子非石也"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 159,
+            "b_pos": 158,
+            "a": "舍此",
+            "b": "",
+            "context": "銷鑠不盡者也【舍此】又有嘉猷㑹節"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 165,
+            "b_pos": 162,
+            "a": "㑹",
+            "b": "會",
+            "context": "舍此又有嘉猷【㑹】節恭安溪園等"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 171,
+            "b_pos": 168,
+            "a": "等",
+            "b": "",
+            "context": "㑹節恭安溪園【等】皆隋唐官園雖"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 175,
+            "b_pos": 171,
+            "a": "官",
+            "b": "公主",
+            "context": "溪園等皆隋唐【官】園雖巳犂為良"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 178,
+            "b_pos": 175,
+            "a": "巳犂為",
+            "b": "已犁爲",
+            "context": "皆隋唐官園雖【巳犂為】良田樹為桑麻"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 184,
+            "b_pos": 181,
+            "a": "為",
+            "b": "爲",
+            "context": "巳犂為良田樹【為】桑麻矣然宫殿"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 189,
+            "b_pos": 186,
+            "a": "宫",
+            "b": "宮",
+            "context": "樹為桑麻矣然【宫】殿池沼與夫一"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 197,
+            "b_pos": 194,
+            "a": "㑹",
+            "b": "會",
+            "context": "池沼與夫一時【㑹】集之盛今遺俗"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 220,
+            "b_pos": 217,
+            "a": "游",
+            "b": "遊",
+            "context": "其廢興之端者【游】之亦可以觀萬"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 234,
+            "b_pos": 231,
+            "a": "倐",
+            "b": "倏",
+            "context": "之無常覽時之【倐】來而忽逝也"
+          }
+        ]
+      },
+      "論曰": {
+        "base_chars_norm": 234,
+        "witness_chars_norm": 234,
+        "diff_count": 9,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 40,
+            "a": "巳",
+            "b": "已",
+            "context": "天下常無事則【巳】有事則洛陽先"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 51,
+            "b_pos": 51,
+            "a": "",
+            "b": "嘗",
+            "context": "陽先受兵予故【】曰洛陽之盛衰"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 89,
+            "b_pos": 90,
+            "a": "邸",
+            "b": "所",
+            "context": "都者號千有餘【邸】及其亂離繼以"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 111,
+            "b_pos": 112,
+            "a": "為",
+            "b": "爲",
+            "context": "兵車蹂踐廢而【為】丘墟髙亭大榭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 114,
+            "b_pos": 115,
+            "a": "髙",
+            "b": "高",
+            "context": "踐廢而為丘墟【髙】亭大榭烟火焚"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 125,
+            "a": "為",
+            "b": "爲",
+            "context": "烟火焚燎化而【為】灰燼與唐共滅"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 141,
+            "b_pos": 142,
+            "a": "嘗",
+            "b": "",
+            "context": "無餘處矣予故【嘗】曰園圃之廢興"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 209,
+            "b_pos": 209,
+            "a": "巳",
+            "b": "己",
+            "context": "于朝放乎以一【巳】之私自為而忘"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 213,
+            "b_pos": 213,
+            "a": "為",
+            "b": "爲",
+            "context": "以一巳之私自【為】而忘天下之治"
+          }
+        ]
+      },
+      "陳瑗書": {
+        "base_chars_norm": 207,
+        "witness_chars_norm": 209,
+        "diff_count": 15,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 22,
+            "b_pos": 22,
+            "a": "逺",
+            "b": "遠",
+            "context": "門屋樓觀慨然【逺】想欲一游目其"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 26,
+            "b_pos": 26,
+            "a": "游",
+            "b": "遊",
+            "context": "慨然逺想欲一【游】目其與周益州"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 41,
+            "b_pos": 41,
+            "a": "吕",
+            "b": "呂",
+            "context": "所致意焉近時【吕】太史有宗少文"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 48,
+            "b_pos": 48,
+            "a": "卧",
+            "b": "臥",
+            "context": "太史有宗少文【卧】遊之語凡昔人"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 61,
+            "b_pos": 61,
+            "a": "為",
+            "b": "集爲",
+            "context": "紀載人境之勝【為】一編其奉祀亳"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 66,
+            "b_pos": 67,
+            "a": "祀",
+            "b": "祠",
+            "context": "勝為一編其奉【祀】亳社也自以為"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 72,
+            "b_pos": 73,
+            "a": "為",
+            "b": "爲",
+            "context": "祀亳社也自以【為】譙沛眞源恍然"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 82,
+            "b_pos": 83,
+            "a": "兖",
+            "b": "兗",
+            "context": "源恍然在目視【兖】之太極嵩之崇"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 95,
+            "b_pos": 96,
+            "a": "将卧",
+            "b": "將臥",
+            "context": "福華之雲臺皆【将卧】遊之噫嘻弧矢"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 107,
+            "b_pos": 108,
+            "a": "髙",
+            "b": "高",
+            "context": "弧矢四方之志【髙】人達士之懷古"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 126,
+            "b_pos": 127,
+            "a": "惟逺",
+            "b": "雖遠",
+            "context": "分裂蜀在境内【惟逺】患不往爾往則"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 137,
+            "b_pos": 138,
+            "a": "兖",
+            "b": "兗",
+            "context": "爾往則至矣亳【兖】嵩華視蜀猶爾"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 143,
+            "b_pos": 144,
+            "a": "爾",
+            "b": "邇",
+            "context": "兖嵩華視蜀猶【爾】封也欲往其可"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 163,
+            "b_pos": 164,
+            "a": "",
+            "b": "予",
+            "context": "情其可悲也已【】近得此記手冩"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 194,
+            "b_pos": 196,
+            "a": "卧",
+            "b": "臥",
+            "context": "時自覽焉是亦【卧】遊之意云爾永"
+          }
+        ]
+      },
+      "靖康付加文+邵博記": {
+        "base_chars_norm": 88,
+        "witness_chars_norm": 90,
+        "diff_count": 3,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 7,
+            "b_pos": 7,
+            "a": "為",
+            "b": "爲",
+            "context": "陽名公卿園林【為】天下第一靖康"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 12,
+            "b_pos": 12,
+            "a": "靖康後",
+            "b": "夷虜以勢役",
+            "context": "林為天下第一【靖康後】祝融囘祿盡取"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 17,
+            "b_pos": 19,
+            "a": "囘",
+            "b": "回",
+            "context": "一靖康後祝融【囘】祿盡取以去矣"
+          }
+        ]
+      }
+    },
+    "wenjian": {
+      "原序": {
+        "missing": true
+      },
+      "富鄭公園": {
+        "base_chars_norm": 266,
+        "witness_chars_norm": 265,
+        "diff_count": 12,
+        "ops": [
+          {
+            "tag": "insert",
+            "a_pos": 42,
+            "b_pos": 42,
+            "a": "",
+            "b": "勝",
+            "context": "景堂則一園之【】景勝可顧覽而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 43,
+            "b_pos": 44,
+            "a": "勝",
+            "b": "顧",
+            "context": "堂則一園之景【勝】可顧覽而得南"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 45,
+            "b_pos": 46,
+            "a": "顧",
+            "b": "",
+            "context": "一園之景勝可【顧】覽而得南渡通"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 67,
+            "b_pos": 67,
+            "a": "朩",
+            "b": "木",
+            "context": "堂而還右旋花【朩】中有百餘步走"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 69,
+            "b_pos": 69,
+            "a": "有",
+            "b": "",
+            "context": "還右旋花朩中【有】百餘步走䕃樾"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 136,
+            "b_pos": 135,
+            "a": "厯",
+            "b": "歴",
+            "context": "曰石筠曰榭筠【厯】四洞之北有亭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 155,
+            "b_pos": 154,
+            "a": "漪",
+            "b": "猗",
+            "context": "叢玉曰披風曰【漪】嵐曰夾竹曰兼"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 177,
+            "b_pos": 176,
+            "a": "朩",
+            "b": "木",
+            "context": "天光臺臺出竹【朩】之杪遵洞之南"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 231,
+            "b_pos": 230,
+            "a": "",
+            "b": "絶",
+            "context": "事歸第一切謝【】賓客燕息此園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 237,
+            "b_pos": 237,
+            "a": "幾",
+            "b": "㡬",
+            "context": "賓客燕息此園【幾】二十年亭臺花"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 244,
+            "b_pos": 244,
+            "a": "朩",
+            "b": "木",
+            "context": "二十年亭臺花【朩】皆出其目營心"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 260,
+            "b_pos": 260,
+            "a": "宻皆",
+            "b": "密",
+            "context": "迤衡直闓爽深【宻皆】曲有奥思"
+          }
+        ]
+      },
+      "董氏西園": {
+        "base_chars_norm": 164,
+        "witness_chars_norm": 165,
+        "diff_count": 9,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 7,
+            "b_pos": 7,
+            "a": "朩",
+            "b": "木元",
+            "context": "氏西園亭臺花【朩】不為行列區處"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 14,
+            "b_pos": 15,
+            "a": "周旋",
+            "b": "疑因",
+            "context": "不為行列區處【周旋】景物嵗増月葺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 41,
+            "a": "地",
+            "b": "池",
+            "context": "稍西一堂在大【地】間逾小橋有髙"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 70,
+            "b_pos": 71,
+            "a": "窓",
+            "b": "窗",
+            "context": "花間湧出開軒【窓】四面甚敞盛夏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 94,
+            "a": "静",
+            "b": "間",
+            "context": "留而不去幽禽【静】鳴各誇得意此"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 99,
+            "b_pos": 100,
+            "a": "此",
+            "b": "盖",
+            "context": "静鳴各誇得意【此】山林之景而洛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 112,
+            "b_pos": 113,
+            "a": "於",
+            "b": "于",
+            "context": "陽城中遂得之【於】此小路抵池池"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 133,
+            "b_pos": 134,
+            "a": "深",
+            "b": "甚",
+            "context": "不宏大而屈曲【深】邃游者至此往"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 151,
+            "b_pos": 152,
+            "a": "類",
+            "b": "𩔖",
+            "context": "世所謂迷樓者【類】也元祐中有留"
+          }
+        ]
+      },
+      "董氏東園": {
+        "base_chars_norm": 147,
+        "witness_chars_norm": 144,
+        "diff_count": 10,
+        "ops": [
+          {
+            "tag": "delete",
+            "a_pos": 14,
+            "b_pos": 14,
+            "a": "粮",
+            "b": "",
+            "context": "豐中少縣官錢【粮】盡籍入田宅城"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 39,
+            "a": "向",
+            "b": "鄉",
+            "context": "足稱賞東園北【向】入門有栝可十"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 69,
+            "b_pos": 68,
+            "a": "遊",
+            "b": "游",
+            "context": "氏盛時載歌舞【遊】之醉不可歸則"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 89,
+            "b_pos": 88,
+            "a": "盃",
+            "b": "杯",
+            "context": "敗屋遺址獨流【盃】寸碧二亭尚完"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 101,
+            "b_pos": 100,
+            "a": "為",
+            "b": "有",
+            "context": "完西有大池中【為】堂榜之曰含碧"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 104,
+            "b_pos": 103,
+            "a": "之",
+            "b": "",
+            "context": "大池中為堂榜【之】曰含碧水四向"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 110,
+            "b_pos": 108,
+            "a": "向",
+            "b": "面",
+            "context": "之曰含碧水四【向】噴瀉池中而隂"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 134,
+            "b_pos": 132,
+            "a": "走",
+            "b": "",
+            "context": "溢洛人盛醉者【走】登其堂輙醒故"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 138,
+            "b_pos": 135,
+            "a": "輙",
+            "b": "輒",
+            "context": "醉者走登其堂【輙】醒故俗目曰醒"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 143,
+            "b_pos": 140,
+            "a": "曰",
+            "b": "為",
+            "context": "堂輙醒故俗目【曰】醒酒池"
+          }
+        ]
+      },
+      "環谿": {
+        "base_chars_norm": 170,
+        "witness_chars_norm": 166,
+        "diff_count": 16,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 1,
+            "b_pos": 1,
+            "a": "谿",
+            "b": "溪",
+            "context": "環【谿】王開府宅園甚"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 7,
+            "b_pos": 7,
+            "a": "甚",
+            "b": "其",
+            "context": "谿王開府宅園【甚】潔華亭者南臨"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 14,
+            "b_pos": 14,
+            "a": "",
+            "b": "池",
+            "context": "潔華亭者南臨【】池左右翼而北"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 29,
+            "b_pos": 30,
+            "a": "圍",
+            "b": "回",
+            "context": "復匯為大池周【圍】如環故云然也"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 34,
+            "b_pos": 35,
+            "a": "然也",
+            "b": "",
+            "context": "周圍如環故云【然也】榭南有多景樓"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 55,
+            "b_pos": 54,
+            "a": "峯",
+            "b": "峰",
+            "context": "室龍門大谷層【峯】翠巘畢効竒於"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 61,
+            "b_pos": 60,
+            "a": "於",
+            "b": "于",
+            "context": "峯翠巘畢効竒【於】前榭北有風月"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 78,
+            "b_pos": 77,
+            "a": "殿",
+            "b": "臺",
+            "context": "則隋唐宫闕樓【殿】千門萬戸岧嶤"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 82,
+            "b_pos": 81,
+            "a": "戸",
+            "b": "户",
+            "context": "闕樓殿千門萬【戸】岧嶤璀璨延亘"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 87,
+            "b_pos": 86,
+            "a": "延",
+            "b": "",
+            "context": "萬戸岧嶤璀璨【延】亘十餘里凡左"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 97,
+            "b_pos": 95,
+            "a": "餘",
+            "b": "",
+            "context": "里凡左太冲十【餘】年極力而賦者"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 105,
+            "b_pos": 102,
+            "a": "瞥",
+            "b": "一",
+            "context": "極力而賦者可【瞥】目而盡也又西"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 120,
+            "b_pos": 117,
+            "a": "樹",
+            "b": "木",
+            "context": "㕔秀野臺園中【樹】松檜花朩千株"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 121,
+            "a": "朩",
+            "b": "木",
+            "context": "園中樹松檜花【朩】千株皆品别種"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 138,
+            "b_pos": 135,
+            "a": "使",
+            "b": "上",
+            "context": "除其中為島塢【使】可張幄次各待"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 142,
+            "b_pos": 139,
+            "a": "次",
+            "b": "",
+            "context": "島塢使可張幄【次】各待其盛而賞"
+          }
+        ]
+      },
+      "劉氏園": {
+        "base_chars_norm": 101,
+        "witness_chars_norm": 97,
+        "diff_count": 10,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 17,
+            "b_pos": 17,
+            "a": "朩",
+            "b": "木",
+            "context": "愜可人意有知【朩】經者見之且云"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 21,
+            "b_pos": 21,
+            "a": "之且",
+            "b": "",
+            "context": "有知朩經者見【之且】云近世建造率"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 48,
+            "b_pos": 46,
+            "a": "南",
+            "b": "",
+            "context": "堂正與法合西【南】有臺一區尤工"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 51,
+            "b_pos": 48,
+            "a": "一區",
+            "b": "",
+            "context": "法合西南有臺【一區】尤工緻方十許"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 68,
+            "b_pos": 63,
+            "a": "囘",
+            "b": "回",
+            "context": "樓横堂列廊廡【囘】繚䦨楯周接朩"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 70,
+            "b_pos": 65,
+            "a": "䦨",
+            "b": "欄",
+            "context": "堂列廊廡囘繚【䦨】楯周接朩映花"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 69,
+            "a": "朩",
+            "b": "木",
+            "context": "囘繚䦨楯周接【朩】映花承無不妍"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 81,
+            "b_pos": 76,
+            "a": "穏",
+            "b": "穩",
+            "context": "映花承無不妍【穏】洛人目為劉氏"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 98,
+            "b_pos": 93,
+            "a": "",
+            "b": "全",
+            "context": "為二不能與他【】園爭矣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 99,
+            "b_pos": 95,
+            "a": "爭",
+            "b": "争",
+            "context": "二不能與他園【爭】矣"
+          }
+        ]
+      },
+      "叢春園": {
+        "base_chars_norm": 128,
+        "witness_chars_norm": 124,
+        "diff_count": 9,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 15,
+            "b_pos": 15,
+            "a": "朩",
+            "b": "木",
+            "context": "尹氏岑寂而喬【朩】森然桐梓檜柏"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 39,
+            "b_pos": 39,
+            "a": "叢春亭",
+            "b": "",
+            "context": "髙亭有先春亭【叢春亭】出酴醿架上北"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 43,
+            "b_pos": 40,
+            "a": "酴醿",
+            "b": "荼䕷",
+            "context": "春亭叢春亭出【酴醿】架上北可望洛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 52,
+            "b_pos": 49,
+            "a": "蓋",
+            "b": "盖",
+            "context": "上北可望洛水【蓋】洛水自西洶湧"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 57,
+            "b_pos": 54,
+            "a": "洶",
+            "b": "汹",
+            "context": "水蓋洛水自西【洶】湧奔激而東天"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 90,
+            "b_pos": 87,
+            "a": "爭",
+            "b": "争",
+            "context": "皆大石底與水【爭】噴薄成霜雪聲"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 97,
+            "b_pos": 94,
+            "a": "聞",
+            "b": "",
+            "context": "噴薄成霜雪聲【聞】數十里予嘗窮"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 110,
+            "b_pos": 106,
+            "a": "聽",
+            "b": "聼",
+            "context": "冬月夜登是亭【聽】洛水聲久之覺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 118,
+            "b_pos": 114,
+            "a": "冽",
+            "b": "洌",
+            "context": "水聲久之覺清【冽】侵人肌骨不可"
+          }
+        ]
+      },
+      "天王院花園子": {
+        "base_chars_norm": 110,
+        "witness_chars_norm": 112,
+        "diff_count": 8,
+        "ops": [
+          {
+            "tag": "delete",
+            "a_pos": 13,
+            "b_pos": 13,
+            "a": "王凡",
+            "b": "",
+            "context": "獨名牡丹曰花【王凡】園皆植牡丹而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 28,
+            "b_pos": 26,
+            "a": "蓋",
+            "b": "盖",
+            "context": "名此曰花園子【蓋】無他池亭獨有"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 41,
+            "b_pos": 39,
+            "a": "皆",
+            "b": "凡",
+            "context": "牡丹數十萬本【皆】城中賴花以生"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 51,
+            "b_pos": 49,
+            "a": "於",
+            "b": "于",
+            "context": "花以生者畢家【於】此至花時張幙"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 57,
+            "b_pos": 55,
+            "a": "幙",
+            "b": "",
+            "context": "於此至花時張【幙】幄列市肆管絃"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 59,
+            "b_pos": 56,
+            "a": "",
+            "b": "幕",
+            "context": "至花時張幙幄【】列市肆管絃其"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 98,
+            "b_pos": 96,
+            "a": "黄",
+            "b": "",
+            "context": "丹嵗益滋而姚【黄】魏紫一枝千錢"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 100,
+            "b_pos": 97,
+            "a": "紫",
+            "b": "花愈難得魏花",
+            "context": "益滋而姚黄魏【紫】一枝千錢姚黄"
+          }
+        ]
+      },
+      "歸仁園": {
+        "base_chars_norm": 77,
+        "witness_chars_norm": 78,
+        "diff_count": 4,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 43,
+            "b_pos": 43,
+            "a": "里",
+            "b": "星",
+            "context": "相牛僧孺園七【里】檜其故朩也今"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 47,
+            "b_pos": 47,
+            "a": "朩",
+            "b": "木",
+            "context": "園七里檜其故【朩】也今屬中書侍"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 53,
+            "b_pos": 53,
+            "a": "",
+            "b": "李",
+            "context": "朩也今屬中書【】侍郎方剏亭其"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 75,
+            "b_pos": 76,
+            "a": "為",
+            "b": "其",
+            "context": "多大園池而此【為】冠"
+          }
+        ]
+      },
+      "苖帥園": {
+        "base_chars_norm": 230,
+        "witness_chars_norm": 225,
+        "diff_count": 20,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 3,
+            "b_pos": 3,
+            "a": "苖",
+            "b": "苗",
+            "context": "節度使【苖】侯既貴欲極天"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 36,
+            "b_pos": 36,
+            "a": "搆",
+            "b": "購",
+            "context": "宰相王溥園遂【搆】之園既古景物"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 45,
+            "b_pos": 45,
+            "a": "老",
+            "b": "然",
+            "context": "既古景物皆蒼【老】復得完力藻飾"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 54,
+            "b_pos": 54,
+            "a": "於",
+            "b": "于",
+            "context": "完力藻飾出之【於】是有欲凴陵諸"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 58,
+            "b_pos": 58,
+            "a": "凴",
+            "b": "慿",
+            "context": "出之於是有欲【凴】陵諸園之意矣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 71,
+            "b_pos": 71,
+            "a": "樹",
+            "b": "木",
+            "context": "園故有七葉二【樹】對峙髙百尺春"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 83,
+            "b_pos": 83,
+            "a": "然",
+            "b": "",
+            "context": "春夏望之如山【然】今剏堂其北竹"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 92,
+            "a": "皆",
+            "b": "比其",
+            "context": "其北竹萬餘竿【皆】大滿二三圍疎"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 100,
+            "b_pos": 100,
+            "a": "筠",
+            "b": "密",
+            "context": "大滿二三圍疎【筠】琅玕如碧玉椽"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 118,
+            "b_pos": 118,
+            "a": "派",
+            "b": "",
+            "context": "東有水自伊水【派】來可浮十石舟"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 138,
+            "b_pos": 137,
+            "a": "繞",
+            "b": "澆",
+            "context": "大松七今引水【繞】之有池宜蓮荇"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 144,
+            "b_pos": 143,
+            "a": "荇",
+            "b": "荷",
+            "context": "繞之有池宜蓮【荇】今剏水軒駕出"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 149,
+            "b_pos": 148,
+            "a": "駕",
+            "b": "板",
+            "context": "蓮荇今剏水軒【駕】出水上對軒有"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 179,
+            "b_pos": 178,
+            "a": "圗",
+            "b": "圖",
+            "context": "園水東為直龍【圗】閣趙氏所得亦"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 191,
+            "b_pos": 190,
+            "a": "池",
+            "b": "林",
+            "context": "亦大剏第宅園【池】其間稍北曰郟"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 200,
+            "b_pos": 199,
+            "a": "陌",
+            "b": "",
+            "context": "稍北曰郟鄏陌【陌】列七丞相之第"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 205,
+            "b_pos": 203,
+            "a": "之",
+            "b": "",
+            "context": "陌陌列七丞相【之】第文潞公程丞"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 214,
+            "b_pos": 211,
+            "a": "㫄",
+            "b": "旁",
+            "context": "潞公程丞相宅【㫄】皆有池亭而趙"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 219,
+            "b_pos": 216,
+            "a": "而",
+            "b": "尚不可與",
+            "context": "宅㫄皆有池亭【而】趙韓王園獨可"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 224,
+            "b_pos": 224,
+            "a": "獨可與諸園列",
+            "b": "比",
+            "context": "亭而趙韓王園【獨可與諸園列】"
+          }
+        ]
+      },
+      "趙韓王園": {
+        "base_chars_norm": 94,
+        "witness_chars_norm": 91,
+        "diff_count": 11,
+        "ops": [
+          {
+            "tag": "insert",
+            "a_pos": 5,
+            "b_pos": 5,
+            "a": "",
+            "b": "開",
+            "context": "趙韓王宅園【】國初詔将作營"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 8,
+            "b_pos": 9,
+            "a": "将",
+            "b": "將",
+            "context": "王宅園國初詔【将】作營治故其經"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 12,
+            "b_pos": 13,
+            "a": "故",
+            "b": "",
+            "context": "初詔将作營治【故】其經畫制作殆"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 48,
+            "b_pos": 48,
+            "a": "扄",
+            "b": "扃",
+            "context": "之故園池亦以【扄】鑰為常髙亭大"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 59,
+            "b_pos": 59,
+            "a": "淵",
+            "b": "",
+            "context": "亭大榭花木之【淵】藪嵗時獨厮養"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 70,
+            "b_pos": 69,
+            "a": "鍤者於",
+            "b": "揷",
+            "context": "厮養擁彗負畚【鍤者於】其間而巳蓋人"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 76,
+            "b_pos": 73,
+            "a": "巳蓋人",
+            "b": "已盖天",
+            "context": "鍤者於其間而【巳蓋人】之於宴閒毎自"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 80,
+            "b_pos": 77,
+            "a": "於",
+            "b": "于",
+            "context": "間而巳蓋人之【於】宴閒毎自吝惜"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 82,
+            "b_pos": 79,
+            "a": "閒毎",
+            "b": "閑每",
+            "context": "巳蓋人之於宴【閒毎】自吝惜宜甚於"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 87,
+            "b_pos": 84,
+            "a": "宜",
+            "b": "疑",
+            "context": "宴閒毎自吝惜【宜】甚於聲名爵位"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 89,
+            "b_pos": 86,
+            "a": "於",
+            "b": "于",
+            "context": "毎自吝惜宜甚【於】聲名爵位"
+          }
+        ]
+      },
+      "李氏仁豐園": {
+        "base_chars_norm": 135,
+        "witness_chars_norm": 136,
+        "diff_count": 15,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 1,
+            "b_pos": 1,
+            "a": "衞",
+            "b": "衛",
+            "context": "李【衞】公有平泉花朩"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 7,
+            "b_pos": 7,
+            "a": "朩",
+            "b": "木",
+            "context": "衞公有平泉花【朩】記百餘種耳今"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 12,
+            "b_pos": 12,
+            "a": "耳",
+            "b": "爾",
+            "context": "花朩記百餘種【耳】今洛陽良工巧"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 26,
+            "b_pos": 26,
+            "a": "它朩",
+            "b": "他木",
+            "context": "批紅判白接以【它朩】與造化爭妙故"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 31,
+            "b_pos": 31,
+            "a": "爭",
+            "b": "争",
+            "context": "以它朩與造化【爭】妙故嵗嵗益竒"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 62,
+            "b_pos": 62,
+            "a": "竒",
+            "b": "異",
+            "context": "餘種而又逺方【竒】卉如紫蘭茉莉"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 84,
+            "b_pos": 84,
+            "a": "輙",
+            "b": "輒",
+            "context": "植獨植之洛陽【輙】與其土產無異"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 88,
+            "b_pos": 88,
+            "a": "產",
+            "b": "産",
+            "context": "洛陽輙與其土【產】無異故洛陽園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 93,
+            "a": "陽",
+            "b": "中",
+            "context": "土產無異故洛【陽】園囿花朩有至"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 95,
+            "b_pos": 95,
+            "a": "囿",
+            "b": "圃",
+            "context": "無異故洛陽園【囿】花朩有至千種"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 97,
+            "b_pos": 97,
+            "a": "朩",
+            "b": "木",
+            "context": "故洛陽園囿花【朩】有至千種者甘"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 118,
+            "b_pos": 118,
+            "a": "朩",
+            "b": "木",
+            "context": "甚治而洛中花【朩】無不有有四并"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 122,
+            "b_pos": 122,
+            "a": "",
+            "b": "中",
+            "context": "中花朩無不有【】有四并迎翠濯"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 130,
+            "b_pos": 131,
+            "a": "徳",
+            "b": "清",
+            "context": "并迎翠濯纓觀【徳】超然五亭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 133,
+            "b_pos": 134,
+            "a": "五",
+            "b": "四",
+            "context": "濯纓觀徳超然【五】亭"
+          }
+        ]
+      },
+      "松島": {
+        "base_chars_norm": 122,
+        "witness_chars_norm": 120,
+        "diff_count": 13,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 1,
+            "b_pos": 1,
+            "a": "栢",
+            "b": "柏",
+            "context": "松【栢】樅杉檜栝皆美"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 8,
+            "b_pos": 8,
+            "a": "朩",
+            "b": "木",
+            "context": "樅杉檜栝皆美【朩】洛陽獨愛栝而"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 19,
+            "b_pos": 19,
+            "a": "",
+            "b": "者",
+            "context": "栝而敬松松島【】數百年松也其"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 45,
+            "b_pos": 46,
+            "a": "公",
+            "b": "",
+            "context": "本朝屬李文定【公】丞相今為吳氏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 49,
+            "b_pos": 49,
+            "a": "為吳",
+            "b": "屬吴",
+            "context": "文定公丞相今【為吳】氏園傳三世矣"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 52,
+            "b_pos": 52,
+            "a": "園",
+            "b": "",
+            "context": "丞相今為吳氏【園】傳三世矣頗葺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 65,
+            "b_pos": 64,
+            "a": "朩",
+            "b": "木",
+            "context": "亭榭池沼植竹【朩】其㫄南築臺北"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 67,
+            "b_pos": 66,
+            "a": "㫄",
+            "b": "旁",
+            "context": "池沼植竹朩其【㫄】南築臺北構堂"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 72,
+            "b_pos": 71,
+            "a": "構",
+            "b": "搆",
+            "context": "其㫄南築臺北【構】堂東北曰道院"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 76,
+            "b_pos": 75,
+            "a": "曰",
+            "b": "",
+            "context": "臺北構堂東北【曰】道院又東有池"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 104,
+            "b_pos": 102,
+            "a": "",
+            "b": "涓",
+            "context": "中清泉細流涓【】無不通處在他"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 109,
+            "b_pos": 108,
+            "a": "他",
+            "b": "它",
+            "context": "涓無不通處在【他】郡尚無有而洛"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 114,
+            "b_pos": 113,
+            "a": "而",
+            "b": "",
+            "context": "在他郡尚無有【而】洛陽獨以其松"
+          }
+        ]
+      },
+      "東園": {
+        "base_chars_norm": 69,
+        "witness_chars_norm": 67,
+        "diff_count": 5,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 4,
+            "b_pos": 4,
+            "a": "園",
+            "b": "田",
+            "context": "文潞公東【園】本藥圃地薄東"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 17,
+            "b_pos": 17,
+            "a": "汎",
+            "b": "泛",
+            "context": "城水渺瀰甚廣【汎】舟游者如在江"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 29,
+            "b_pos": 29,
+            "a": "瀍",
+            "b": "縹",
+            "context": "江湖間也淵映【瀍】水二堂宛宛在"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 39,
+            "b_pos": 39,
+            "a": "膚",
+            "b": "廬",
+            "context": "宛宛在水中湘【膚】藥圃二堂間列"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 45,
+            "b_pos": 45,
+            "a": "列水石",
+            "b": "之",
+            "context": "膚藥圃二堂間【列水石】西去其第里餘"
+          }
+        ]
+      },
+      "紫金臺張氏園": {
+        "base_chars_norm": 42,
+        "witness_chars_norm": 41,
+        "diff_count": 4,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 2,
+            "b_pos": 2,
+            "a": "園",
+            "b": "田",
+            "context": "自東【園】並城而北張氏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 11,
+            "b_pos": 11,
+            "a": "繞",
+            "b": "饒",
+            "context": "而北張氏園亦【繞】水而富竹朩有"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 16,
+            "b_pos": 16,
+            "a": "朩",
+            "b": "",
+            "context": "亦繞水而富竹【朩】有亭四河圗志"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 21,
+            "b_pos": 20,
+            "a": "圗",
+            "b": "圖",
+            "context": "竹朩有亭四河【圗】志云黄帝坐𤣥"
+          }
+        ]
+      },
+      "水北胡氏園": {
+        "base_chars_norm": 209,
+        "witness_chars_norm": 197,
+        "diff_count": 19,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 9,
+            "b_pos": 9,
+            "a": "餘",
+            "b": "許",
+            "context": "氏二園相距十【餘】步在邙山之麓"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 18,
+            "b_pos": 18,
+            "a": "經",
+            "b": "徑",
+            "context": "邙山之麓瀍水【經】其旁因岸穿二"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 38,
+            "b_pos": 38,
+            "a": "窓",
+            "b": "窗",
+            "context": "完如埏埴開軒【窓】其前以臨水上"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 52,
+            "b_pos": 52,
+            "a": "瀑",
+            "b": "暴",
+            "context": "清淺則鳴漱湍【瀑】則奔駛皆可喜"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 64,
+            "b_pos": 64,
+            "a": "朩",
+            "b": "木",
+            "context": "喜也有亭榭花【朩】率在二室之東"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 74,
+            "b_pos": 74,
+            "a": "徜徉",
+            "b": "而惝恍",
+            "context": "室之東凡登覽【徜徉】俯瞰而峭絶天"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 98,
+            "b_pos": 99,
+            "a": "耳",
+            "b": "爾",
+            "context": "洛陽獨有此園【耳】但其亭臺之名"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 132,
+            "b_pos": 133,
+            "a": "朩",
+            "b": "木",
+            "context": "繚洛乎其間林【朩】薈蔚烟雲掩映"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 135,
+            "b_pos": 136,
+            "a": "",
+            "b": "雲",
+            "context": "其間林朩薈蔚【】烟雲掩映髙樓"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 136,
+            "b_pos": 138,
+            "a": "雲",
+            "b": "",
+            "context": "間林朩薈蔚烟【雲】掩映髙樓曲榭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 139,
+            "b_pos": 140,
+            "a": "髙",
+            "b": "高",
+            "context": "薈蔚烟雲掩映【髙】樓曲榭時隠時"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 144,
+            "b_pos": 145,
+            "a": "隠",
+            "b": "隱",
+            "context": "映髙樓曲榭時【隠】時見使畫工極"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 154,
+            "b_pos": 155,
+            "a": "圗",
+            "b": "圖",
+            "context": "畫工極思不可【圗】而名之曰玩月"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 159,
+            "b_pos": 160,
+            "a": "玩",
+            "b": "翫",
+            "context": "可圗而名之曰【玩】月臺有庵在松"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 163,
+            "b_pos": 164,
+            "a": "庵",
+            "b": "菴",
+            "context": "之曰玩月臺有【庵】在松檜藤葛之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 182,
+            "b_pos": 183,
+            "a": "於",
+            "b": "于",
+            "context": "之所見亦畢陳【於】前避松檜騫藤"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 184,
+            "b_pos": 185,
+            "a": "避松檜騫藤葛的然與人目相㑹",
+            "b": "",
+            "context": "見亦畢陳於前【避松檜騫藤葛的然與人目相㑹】而名之曰學古"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 203,
+            "b_pos": 191,
+            "a": "庵",
+            "b": "菴",
+            "context": "而名之曰學古【庵】其實皆此類"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 208,
+            "b_pos": 196,
+            "a": "類",
+            "b": "𩔖",
+            "context": "古庵其實皆此【類】"
+          }
+        ]
+      },
+      "大字寺園": {
+        "base_chars_norm": 119,
+        "witness_chars_norm": 117,
+        "diff_count": 10,
+        "ops": [
+          {
+            "tag": "delete",
+            "a_pos": 8,
+            "b_pos": 8,
+            "a": "舊",
+            "b": "",
+            "context": "寺園唐白樂天【舊】園也樂天云吾"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 37,
+            "b_pos": 36,
+            "a": "",
+            "b": "者",
+            "context": "一池有竹千竿【】是也今張氏得"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 47,
+            "b_pos": 47,
+            "a": "隠",
+            "b": "隱",
+            "context": "氏得其半為㑹【隠】園水竹尚甲洛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 59,
+            "b_pos": 59,
+            "a": "攷",
+            "b": "考",
+            "context": "洛陽但以其圖【攷】之則某堂有某"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 62,
+            "b_pos": 62,
+            "a": "",
+            "b": "凡曰",
+            "context": "以其圖攷之則【】某堂有某水某"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 71,
+            "b_pos": 73,
+            "a": "朩其水其朩",
+            "b": "木",
+            "context": "某水某亭有某【朩其水其朩】至今猶存而曰"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 79,
+            "b_pos": 77,
+            "a": "存",
+            "b": "在",
+            "context": "水其朩至今猶【存】而曰堂曰亭者"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 101,
+            "b_pos": 99,
+            "a": "於",
+            "b": "于",
+            "context": "理者可久而成【於】人力者不可恃"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 106,
+            "b_pos": 104,
+            "a": "可",
+            "b": "足",
+            "context": "成於人力者不【可】恃耶寺中樂天"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 108,
+            "b_pos": 106,
+            "a": "耶",
+            "b": "也",
+            "context": "人力者不可恃【耶】寺中樂天石刻"
+          }
+        ]
+      },
+      "獨樂園": {
+        "base_chars_norm": 107,
+        "witness_chars_norm": 97,
+        "diff_count": 16,
+        "ops": [
+          {
+            "tag": "delete",
+            "a_pos": 2,
+            "b_pos": 2,
+            "a": "温",
+            "b": "",
+            "context": "司馬【温】公在洛陽自號"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 18,
+            "b_pos": 17,
+            "a": "",
+            "b": "園",
+            "context": "其園曰獨樂園【】卑小不可與他"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 31,
+            "b_pos": 31,
+            "a": "者",
+            "b": "",
+            "context": "班其曰讀書堂【者】數十椽屋澆花"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 33,
+            "b_pos": 32,
+            "a": "十",
+            "b": "",
+            "context": "曰讀書堂者數【十】椽屋澆花亭者"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 50,
+            "b_pos": 48,
+            "a": "曰",
+            "b": "",
+            "context": "種竹軒者尤小【曰】見山臺者髙不"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 55,
+            "b_pos": 52,
+            "a": "髙",
+            "b": "高",
+            "context": "小曰見山臺者【髙】不過尋丈曰釣"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 60,
+            "b_pos": 57,
+            "a": "",
+            "b": "其",
+            "context": "者髙不過尋丈【】曰釣魚菴曰采"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 64,
+            "b_pos": 62,
+            "a": "曰采",
+            "b": "採",
+            "context": "尋丈曰釣魚菴【曰采】藥圃者又特結"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 73,
+            "b_pos": 70,
+            "a": "杪落蕃",
+            "b": "梢",
+            "context": "圃者又特結竹【杪落蕃】蔓草為之爾温"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 80,
+            "b_pos": 75,
+            "a": "爾温",
+            "b": "",
+            "context": "落蕃蔓草為之【爾温】公自為之序諸"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 85,
+            "b_pos": 78,
+            "a": "之序諸亭臺",
+            "b": "記亦有",
+            "context": "之爾温公自為【之序諸亭臺】詩頗行於世所"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 91,
+            "b_pos": 82,
+            "a": "頗",
+            "b": "",
+            "context": "之序諸亭臺詩【頗】行於世所以為"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 93,
+            "b_pos": 83,
+            "a": "於",
+            "b": "于",
+            "context": "諸亭臺詩頗行【於】世所以為人欣"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 99,
+            "b_pos": 89,
+            "a": "欣",
+            "b": "欽",
+            "context": "於世所以為人【欣】慕者不在於園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 104,
+            "b_pos": 94,
+            "a": "於",
+            "b": "于",
+            "context": "人欣慕者不在【於】園耳"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 106,
+            "b_pos": 96,
+            "a": "耳",
+            "b": "爾",
+            "context": "慕者不在於園【耳】"
+          }
+        ]
+      },
+      "湖園": {
+        "base_chars_norm": 227,
+        "witness_chars_norm": 208,
+        "diff_count": 22,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 24,
+            "b_pos": 24,
+            "a": "少",
+            "b": "乏",
+            "context": "幽邃人力勝者【少】蒼古多水泉者"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 31,
+            "b_pos": 31,
+            "a": "艱",
+            "b": "無",
+            "context": "蒼古多水泉者【艱】眺望兼此六者"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 34,
+            "b_pos": 34,
+            "a": "",
+            "b": "能",
+            "context": "水泉者艱眺望【】兼此六者惟湖"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 42,
+            "b_pos": 43,
+            "a": "巳",
+            "b": "已",
+            "context": "六者惟湖園而【巳】予嘗游之信然"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 55,
+            "b_pos": 56,
+            "a": "宅",
+            "b": "",
+            "context": "在唐為裴晉公【宅】園園中有湖湖"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 64,
+            "b_pos": 64,
+            "a": "堂",
+            "b": "洲",
+            "context": "中有湖湖中有【堂】曰百花洲名蓋"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 68,
+            "b_pos": 68,
+            "a": "洲名蓋舊堂蓋新也",
+            "b": "",
+            "context": "中有堂曰百花【洲名蓋舊堂蓋新也】湖北之大堂曰"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 78,
+            "b_pos": 70,
+            "a": "之大",
+            "b": "有",
+            "context": "堂蓋新也湖北【之大】堂曰四并堂名"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 84,
+            "b_pos": 75,
+            "a": "堂名蓋不足勝蓋有餘也",
+            "b": "",
+            "context": "之大堂曰四并【堂名蓋不足勝蓋有餘也】其四達而當東"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 98,
+            "b_pos": 79,
+            "a": "當",
+            "b": "旁",
+            "context": "餘也其四達而【當】東西之蹊者桂"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 110,
+            "b_pos": 91,
+            "a": "於",
+            "b": "于",
+            "context": "桂堂也截然出【於】湖之右者迎暉"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 121,
+            "b_pos": 102,
+            "a": "地",
+            "b": "池",
+            "context": "迎暉亭也過横【地】披林莽曲逕而"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 125,
+            "b_pos": 106,
+            "a": "",
+            "b": "循",
+            "context": "過横地披林莽【】曲逕而後得者"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 126,
+            "b_pos": 108,
+            "a": "逕",
+            "b": "徑",
+            "context": "横地披林莽曲【逕】而後得者梅臺"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 139,
+            "b_pos": 121,
+            "a": "逕",
+            "b": "徑",
+            "context": "知止菴也自竹【逕】望之超然登之"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 153,
+            "b_pos": 135,
+            "a": "眇眇",
+            "b": "渺渺",
+            "context": "然者環翠亭也【眇眇】重邃猶擅花卉"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 157,
+            "b_pos": 139,
+            "a": "猶",
+            "b": "尤",
+            "context": "亭也眇眇重邃【猶】擅花卉之盛而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 177,
+            "b_pos": 159,
+            "a": "略",
+            "b": "畧",
+            "context": "翠樾軒也其大【略】如此若夫百花"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 188,
+            "b_pos": 170,
+            "a": "眩",
+            "b": "暝",
+            "context": "百花酣而白晝【眩】青蘋動而林隂"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 202,
+            "b_pos": 184,
+            "a": "朩",
+            "b": "木",
+            "context": "水静而跳魚鳴【朩】落而羣峰出雖"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 207,
+            "b_pos": 189,
+            "a": "出",
+            "b": "岀",
+            "context": "鳴朩落而羣峰【出】雖四時不同而"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 220,
+            "b_pos": 202,
+            "a": "其",
+            "b": "",
+            "context": "景物皆好則又【其】不可殫記者也"
+          }
+        ]
+      },
+      "吕文穆園": {
+        "base_chars_norm": 240,
+        "witness_chars_norm": 237,
+        "diff_count": 21,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 9,
+            "b_pos": 9,
+            "a": "河南",
+            "b": "入",
+            "context": "水自東南分注【河南】城中而伊水尤"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 32,
+            "b_pos": 31,
+            "a": "秋",
+            "b": "夏",
+            "context": "當其上流則春【秋】無枯涸之病吕"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 47,
+            "b_pos": 46,
+            "a": "朩",
+            "b": "木",
+            "context": "園在伊水上流【朩】茂而竹盛有亭"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 51,
+            "b_pos": 50,
+            "a": "盛",
+            "b": "潤",
+            "context": "上流朩茂而竹【盛】有亭三一在池"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 77,
+            "b_pos": 76,
+            "a": "有",
+            "b": "",
+            "context": "陽又有園池中【有】一物特可稱者"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 81,
+            "b_pos": 79,
+            "a": "可",
+            "b": "有",
+            "context": "池中有一物特【可】稱者如大隠莊"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 86,
+            "b_pos": 84,
+            "a": "隠",
+            "b": "隱",
+            "context": "特可稱者如大【隠】莊梅楊侍郎園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 103,
+            "b_pos": 101,
+            "a": "葢",
+            "b": "盖",
+            "context": "園師子是也梅【葢】早梅香甚烈而"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 114,
+            "b_pos": 112,
+            "a": "自",
+            "b": "",
+            "context": "烈而大説者云【自】大庾嶺移其本"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 118,
+            "b_pos": 115,
+            "a": "",
+            "b": "梅",
+            "context": "者云自大庾嶺【】移其本至此流"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 124,
+            "b_pos": 122,
+            "a": "盃",
+            "b": "杯",
+            "context": "移其本至此流【盃】水雖急不㫄觸"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 129,
+            "b_pos": 127,
+            "a": "㫄",
+            "b": "旁",
+            "context": "流盃水雖急不【㫄】觸為異師子非"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 135,
+            "b_pos": 133,
+            "a": "非",
+            "b": "丱",
+            "context": "㫄觸為異師子【非】石也入地數十"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 146,
+            "b_pos": 144,
+            "a": "攷",
+            "b": "考",
+            "context": "數十尺或以地【攷】之蓋武后天樞"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 148,
+            "b_pos": 146,
+            "a": "蓋",
+            "b": "盖",
+            "context": "尺或以地攷之【蓋】武后天樞銷鑠"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 171,
+            "b_pos": 169,
+            "a": "等",
+            "b": "",
+            "context": "㑹節恭安溪園【等】皆隋唐官園雖"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 178,
+            "b_pos": 175,
+            "a": "巳犂",
+            "b": "已犁",
+            "context": "皆隋唐官園雖【巳犂】為良田樹為桑"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 183,
+            "b_pos": 180,
+            "a": "樹",
+            "b": "木",
+            "context": "雖巳犂為良田【樹】為桑麻矣然宫"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 201,
+            "b_pos": 198,
+            "a": "今",
+            "b": "",
+            "context": "一時㑹集之盛【今】遺俗故老猶有"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 233,
+            "b_pos": 229,
+            "a": "",
+            "b": "事",
+            "context": "物之無常覽時【】之倐來而忽逝"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 234,
+            "b_pos": 231,
+            "a": "倐",
+            "b": "儵",
+            "context": "之無常覽時之【倐】來而忽逝也"
+          }
+        ]
+      },
+      "論曰": {
+        "base_chars_norm": 234,
+        "witness_chars_norm": 236,
+        "diff_count": 22,
+        "ops": [
+          {
+            "tag": "replace",
+            "a_pos": 0,
+            "b_pos": 0,
+            "a": "論",
+            "b": "李格非",
+            "context": "【論】曰洛陽處天下"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 16,
+            "b_pos": 18,
+            "a": "瀧",
+            "b": "隴",
+            "context": "殽澠之阻當秦【瀧】之襟喉而趙魏"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 26,
+            "b_pos": 28,
+            "a": "蓋",
+            "b": "盖",
+            "context": "而趙魏之走集【蓋】四方必爭之地"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 30,
+            "b_pos": 32,
+            "a": "爭",
+            "b": "争",
+            "context": "走集蓋四方必【爭】之地也天下常"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 36,
+            "b_pos": 38,
+            "a": "常",
+            "b": "當",
+            "context": "爭之地也天下【常】無事則巳有事"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 40,
+            "b_pos": 42,
+            "a": "巳",
+            "b": "己",
+            "context": "天下常無事則【巳】有事則洛陽先"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 49,
+            "b_pos": 51,
+            "a": "予",
+            "b": "余",
+            "context": "則洛陽先受兵【予】故曰洛陽之盛"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 104,
+            "b_pos": 106,
+            "a": "樹",
+            "b": "木",
+            "context": "之酷其池塘竹【樹】兵車蹂踐廢而"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 112,
+            "b_pos": 114,
+            "a": "丘",
+            "b": "邱",
+            "context": "車蹂踐廢而為【丘】墟髙亭大榭烟"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 114,
+            "b_pos": 116,
+            "a": "髙",
+            "b": "高",
+            "context": "踐廢而為丘墟【髙】亭大榭烟火焚"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 137,
+            "b_pos": 139,
+            "a": "處",
+            "b": "家",
+            "context": "而俱亡者無餘【處】矣予故嘗曰園"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 139,
+            "b_pos": 141,
+            "a": "予",
+            "b": "余",
+            "context": "亡者無餘處矣【予】故嘗曰園圃之"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 141,
+            "b_pos": 143,
+            "a": "嘗",
+            "b": "",
+            "context": "無餘處矣予故【嘗】曰園圃之廢興"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 144,
+            "b_pos": 145,
+            "a": "圃",
+            "b": "囿",
+            "context": "矣予故嘗曰園【圃】之廢興洛陽盛"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 146,
+            "b_pos": 147,
+            "a": "",
+            "b": "興",
+            "context": "故嘗曰園圃之【】廢興洛陽盛衰"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 147,
+            "b_pos": 149,
+            "a": "興",
+            "b": "者",
+            "context": "嘗曰園圃之廢【興】洛陽盛衰之候"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 178,
+            "b_pos": 180,
+            "a": "圃",
+            "b": "囿",
+            "context": "之盛衰候于園【圃】之廢興而得則"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 180,
+            "b_pos": 182,
+            "a": "",
+            "b": "興",
+            "context": "衰候于園圃之【】廢興而得則名"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 181,
+            "b_pos": 184,
+            "a": "興",
+            "b": "",
+            "context": "候于園圃之廢【興】而得則名園記"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 190,
+            "b_pos": 192,
+            "a": "予",
+            "b": "余",
+            "context": "則名園記之作【予】豈徒然哉嗚呼"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 209,
+            "b_pos": 211,
+            "a": "巳",
+            "b": "己",
+            "context": "于朝放乎以一【巳】之私自為而忘"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 233,
+            "b_pos": 235,
+            "a": "已",
+            "b": "也",
+            "context": "乎唐之末路是【已】"
+          }
+        ]
+      },
+      "陳瑗書": {
+        "missing": true
+      },
+      "靖康付加文+邵博記": {
+        "base_chars_norm": 88,
+        "witness_chars_norm": 92,
+        "diff_count": 7,
+        "ops": [
+          {
+            "tag": "insert",
+            "a_pos": 14,
+            "b_pos": 14,
+            "a": "",
+            "b": "以",
+            "context": "天下第一靖康【】後祝融囘祿盡"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 15,
+            "b_pos": 16,
+            "a": "",
+            "b": "為",
+            "context": "下第一靖康後【】祝融囘祿盡取"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 17,
+            "b_pos": 19,
+            "a": "囘祿",
+            "b": "回禄",
+            "context": "一靖康後祝融【囘祿】盡取以去矣予"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 75,
+            "b_pos": 77,
+            "a": "圃",
+            "b": "囿",
+            "context": "之盛衰候于園【圃】之廢興其知言"
+          },
+          {
+            "tag": "insert",
+            "a_pos": 77,
+            "b_pos": 79,
+            "a": "",
+            "b": "興",
+            "context": "衰候于園圃之【】廢興其知言哉"
+          },
+          {
+            "tag": "delete",
+            "a_pos": 78,
+            "b_pos": 81,
+            "a": "興",
+            "b": "",
+            "context": "候于園圃之廢【興】其知言哉河南"
+          },
+          {
+            "tag": "replace",
+            "a_pos": 83,
+            "b_pos": 85,
+            "a": "河南邵博記",
+            "b": "故具書之左方云",
+            "context": "廢興其知言哉【河南邵博記】"
+          }
+        ]
+      }
+    }
+  }
+}

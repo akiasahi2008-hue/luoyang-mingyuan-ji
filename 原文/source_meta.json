@@ -1,0 +1,347 @@
+{
+  "source_url": "https://zh.wikisource.org/wiki/洛陽名園記_(四庫全書本)",
+  "api_url": "https://zh.wikisource.org/w/api.php",
+  "fetched_at_utc": "2026-12-31T00:47:03+00:00",
+  "license": "CC BY-SA 4.0（Wikisource）／原典は公有領域",
+  "source_note": "Wikisource『洛陽名園記 (四庫全書本)』は、文淵閣四庫全書 0587冊の Proofread Page（葉957a〜989b, p244〜p252）を transclude したもの。各ページの pagequality は level=1（未校正）。",
+  "parent_page": {
+    "pageid": 229013,
+    "title": "洛陽名園記 (四庫全書本)",
+    "revid": 14234065,
+    "rev_timestamp": "2026-12-20T20:08:49Z",
+    "rev_user": "PacmanD",
+    "rev_comment": "改為嵌入 Page:文淵閣四庫全書 掃描頁，取代舊電子版錄文"
+  },
+  "pages": [
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/244",
+      "pageid": 10939011,
+      "revid": 13380820,
+      "rev_timestamp": "2026-11-22T23:18:52Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/245",
+      "pageid": 10939012,
+      "revid": 13380821,
+      "rev_timestamp": "2026-11-22T23:18:53Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/246",
+      "pageid": 10939013,
+      "revid": 13380822,
+      "rev_timestamp": "2026-11-22T23:18:54Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/247",
+      "pageid": 10939014,
+      "revid": 13380823,
+      "rev_timestamp": "2026-11-22T23:18:56Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/248",
+      "pageid": 10939015,
+      "revid": 13380824,
+      "rev_timestamp": "2026-11-22T23:18:57Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/249",
+      "pageid": 10939016,
+      "revid": 13380825,
+      "rev_timestamp": "2026-11-22T23:18:58Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/250",
+      "pageid": 10939017,
+      "revid": 13380826,
+      "rev_timestamp": "2026-11-22T23:18:59Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/251",
+      "pageid": 10939018,
+      "revid": 13380827,
+      "rev_timestamp": "2026-11-22T23:19:00Z",
+      "rev_user": "CollationBot"
+    },
+    {
+      "page": "Page:文淵閣四庫全書 0587冊.djvu/252",
+      "pageid": 10939019,
+      "revid": 13380828,
+      "rev_timestamp": "2026-11-22T23:19:01Z",
+      "rev_user": "CollationBot"
+    }
+  ],
+  "base_edition": "文淵閣四庫全書 0587冊（四庫全書系）／但し底本未確定（暫定底本）",
+  "format_note": "原文/洛陽名園記.txt は、Proofread Page の <br>・{{DG}} 改行を連結し、{{gap}} の付いた園名を見出し行として独立させた整形原文（1行＝見出しまたは段落）。冒頭の「欽定四庫全書／洛陽名園記／宋 李格非 撰」、四庫提要、巻末の尾題「洛陽名園記」は本文から分離。論曰・靖康付加文・邵博記・陳瑗書は層境界で行を分けたが、連接すれば原文と一致する。SKchar 3392 は表示文字「眩」に置換（1箇所）。原文の文字はそれ以外変更していない。",
+  "excluded_from_body": {
+    "header": [
+      "欽定四庫全書",
+      "洛陽名園記",
+      "宋　李格非　撰"
+    ],
+    "tiaoyao_file": "原文/洛陽名園記_提要.txt",
+    "tail_title": [
+      "洛陽名園記"
+    ]
+  },
+  "stats": {
+    "line_count_total": 44,
+    "heading_count": 20,
+    "paragraph_count": 24,
+    "garden_count": 19,
+    "order": [
+      "原序",
+      "富鄭公園",
+      "董氏西園",
+      "董氏東園",
+      "環谿",
+      "劉氏園",
+      "叢春園",
+      "天王院花園子",
+      "歸仁園",
+      "苖帥園",
+      "趙韓王園",
+      "李氏仁豐園",
+      "松島",
+      "東園",
+      "紫金臺張氏園",
+      "水北胡氏園",
+      "大字寺園",
+      "獨樂園",
+      "湖園",
+      "吕文穆園",
+      "論曰",
+      "靖康付加文",
+      "邵博記",
+      "陳瑗書"
+    ],
+    "file_chars_without_newlines": 4047,
+    "body_chars": 3971,
+    "body_han_chars": 3971,
+    "body_other_chars": 0,
+    "xu_chars": 685,
+    "xu_han_chars": 685,
+    "lun_chars": 234,
+    "lun_han_chars": 234,
+    "jingkang_chars": 24,
+    "shao_chars": 64,
+    "shao_han_chars": 64,
+    "chen_chars": 207,
+    "chen_han_chars": 207,
+    "tiaoyao_chars": 308,
+    "tiaoyao_han_chars": 300,
+    "garden_19_chars": 2826,
+    "gardens": [
+      {
+        "order": 1,
+        "name": "富鄭公園",
+        "chars_title": 4,
+        "chars_body": 266,
+        "han_body": 266,
+        "chars_total": 270,
+        "head": "洛陽園池多因隋唐之舊獨富鄭公園最為近",
+        "tail": "目營心匠故逶迤衡直闓爽深宻皆曲有奥思"
+      },
+      {
+        "order": 2,
+        "name": "董氏西園",
+        "chars_title": 4,
+        "chars_body": 164,
+        "han_body": 164,
+        "chars_total": 168,
+        "head": "董氏西園亭臺花朩不為行列區處周旋景物",
+        "tail": "所謂迷樓者類也元祐中有留守喜宴集于此"
+      },
+      {
+        "order": 3,
+        "name": "董氏東園",
+        "chars_title": 4,
+        "chars_body": 147,
+        "han_body": 147,
+        "chars_total": 151,
+        "head": "董氏以財雄洛陽元豐中少縣官錢粮盡籍入",
+        "tail": "洛人盛醉者走登其堂輙醒故俗目曰醒酒池"
+      },
+      {
+        "order": 4,
+        "name": "環谿",
+        "chars_title": 2,
+        "chars_body": 170,
+        "han_body": 170,
+        "chars_total": 172,
+        "head": "環谿王開府宅園甚潔華亭者南臨池左右翼",
+        "tail": "錦㕔其下可坐數百人宏大壯麗洛中無逾者"
+      },
+      {
+        "order": 5,
+        "name": "劉氏園",
+        "chars_title": 3,
+        "chars_body": 101,
+        "han_body": 101,
+        "chars_total": 104,
+        "head": "劉給事園凉堂髙卑制度適愜可人意有知朩",
+        "tail": "人目為劉氏小景今析為二不能與他園爭矣"
+      },
+      {
+        "order": 6,
+        "name": "叢春園",
+        "chars_title": 3,
+        "chars_body": 128,
+        "han_body": 128,
+        "chars_total": 131,
+        "head": "今門下侍郎安公買于尹氏岑寂而喬朩森然",
+        "tail": "聽洛水聲久之覺清冽侵人肌骨不可留乃去"
+      },
+      {
+        "order": 7,
+        "name": "天王院花園子",
+        "chars_title": 6,
+        "chars_body": 110,
+        "han_body": 110,
+        "chars_total": 116,
+        "head": "洛中花甚多種而獨名牡丹曰花王凡園皆植",
+        "tail": "丹嵗益滋而姚黄魏紫一枝千錢姚黄無賣者"
+      },
+      {
+        "order": 8,
+        "name": "歸仁園",
+        "chars_title": 3,
+        "chars_body": 77,
+        "han_body": 77,
+        "chars_total": 80,
+        "head": "歸仁其坊名也園盡此一坊廣輪皆里餘北有",
+        "tail": "中河南城方五十餘里中多大園池而此為冠"
+      },
+      {
+        "order": 9,
+        "name": "苖帥園",
+        "chars_title": 3,
+        "chars_body": 230,
+        "han_body": 230,
+        "chars_total": 233,
+        "head": "節度使苖侯既貴欲極天下佳處卜居得河南",
+        "tail": "相宅㫄皆有池亭而趙韓王園獨可與諸園列"
+      },
+      {
+        "order": 10,
+        "name": "趙韓王園",
+        "chars_title": 4,
+        "chars_body": 94,
+        "han_body": 94,
+        "chars_total": 98,
+        "head": "趙韓王宅園國初詔将作營治故其經畫制作",
+        "tail": "巳蓋人之於宴閒毎自吝惜宜甚於聲名爵位"
+      },
+      {
+        "order": 11,
+        "name": "李氏仁豐園",
+        "chars_title": 5,
+        "chars_body": 135,
+        "han_body": 135,
+        "chars_total": 140,
+        "head": "李衞公有平泉花朩記百餘種耳今洛陽良工",
+        "tail": "花朩無不有有四并迎翠濯纓觀徳超然五亭"
+      },
+      {
+        "order": 12,
+        "name": "松島",
+        "chars_title": 2,
+        "chars_body": 122,
+        "han_body": 122,
+        "chars_total": 124,
+        "head": "松栢樅杉檜栝皆美朩洛陽獨愛栝而敬松松",
+        "tail": "無不通處在他郡尚無有而洛陽獨以其松名"
+      },
+      {
+        "order": 13,
+        "name": "東園",
+        "chars_title": 2,
+        "chars_body": 69,
+        "han_body": 69,
+        "chars_total": 71,
+        "head": "文潞公東園本藥圃地薄東城水渺瀰甚廣汎",
+        "tail": "第里餘今潞公官太師年九十尚時杖屨游之"
+      },
+      {
+        "order": 14,
+        "name": "紫金臺張氏園",
+        "chars_title": 6,
+        "chars_body": 42,
+        "han_body": 42,
+        "chars_total": 48,
+        "head": "自東園並城而北張氏園亦繞水而富竹朩有",
+        "tail": "黄帝坐𤣥扈臺郭璞云在洛汭或曰此其處也"
+      },
+      {
+        "order": 15,
+        "name": "水北胡氏園",
+        "chars_title": 5,
+        "chars_body": 209,
+        "han_body": 209,
+        "chars_total": 214,
+        "head": "水北胡氏二園相距十餘步在邙山之麓瀍水",
+        "tail": "然與人目相㑹而名之曰學古庵其實皆此類"
+      },
+      {
+        "order": 16,
+        "name": "大字寺園",
+        "chars_title": 4,
+        "chars_body": 119,
+        "han_body": 119,
+        "chars_total": 123,
+        "head": "大字寺園唐白樂天舊園也樂天云吾有第在",
+        "tail": "於人力者不可恃耶寺中樂天石刻存者尚多"
+      },
+      {
+        "order": 17,
+        "name": "獨樂園",
+        "chars_title": 3,
+        "chars_body": 107,
+        "han_body": 107,
+        "chars_total": 110,
+        "head": "司馬温公在洛陽自號迂叟謂其園曰獨樂園",
+        "tail": "臺詩頗行於世所以為人欣慕者不在於園耳"
+      },
+      {
+        "order": 18,
+        "name": "湖園",
+        "chars_title": 2,
+        "chars_body": 227,
+        "han_body": 227,
+        "chars_total": 229,
+        "head": "洛人云園圃之勝不能相兼者六務宏大者少",
+        "tail": "四時不同而景物皆好則又其不可殫記者也"
+      },
+      {
+        "order": 19,
+        "name": "吕文穆園",
+        "chars_title": 4,
+        "chars_body": 240,
+        "han_body": 240,
+        "chars_total": 244,
+        "head": "伊洛二水自東南分注河南城中而伊水尤清",
+        "tail": "亦可以觀萬物之無常覽時之倐來而忽逝也"
+      }
+    ],
+    "garbled": {
+      "token_count": 0,
+      "tokens": [],
+      "skchar_resolved": {
+        "3392": "眩 (p251, 葉985a)"
+      }
+    },
+    "layers": {
+      "①本文": "原序を除く19園＋論曰（「論曰…唐之末路是已」）",
+      "②靖康付加文": "「洛陽名公卿園林為天下第一靖康後祝融囘祿盡取以去矣」（四庫本では論曰直後・邵博記直前に連接）",
+      "③張琰序": "「洛陽名園記原序」（紹興八年三月望日豳國張琰徳和序）",
+      "④邵博記・陳瑗書": "「予得李格非文叔洛陽名園記…河南邵博記」「晉王右軍…永嘉陳瑗伯玉書」",
+      "四庫提要": "四庫館臣の提要。本文と分離し 原文/洛陽名園記_提要.txt に保存"
+    }
+  }
+}

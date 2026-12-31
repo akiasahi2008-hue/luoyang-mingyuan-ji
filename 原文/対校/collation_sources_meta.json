@@ -1,0 +1,49 @@
+{
+  "fetched_at_utc": "2026-12-31T00:47:29+00:00",
+  "sources": {
+    "shuofu": {
+      "title": "洛陽名園記",
+      "file": "wikisource_說郛_洛陽名園記.wikitext",
+      "pageid": 1110763,
+      "revid": 2667099,
+      "rev_timestamp": "2026-03-10T03:45:44Z",
+      "rev_user": "~2026-15113-85"
+    },
+    "shuofu_xu": {
+      "title": "洛陽名園記序",
+      "file": "wikisource_說郛_洛陽名園記序.wikitext",
+      "pageid": 1192939,
+      "revid": 2526580,
+      "rev_timestamp": "2025-02-08T08:26:26Z",
+      "rev_user": "Liouxiao"
+    },
+    "wenjian24": {
+      "title": "聞見後錄 (四庫全書本)/卷24",
+      "file": "wikisource_聞見後錄四庫本_卷24.wikitext",
+      "pageid": 259241,
+      "revid": 628467,
+      "rev_timestamp": "2016-10-14T03:30:04Z",
+      "rev_user": "維基小霸王"
+    },
+    "wenjian25": {
+      "title": "聞見後錄 (四庫全書本)/卷25",
+      "file": "wikisource_聞見後錄四庫本_卷25.wikitext",
+      "pageid": 259243,
+      "revid": 791114,
+      "rev_timestamp": "2016-10-27T22:13:07Z",
+      "rev_user": "Wmr-bot"
+    },
+    "kanripo_KR2k0093_000.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR2k0093/master/KR2k0093_000.txt",
+      "sha256": "7a5b90942c5eb9a721dd85935c201cfb2c34287068a85de6d7894ea2d638864a"
+    },
+    "kanripo_KR2k0093_001.txt": {
+      "url": "https://raw.githubusercontent.com/kanripo/KR2k0093/master/KR2k0093_001.txt",
+      "sha256": "82e70dff81b35bb89a8f14c3421d9a4f83af1d5076cd6a2f4397e6cde8ae6a15"
+    },
+    "sdgj_suofu26": {
+      "url": "https://www.shidianguji.com/book/NGJ89241199900560298981/chapter/1lup39hljr392",
+      "note": "OCR、参考のみ"
+    }
+  }
+}
